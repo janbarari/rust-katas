@@ -3,4 +3,6 @@
 /workspace.xml
 # Markdown personal settings
 /markdown.xml
-# Editor-based HTTP Client requests
+# Editor-based HTTP Client requests
+/httpRequests/
+# Ignored default folder with query files
