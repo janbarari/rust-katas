@@ -2,4 +2,6 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/rust-katas.iml" filepath="$PROJECT_DIR$/.idea/rust-katas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/rust-katas.iml" filepath="$PROJECT_DIR$/.idea/rust-katas.iml" />
+    </modules>
+  </component>
