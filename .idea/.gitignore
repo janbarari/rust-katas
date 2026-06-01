@@ -5,4 +5,6 @@
 /markdown.xml
 # Editor-based HTTP Client requests
 /httpRequests/
-# Ignored default folder with query files
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
