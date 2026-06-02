@@ -2,4 +2,6 @@
 # It is not intended for manual editing.
 version = 4
 
-[[package]]
+[[package]]
+name = "ahash"
+version = "0.8.16"
