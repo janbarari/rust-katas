@@ -8,4 +8,6 @@
       <excludeFolder url="file://$MODULE_DIR$/qwen3-engine/target" />
       <excludeFolder url="file://$MODULE_DIR$/target" />
     </content>
-    <orderEntry type="inheritedJdk" />
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
