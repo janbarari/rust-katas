@@ -14,4 +14,6 @@ dependencies = [
  "serde",
  "version_check",
  "zerocopy",
-]
+]
+
+[[package]]
