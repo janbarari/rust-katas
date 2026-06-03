@@ -12,4 +12,6 @@ dependencies = [
  "getrandom 0.4.4",
  "once_cell",
  "serde",
- "version_check",
+ "version_check",
+ "zerocopy",
+]
