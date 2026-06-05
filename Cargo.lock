@@ -82,4 +82,6 @@ dependencies = [
  "bit-vec",
 ]
 
-[[package]]
+[[package]]
+name = "bit-vec"
+version = "0.10.2"
