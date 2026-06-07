@@ -118,4 +118,6 @@ dependencies = [
  "bytemuck_derive",
 ]
 
-[[package]]
+[[package]]
+name = "bytemuck_derive"
+version = "1.12.1"
