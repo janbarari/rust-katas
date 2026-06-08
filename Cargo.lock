@@ -138,4 +138,6 @@ dependencies = [
  "rustversion",
 ]
 
-[[package]]
+[[package]]
+name = "cc"
+version = "1.13.0"
