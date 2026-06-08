@@ -144,4 +144,6 @@ version = "1.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "53b4e5299ae8fd0d9e848f3efafd5b4feed729b8c731df9d62375cb1efdc3f4e"
 dependencies = [
- "find-msvc-tools",
+ "find-msvc-tools",
+ "shlex",
+]
