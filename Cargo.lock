@@ -196,4 +196,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "console"
+name = "console"
+version = "0.16.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
