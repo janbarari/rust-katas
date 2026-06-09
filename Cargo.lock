@@ -186,4 +186,6 @@ dependencies = [
  "static_assertions",
 ]
 
-[[package]]
+[[package]]
+name = "concurrent-queue"
+version = "2.5.0"
