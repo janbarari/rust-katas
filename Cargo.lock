@@ -182,4 +182,6 @@ dependencies = [
  "itoa",
  "rustversion",
  "ryu",
- "serde",
+ "serde",
+ "static_assertions",
+]
