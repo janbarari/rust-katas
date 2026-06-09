@@ -180,4 +180,6 @@ dependencies = [
  "castaway",
  "cfg-if",
  "itoa",
- "rustversion",
+ "rustversion",
+ "ryu",
+ "serde",
