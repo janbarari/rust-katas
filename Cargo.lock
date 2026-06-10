@@ -202,4 +202,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "dd750a4de70c5061be919fd94fc5a79d6edb134ca5c1b18e0826c8de9e4f72f3"
 dependencies = [
  "encode_unicode",
- "libc",
+ "libc",
+ "unicode-width",
+ "windows-link 0.101.0",
