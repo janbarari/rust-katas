@@ -226,4 +226,6 @@ dependencies = [
  "crossbeam-utils",
 ]
 
-[[package]]
+[[package]]
+name = "crossbeam-utils"
+version = "0.8.23"
