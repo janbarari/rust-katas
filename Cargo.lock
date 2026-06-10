@@ -216,4 +216,6 @@ dependencies = [
  "crossbeam-epoch",
  "crossbeam-utils",
 ]
-
+
+[[package]]
+name = "crossbeam-epoch"
