@@ -208,4 +208,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "crossbeam-deque"
+name = "crossbeam-deque"
+version = "0.8.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
