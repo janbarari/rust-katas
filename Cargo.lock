@@ -204,4 +204,6 @@ dependencies = [
  "encode_unicode",
  "libc",
  "unicode-width",
- "windows-link 0.101.0",
+ "windows-link 0.101.0",
+]
+
