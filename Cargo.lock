@@ -254,4 +254,6 @@ dependencies = [
  "darling_macro",
 ]
 
-[[package]]
+[[package]]
+name = "darling_core"
+version = "0.20.11"
