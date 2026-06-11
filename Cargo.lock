@@ -268,4 +268,6 @@ dependencies = [
  "syn 2.0.119",
 ]
 
-[[package]]
+[[package]]
+name = "darling_macro"
+version = "0.20.11"
