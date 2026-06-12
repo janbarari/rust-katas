@@ -288,4 +288,6 @@ dependencies = [
  "serde",
 ]
 
-[[package]]
+[[package]]
+name = "derive_builder"
+version = "0.20.2"
