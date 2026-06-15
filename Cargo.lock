@@ -330,4 +330,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "dlib"
+name = "dlib"
+version = "0.5.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
