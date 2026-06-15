@@ -332,4 +332,6 @@ dependencies = [
 [[package]]
 name = "dlib"
 version = "0.5.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ab8ecd87370524b461f8557c119c405552c396ed91fc0a8eec68679eab26f94a"
+dependencies = [
