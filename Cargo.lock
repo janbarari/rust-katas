@@ -384,4 +384,6 @@ dependencies = [
  "cc",
 ]
 
-[[package]]
+[[package]]
+name = "fastrand"
+version = "2.5.0"
