@@ -376,4 +376,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "esaxx-rs"
+name = "esaxx-rs"
+version = "0.1.10"
+source = "registry+https://github.com/rust-lang/crates.io-index"
