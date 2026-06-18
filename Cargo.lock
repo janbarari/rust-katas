@@ -432,4 +432,6 @@ dependencies = [
  "slab",
 ]
 
-[[package]]
+[[package]]
+name = "getrandom"
+version = "0.3.4"
