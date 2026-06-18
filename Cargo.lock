@@ -444,4 +444,6 @@ dependencies = [
  "wasip2",
 ]
 
-[[package]]
+[[package]]
+name = "getrandom"
+version = "0.4.4"
