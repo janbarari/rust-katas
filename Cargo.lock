@@ -458,4 +458,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "gl_generator"
+name = "gl_generator"
+version = "0.14.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
