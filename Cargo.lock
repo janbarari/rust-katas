@@ -504,4 +504,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "half"
+name = "half"
+version = "2.7.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
