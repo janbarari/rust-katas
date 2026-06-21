@@ -502,4 +502,6 @@ dependencies = [
  "thiserror",
  "windows",
 ]
-
+
+[[package]]
+name = "half"
