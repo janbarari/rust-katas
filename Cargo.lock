@@ -516,4 +516,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "hashbrown"
+name = "hashbrown"
+version = "0.16.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
