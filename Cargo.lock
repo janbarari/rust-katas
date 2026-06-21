@@ -498,4 +498,6 @@ dependencies = [
  "ash",
  "hashbrown 0.16.1",
  "log",
- "presser",
+ "presser",
+ "thiserror",
+ "windows",
