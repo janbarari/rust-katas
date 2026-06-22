@@ -562,4 +562,6 @@ dependencies = [
  "console",
  "portable-atomic",
  "unicode-width",
- "unit-prefix",
+ "unit-prefix",
+ "web-time",
+]
