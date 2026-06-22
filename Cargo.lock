@@ -524,4 +524,6 @@ dependencies = [
  "allocator-api2",
  "equivalent",
  "foldhash",
- "serde",
+ "serde",
+ "serde_core",
+]
