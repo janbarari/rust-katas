@@ -556,4 +556,6 @@ dependencies = [
 [[package]]
 name = "indicatif"
 version = "0.18.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9433806cd6b4ec1aba79c021c7e4c58fb4c3b9977c085062e611ac929998fb0c"
+dependencies = [
