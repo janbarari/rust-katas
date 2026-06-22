@@ -552,4 +552,6 @@ dependencies = [
  "equivalent",
  "hashbrown 0.17.2",
 ]
-
+
+[[package]]
+name = "indicatif"
