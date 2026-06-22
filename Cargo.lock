@@ -528,4 +528,6 @@ dependencies = [
  "serde_core",
 ]
 
-[[package]]
+[[package]]
+name = "hashbrown"
+version = "0.17.2"
