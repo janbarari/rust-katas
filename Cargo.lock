@@ -590,4 +590,6 @@ dependencies = [
  "jni-sys 0.4.1",
 ]
 
-[[package]]
+[[package]]
+name = "jni-sys"
+version = "0.4.1"
