@@ -610,4 +610,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "js-sys"
+name = "js-sys"
+version = "0.3.107"
+source = "registry+https://github.com/rust-lang/crates.io-index"
