@@ -598,4 +598,6 @@ checksum = "c6377a88cb3910bee9b0fa88d4f42e1d2da8e79915598f65fb0c7ee14c878af2"
 dependencies = [
  "jni-sys-macros",
 ]
-
+
+[[package]]
+name = "jni-sys-macros"
