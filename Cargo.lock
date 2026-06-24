@@ -620,4 +620,6 @@ dependencies = [
  "wasm-bindgen",
 ]
 
-[[package]]
+[[package]]
+name = "khronos-egl"
+version = "6.0.0"
