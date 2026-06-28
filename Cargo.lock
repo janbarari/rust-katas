@@ -696,4 +696,6 @@ dependencies = [
  "pastey",
 ]
 
-[[package]]
+[[package]]
+name = "macro_rules_attribute-proc_macro"
+version = "0.2.3"
