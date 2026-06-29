@@ -726,4 +726,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "monostate-impl"
+name = "monostate-impl"
+version = "0.1.18"
+source = "registry+https://github.com/rust-lang/crates.io-index"
