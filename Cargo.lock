@@ -736,4 +736,6 @@ dependencies = [
  "syn 2.0.119",
 ]
 
-[[package]]
+[[package]]
+name = "naga"
+version = "31.0.1"
