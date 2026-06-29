@@ -724,4 +724,6 @@ dependencies = [
  "serde",
  "serde_core",
 ]
-
+
+[[package]]
+name = "monostate-impl"
