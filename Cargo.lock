@@ -722,4 +722,6 @@ checksum = "3341a273f6c9d5bef1908f17b7267bbab0e95c9bf69a0d4dcf8e9e1b2c76ef67"
 dependencies = [
  "monostate-impl",
  "serde",
- "serde_core",
+ "serde_core",
+]
+
