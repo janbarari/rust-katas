@@ -762,4 +762,6 @@ dependencies = [
  "unicode-ident",
 ]
 
-[[package]]
+[[package]]
+name = "naga-types"
+version = "31.0.1"
