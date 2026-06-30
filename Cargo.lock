@@ -738,4 +738,6 @@ dependencies = [
 
 [[package]]
 name = "naga"
-version = "31.0.1"
+version = "31.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "17ba9a16a6cd50901d4f029de1ad351bd014bcc23d883c66f1911b0f27b7f508"
