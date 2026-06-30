@@ -748,4 +748,6 @@ dependencies = [
  "cfg-if",
  "cfg_aliases",
  "codespan-reporting",
- "half",
+ "half",
+ "hashbrown 0.17.2",
+ "indexmap",
