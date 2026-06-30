@@ -758,4 +758,6 @@ dependencies = [
  "once_cell",
  "rustc-hash",
  "spirv",
- "thiserror",
+ "thiserror",
+ "unicode-ident",
+]
