@@ -746,4 +746,6 @@ dependencies = [
  "bit-set",
  "bitflags",
  "cfg-if",
- "cfg_aliases",
+ "cfg_aliases",
+ "codespan-reporting",
+ "half",
