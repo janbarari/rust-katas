@@ -750,4 +750,6 @@ dependencies = [
  "codespan-reporting",
  "half",
  "hashbrown 0.17.2",
- "indexmap",
+ "indexmap",
+ "libm",
+ "log",
