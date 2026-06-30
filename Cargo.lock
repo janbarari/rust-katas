@@ -754,4 +754,6 @@ dependencies = [
  "libm",
  "log",
  "naga-types",
- "num-traits",
+ "num-traits",
+ "once_cell",
+ "rustc-hash",
