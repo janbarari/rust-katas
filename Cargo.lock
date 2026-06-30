@@ -752,4 +752,6 @@ dependencies = [
  "hashbrown 0.17.2",
  "indexmap",
  "libm",
- "log",
+ "log",
+ "naga-types",
+ "num-traits",
