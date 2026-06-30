@@ -756,4 +756,6 @@ dependencies = [
  "naga-types",
  "num-traits",
  "once_cell",
- "rustc-hash",
+ "rustc-hash",
+ "spirv",
+ "thiserror",
