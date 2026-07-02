@@ -812,4 +812,6 @@ dependencies = [
  "objc2-encode",
 ]
 
-[[package]]
+[[package]]
+name = "objc2-core-foundation"
+version = "0.3.2"
