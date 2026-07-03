@@ -862,4 +862,6 @@ dependencies = [
  "objc2",
  "objc2-core-foundation",
 ]
-
+
+[[package]]
+name = "objc2-metal"
