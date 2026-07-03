@@ -864,4 +864,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "objc2-metal"
+name = "objc2-metal"
+version = "0.3.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
