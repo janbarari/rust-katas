@@ -852,4 +852,6 @@ dependencies = [
  "objc2-core-foundation",
 ]
 
-[[package]]
+[[package]]
+name = "objc2-io-surface"
+version = "0.3.2"
