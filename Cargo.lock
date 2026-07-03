@@ -874,4 +874,6 @@ dependencies = [
  "objc2",
  "objc2-foundation",
 ]
-
+
+[[package]]
+name = "objc2-quartz-core"
