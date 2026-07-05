@@ -908,4 +908,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "onig_sys"
+name = "onig_sys"
+version = "69.9.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
