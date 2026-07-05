@@ -904,4 +904,6 @@ dependencies = [
  "bitflags",
  "libc",
  "once_cell",
- "onig_sys",
+ "onig_sys",
+]
+
