@@ -926,4 +926,6 @@ dependencies = [
  "num-traits",
 ]
 
-[[package]]
+[[package]]
+name = "parking_lot"
+version = "0.12.5"
