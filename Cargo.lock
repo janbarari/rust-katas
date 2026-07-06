@@ -936,4 +936,6 @@ dependencies = [
  "parking_lot_core",
 ]
 
-[[package]]
+[[package]]
+name = "parking_lot_core"
+version = "0.9.12"
