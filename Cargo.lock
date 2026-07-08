@@ -1004,4 +1004,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "presser"
+name = "presser"
+version = "0.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
