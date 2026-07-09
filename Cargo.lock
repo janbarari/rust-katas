@@ -1018,4 +1018,6 @@ dependencies = [
  "unicode-ident",
 ]
 
-[[package]]
+[[package]]
+name = "profiling"
+version = "1.0.18"
