@@ -1074,4 +1074,6 @@ dependencies = [
  "getrandom 0.3.4",
 ]
 
-[[package]]
+[[package]]
+name = "range-alloc"
+version = "0.1.5"
