@@ -1116,4 +1116,6 @@ checksum = "2964d0cf57a3e7a06e8183d14a8b527195c706b7983549cd5462d5aa3747438f"
 dependencies = [
  "either",
  "itertools",
- "rayon",
+ "rayon",
+]
+
