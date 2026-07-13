@@ -1120,4 +1120,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rayon-core"
+name = "rayon-core"
+version = "1.13.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
