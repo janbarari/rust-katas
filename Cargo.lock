@@ -1118,4 +1118,6 @@ dependencies = [
  "itertools",
  "rayon",
 ]
-
+
+[[package]]
+name = "rayon-core"
