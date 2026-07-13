@@ -1108,4 +1108,6 @@ dependencies = [
  "rayon-core",
 ]
 
-[[package]]
+[[package]]
+name = "rayon-cond"
+version = "0.4.0"
