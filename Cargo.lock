@@ -1094,4 +1094,6 @@ checksum = "40d213455a5f1dc59214213c7330e074ddf8114c9a42411eb890c767357ce135"
 dependencies = [
  "objc2",
  "objc2-core-foundation",
- "objc2-foundation",
+ "objc2-foundation",
+ "objc2-quartz-core",
+]
