@@ -1098,4 +1098,6 @@ dependencies = [
  "objc2-quartz-core",
 ]
 
-[[package]]
+[[package]]
+name = "rayon"
+version = "1.12.0"
