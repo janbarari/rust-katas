@@ -1156,4 +1156,6 @@ version = "0.4.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158"
 dependencies = [
- "aho-corasick",
+ "aho-corasick",
+ "memchr",
+ "regex-syntax",
