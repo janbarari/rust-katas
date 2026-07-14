@@ -1150,4 +1150,6 @@ dependencies = [
  "regex-syntax",
 ]
 
-[[package]]
+[[package]]
+name = "regex-automata"
+version = "0.4.19"
