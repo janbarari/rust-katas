@@ -1138,4 +1138,6 @@ dependencies = [
  "bitflags",
 ]
 
-[[package]]
+[[package]]
+name = "regex"
+version = "1.13.2"
