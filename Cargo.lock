@@ -1160,4 +1160,6 @@ dependencies = [
  "memchr",
  "regex-syntax",
 ]
-
+
+[[package]]
+name = "regex-syntax"
