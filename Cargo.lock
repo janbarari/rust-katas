@@ -1186,4 +1186,6 @@ dependencies = [
  "tokenizers",
  "wgpu",
 ]
-
+
+[[package]]
+name = "rustc-hash"
