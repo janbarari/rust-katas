@@ -1180,4 +1180,6 @@ dependencies = [
  "anyhow",
  "bytemuck",
  "pollster",
- "safetensors",
+ "safetensors",
+ "serde",
+ "serde_json",
