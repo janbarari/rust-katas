@@ -1184,4 +1184,6 @@ dependencies = [
  "serde",
  "serde_json",
  "tokenizers",
- "wgpu",
+ "wgpu",
+]
+
