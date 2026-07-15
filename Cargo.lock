@@ -1178,4 +1178,6 @@ name = "rust-katas"
 version = "0.1.0"
 dependencies = [
  "anyhow",
- "bytemuck",
+ "bytemuck",
+ "pollster",
+ "safetensors",
