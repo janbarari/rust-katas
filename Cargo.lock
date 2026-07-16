@@ -1202,4 +1202,6 @@ dependencies = [
  "bitflags",
  "errno",
  "libc",
- "linux-raw-sys",
+ "linux-raw-sys",
+ "windows-sys",
+]
