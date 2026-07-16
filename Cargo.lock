@@ -1206,4 +1206,6 @@ dependencies = [
  "windows-sys",
 ]
 
-[[package]]
+[[package]]
+name = "rustversion"
+version = "1.0.23"
