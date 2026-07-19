@@ -1256,4 +1256,6 @@ dependencies = [
  "serde_derive",
 ]
 
-[[package]]
+[[package]]
+name = "serde_derive"
+version = "1.0.230"
