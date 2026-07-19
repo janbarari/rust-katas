@@ -1276,4 +1276,6 @@ dependencies = [
  "itoa",
  "memchr",
  "serde",
- "serde_core",
+ "serde_core",
+ "zmij",
+]
