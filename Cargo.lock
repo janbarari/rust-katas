@@ -1280,4 +1280,6 @@ dependencies = [
  "zmij",
 ]
 
-[[package]]
+[[package]]
+name = "shlex"
+version = "2.0.1"
