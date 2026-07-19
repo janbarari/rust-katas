@@ -1250,4 +1250,6 @@ dependencies = [
 [[package]]
 name = "serde_core"
 version = "1.0.230"
-source = "registry+https://github.com/rust-lang/crates.io-index"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
+dependencies = [
