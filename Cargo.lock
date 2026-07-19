@@ -1268,4 +1268,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "serde_json"
+name = "serde_json"
+version = "1.0.157"
+source = "registry+https://github.com/rust-lang/crates.io-index"
