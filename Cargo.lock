@@ -1302,4 +1302,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "smallvec"
+name = "smallvec"
+version = "1.16.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
