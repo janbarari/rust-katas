@@ -1324,4 +1324,6 @@ checksum = "5851699c4033c63636f7ea4cf7b7c1f1bf06d0cc03cfb42e711de5a5c46cf326"
 dependencies = [
  "base64",
  "nom",
- "serde",
+ "serde",
+ "unicode-segmentation",
+]
