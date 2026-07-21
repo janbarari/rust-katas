@@ -1316,4 +1316,6 @@ dependencies = [
  "bitflags",
 ]
 
-[[package]]
+[[package]]
+name = "spm_precompiled"
+version = "0.1.4"
