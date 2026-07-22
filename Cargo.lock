@@ -1376,4 +1376,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "termcolor"
+name = "termcolor"
+version = "1.4.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
