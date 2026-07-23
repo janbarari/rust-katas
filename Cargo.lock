@@ -1394,4 +1394,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "thiserror-impl"
+name = "thiserror-impl"
+version = "2.0.21"
+source = "registry+https://github.com/rust-lang/crates.io-index"
