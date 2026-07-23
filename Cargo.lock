@@ -1404,4 +1404,6 @@ dependencies = [
  "syn 3.0.10",
 ]
 
-[[package]]
+[[package]]
+name = "tokenizers"
+version = "0.23.2"
