@@ -1414,4 +1414,6 @@ dependencies = [
  "compact_str",
  "daachorse",
  "dary_heap",
- "derive_builder",
+ "derive_builder",
+ "esaxx-rs",
+ "getrandom 0.3.4",
