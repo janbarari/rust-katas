@@ -1430,4 +1430,6 @@ dependencies = [
  "regex",
  "regex-syntax",
  "serde",
- "serde_json",
+ "serde_json",
+ "spm_precompiled",
+ "thiserror",
