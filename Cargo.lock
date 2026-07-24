@@ -1426,4 +1426,6 @@ dependencies = [
  "paste",
  "rand",
  "rayon",
- "rayon-cond",
+ "rayon-cond",
+ "regex",
+ "regex-syntax",
