@@ -1432,4 +1432,6 @@ dependencies = [
  "serde",
  "serde_json",
  "spm_precompiled",
- "thiserror",
+ "thiserror",
+ "unicode-normalization-alignments",
+ "unicode-segmentation",
