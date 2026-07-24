@@ -1420,4 +1420,6 @@ dependencies = [
  "indicatif",
  "itertools",
  "log",
- "macro_rules_attribute",
+ "macro_rules_attribute",
+ "monostate",
+ "onig",
