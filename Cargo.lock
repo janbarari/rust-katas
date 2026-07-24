@@ -1438,4 +1438,6 @@ dependencies = [
  "unicode_categories",
 ]
 
-[[package]]
+[[package]]
+name = "tokio"
+version = "1.54.1"
