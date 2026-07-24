@@ -1428,4 +1428,6 @@ dependencies = [
  "rayon",
  "rayon-cond",
  "regex",
- "regex-syntax",
+ "regex-syntax",
+ "serde",
+ "serde_json",
