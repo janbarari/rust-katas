@@ -1434,4 +1434,6 @@ dependencies = [
  "spm_precompiled",
  "thiserror",
  "unicode-normalization-alignments",
- "unicode-segmentation",
+ "unicode-segmentation",
+ "unicode_categories",
+]
