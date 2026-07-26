@@ -1462,4 +1462,6 @@ dependencies = [
  "smallvec",
 ]
 
-[[package]]
+[[package]]
+name = "unicode-segmentation"
+version = "1.14.0"
