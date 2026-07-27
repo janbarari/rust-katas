@@ -1502,4 +1502,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "wasm-bindgen"
+name = "wasm-bindgen"
+version = "0.2.130"
+source = "registry+https://github.com/rust-lang/crates.io-index"
