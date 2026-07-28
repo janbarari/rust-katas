@@ -1524,4 +1524,6 @@ dependencies = [
  "wasm-bindgen",
 ]
 
-[[package]]
+[[package]]
+name = "wasm-bindgen-macro"
+version = "0.2.130"
