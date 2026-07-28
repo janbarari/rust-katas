@@ -1520,4 +1520,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5e14e0327cb5368ad60ccb22d04a9827a693c95a926d8d125e9fa39e0baec501"
 dependencies = [
  "js-sys",
- "tokio",
+ "tokio",
+ "wasm-bindgen",
+]
