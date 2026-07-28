@@ -1522,4 +1522,6 @@ dependencies = [
  "js-sys",
  "tokio",
  "wasm-bindgen",
-]
+]
+
+[[package]]
