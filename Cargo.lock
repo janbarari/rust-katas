@@ -1510,4 +1510,6 @@ dependencies = [
  "cfg-if",
  "rustversion",
  "wasm-bindgen-macro",
- "wasm-bindgen-shared",
+ "wasm-bindgen-shared",
+]
+
