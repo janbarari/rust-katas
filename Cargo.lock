@@ -1544,4 +1544,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.10",
- "wasm-bindgen-shared",
+ "wasm-bindgen-shared",
+]
+
