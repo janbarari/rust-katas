@@ -1540,4 +1540,6 @@ version = "0.2.130"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a"
 dependencies = [
- "bumpalo",
+ "bumpalo",
+ "proc-macro2",
+ "quote",
