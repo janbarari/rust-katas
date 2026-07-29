@@ -1546,4 +1546,6 @@ dependencies = [
  "syn 3.0.10",
  "wasm-bindgen-shared",
 ]
-
+
+[[package]]
+name = "wasm-bindgen-shared"
