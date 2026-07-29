@@ -1556,4 +1556,6 @@ dependencies = [
  "unicode-ident",
 ]
 
-[[package]]
+[[package]]
+name = "wayland-sys"
+version = "0.31.11"
