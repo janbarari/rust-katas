@@ -1594,4 +1594,6 @@ version = "31.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "317ad7329421c30fe5a69a906f730dc07af8a20df6341d9289fcff9af7a9b4cf"
 dependencies = [
- "arrayvec",
+ "arrayvec",
+ "bitflags",
+ "bytemuck",
