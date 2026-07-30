@@ -1596,4 +1596,6 @@ checksum = "317ad7329421c30fe5a69a906f730dc07af8a20df6341d9289fcff9af7a9b4cf"
 dependencies = [
  "arrayvec",
  "bitflags",
- "bytemuck",
+ "bytemuck",
+ "cfg-if",
+ "cfg_aliases",
