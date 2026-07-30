@@ -1588,4 +1588,6 @@ dependencies = [
  "wasm-bindgen",
 ]
 
-[[package]]
+[[package]]
+name = "wgpu"
+version = "31.0.1"
