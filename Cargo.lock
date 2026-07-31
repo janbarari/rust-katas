@@ -1600,4 +1600,6 @@ dependencies = [
  "cfg-if",
  "cfg_aliases",
  "concurrent-queue",
- "document-features",
+ "document-features",
+ "hashbrown 0.17.2",
+ "js-sys",
