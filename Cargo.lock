@@ -1610,4 +1610,6 @@ dependencies = [
  "smallvec",
  "static_assertions",
  "wasm-bindgen",
- "wasm-bindgen-futures",
+ "wasm-bindgen-futures",
+ "web-sys",
+ "wgpu-core",
