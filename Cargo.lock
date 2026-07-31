@@ -1608,4 +1608,6 @@ dependencies = [
  "profiling",
  "raw-window-handle",
  "smallvec",
- "static_assertions",
+ "static_assertions",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
