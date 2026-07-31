@@ -1612,4 +1612,6 @@ dependencies = [
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
- "wgpu-core",
+ "wgpu-core",
+ "wgpu-hal",
+ "wgpu-sync",
