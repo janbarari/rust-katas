@@ -1604,4 +1604,6 @@ dependencies = [
  "hashbrown 0.17.2",
  "js-sys",
  "log",
- "naga",
+ "naga",
+ "profiling",
+ "raw-window-handle",
