@@ -1618,4 +1618,6 @@ dependencies = [
  "wgpu-types",
 ]
 
-[[package]]
+[[package]]
+name = "wgpu-core"
+version = "31.0.1"
