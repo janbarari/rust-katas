@@ -1598,4 +1598,6 @@ dependencies = [
  "bitflags",
  "bytemuck",
  "cfg-if",
- "cfg_aliases",
+ "cfg_aliases",
+ "concurrent-queue",
+ "document-features",
