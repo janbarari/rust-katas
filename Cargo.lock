@@ -1606,4 +1606,6 @@ dependencies = [
  "log",
  "naga",
  "profiling",
- "raw-window-handle",
+ "raw-window-handle",
+ "smallvec",
+ "static_assertions",
