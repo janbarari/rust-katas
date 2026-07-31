@@ -1602,4 +1602,6 @@ dependencies = [
  "concurrent-queue",
  "document-features",
  "hashbrown 0.17.2",
- "js-sys",
+ "js-sys",
+ "log",
+ "naga",
