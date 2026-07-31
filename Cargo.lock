@@ -1614,4 +1614,6 @@ dependencies = [
  "web-sys",
  "wgpu-core",
  "wgpu-hal",
- "wgpu-sync",
+ "wgpu-sync",
+ "wgpu-types",
+]
