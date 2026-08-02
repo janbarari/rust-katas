@@ -1650,4 +1650,6 @@ dependencies = [
  "wgpu-hal",
  "wgpu-naga-bridge",
  "wgpu-sync",
- "wgpu-types",
+ "wgpu-types",
+]
+
