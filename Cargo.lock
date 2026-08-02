@@ -1654,4 +1654,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "wgpu-core-deps-apple"
+name = "wgpu-core-deps-apple"
+version = "31.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
