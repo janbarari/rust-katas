@@ -1642,4 +1642,6 @@ dependencies = [
  "rustc-hash",
  "scopeguard",
  "smallvec",
- "thiserror",
+ "thiserror",
+ "wgpu-core-deps-apple",
+ "wgpu-core-deps-emscripten",
