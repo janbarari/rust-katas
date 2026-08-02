@@ -1628,4 +1628,6 @@ dependencies = [
  "bit-set",
  "bit-vec",
  "bitflags",
- "bytemuck",
+ "bytemuck",
+ "cfg_aliases",
+ "document-features",
