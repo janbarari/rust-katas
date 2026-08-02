@@ -1630,4 +1630,6 @@ dependencies = [
  "bitflags",
  "bytemuck",
  "cfg_aliases",
- "document-features",
+ "document-features",
+ "hashbrown 0.17.2",
+ "indexmap",
