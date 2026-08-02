@@ -1632,4 +1632,6 @@ dependencies = [
  "cfg_aliases",
  "document-features",
  "hashbrown 0.17.2",
- "indexmap",
+ "indexmap",
+ "log",
+ "naga",
