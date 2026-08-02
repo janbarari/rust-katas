@@ -1638,4 +1638,6 @@ dependencies = [
  "naga-types",
  "num-traits",
  "profiling",
- "raw-window-handle",
+ "raw-window-handle",
+ "rustc-hash",
+ "scopeguard",
