@@ -1652,4 +1652,6 @@ dependencies = [
  "wgpu-sync",
  "wgpu-types",
 ]
-
+
+[[package]]
+name = "wgpu-core-deps-apple"
