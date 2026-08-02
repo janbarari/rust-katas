@@ -1648,4 +1648,6 @@ dependencies = [
  "wgpu-core-deps-linux-android-bsd",
  "wgpu-core-deps-windows",
  "wgpu-hal",
- "wgpu-naga-bridge",
+ "wgpu-naga-bridge",
+ "wgpu-sync",
+ "wgpu-types",
