@@ -1680,4 +1680,6 @@ dependencies = [
  "wgpu-hal",
 ]
 
-[[package]]
+[[package]]
+name = "wgpu-core-deps-windows"
+version = "31.0.1"
