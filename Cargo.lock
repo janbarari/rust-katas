@@ -1672,4 +1672,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "wgpu-core-deps-linux-android-bsd"
+name = "wgpu-core-deps-linux-android-bsd"
+version = "31.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
