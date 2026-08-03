@@ -1670,4 +1670,6 @@ checksum = "dbc2a9ba7de68873a70ed524f73df471bd8feab47c60993cd265a397972f8dee"
 dependencies = [
  "wgpu-hal",
 ]
-
+
+[[package]]
+name = "wgpu-core-deps-linux-android-bsd"
