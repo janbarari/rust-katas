@@ -1710,4 +1710,6 @@ dependencies = [
  "hashbrown 0.17.2",
  "js-sys",
  "khronos-egl",
- "libc",
+ "libc",
+ "libloading",
+ "log",
