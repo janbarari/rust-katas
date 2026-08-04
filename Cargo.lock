@@ -1698,4 +1698,6 @@ dependencies = [
  "android_system_properties",
  "arrayvec",
  "ash",
- "bit-set",
+ "bit-set",
+ "bitflags",
+ "block2",
