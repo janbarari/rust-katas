@@ -1700,4 +1700,6 @@ dependencies = [
  "ash",
  "bit-set",
  "bitflags",
- "block2",
+ "block2",
+ "bytemuck",
+ "cfg-if",
