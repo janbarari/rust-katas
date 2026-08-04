@@ -1708,4 +1708,6 @@ dependencies = [
  "glutin_wgl_sys",
  "gpu-allocator",
  "hashbrown 0.17.2",
- "js-sys",
+ "js-sys",
+ "khronos-egl",
+ "libc",
