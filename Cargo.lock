@@ -1690,4 +1690,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "wgpu-hal"
+name = "wgpu-hal"
+version = "31.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
