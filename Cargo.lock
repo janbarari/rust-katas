@@ -1688,4 +1688,6 @@ checksum = "e74fbf1552b6da5fde02f849a941b88f3758e739f1a4d28eef9a5bce03b7a0c9"
 dependencies = [
  "wgpu-hal",
 ]
-
+
+[[package]]
+name = "wgpu-hal"
