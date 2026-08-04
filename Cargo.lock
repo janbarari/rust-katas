@@ -1704,4 +1704,6 @@ dependencies = [
  "bytemuck",
  "cfg-if",
  "cfg_aliases",
- "glow",
+ "glow",
+ "glutin_wgl_sys",
+ "gpu-allocator",
