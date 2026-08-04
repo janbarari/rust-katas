@@ -1712,4 +1712,6 @@ dependencies = [
  "khronos-egl",
  "libc",
  "libloading",
- "log",
+ "log",
+ "naga",
+ "naga-types",
