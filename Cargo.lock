@@ -1706,4 +1706,6 @@ dependencies = [
  "cfg_aliases",
  "glow",
  "glutin_wgl_sys",
- "gpu-allocator",
+ "gpu-allocator",
+ "hashbrown 0.17.2",
+ "js-sys",
