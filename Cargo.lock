@@ -1762,4 +1762,6 @@ dependencies = [
  "cfg-if",
  "lock_api",
  "once_cell",
- "parking_lot",
+ "parking_lot",
+ "portable-atomic",
+ "portable-atomic-util",
