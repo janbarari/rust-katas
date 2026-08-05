@@ -1736,4 +1736,6 @@ dependencies = [
  "wayland-sys",
  "web-sys",
  "wgpu-naga-bridge",
- "wgpu-sync",
+ "wgpu-sync",
+ "wgpu-types",
+ "windows",
