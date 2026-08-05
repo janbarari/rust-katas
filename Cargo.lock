@@ -1726,4 +1726,6 @@ dependencies = [
  "profiling",
  "range-alloc",
  "raw-window-handle",
- "raw-window-metal",
+ "raw-window-metal",
+ "renderdoc-sys",
+ "scopeguard",
