@@ -1732,4 +1732,6 @@ dependencies = [
  "smallvec",
  "static_assertions",
  "thiserror",
- "wasm-bindgen",
+ "wasm-bindgen",
+ "wayland-sys",
+ "web-sys",
