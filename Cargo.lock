@@ -1744,4 +1744,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "wgpu-naga-bridge"
+name = "wgpu-naga-bridge"
+version = "31.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
