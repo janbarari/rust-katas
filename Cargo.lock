@@ -1724,4 +1724,6 @@ dependencies = [
  "objc2-quartz-core",
  "ordered-float",
  "profiling",
- "range-alloc",
+ "range-alloc",
+ "raw-window-handle",
+ "raw-window-metal",
