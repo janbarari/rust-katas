@@ -1742,4 +1742,6 @@ dependencies = [
  "windows-core",
  "windows-result",
 ]
-
+
+[[package]]
+name = "wgpu-naga-bridge"
