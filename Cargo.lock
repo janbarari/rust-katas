@@ -1738,4 +1738,6 @@ dependencies = [
  "wgpu-naga-bridge",
  "wgpu-sync",
  "wgpu-types",
- "windows",
+ "windows",
+ "windows-core",
+ "windows-result",
