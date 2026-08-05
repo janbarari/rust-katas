@@ -1728,4 +1728,6 @@ dependencies = [
  "raw-window-handle",
  "raw-window-metal",
  "renderdoc-sys",
- "scopeguard",
+ "scopeguard",
+ "smallvec",
+ "static_assertions",
