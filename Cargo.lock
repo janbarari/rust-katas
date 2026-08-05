@@ -1734,4 +1734,6 @@ dependencies = [
  "thiserror",
  "wasm-bindgen",
  "wayland-sys",
- "web-sys",
+ "web-sys",
+ "wgpu-naga-bridge",
+ "wgpu-sync",
