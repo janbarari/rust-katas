@@ -1752,4 +1752,6 @@ dependencies = [
  "naga",
  "wgpu-types",
 ]
-
+
+[[package]]
+name = "wgpu-sync"
