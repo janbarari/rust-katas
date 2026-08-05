@@ -1730,4 +1730,6 @@ dependencies = [
  "renderdoc-sys",
  "scopeguard",
  "smallvec",
- "static_assertions",
+ "static_assertions",
+ "thiserror",
+ "wasm-bindgen",
