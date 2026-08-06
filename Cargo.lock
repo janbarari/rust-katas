@@ -1774,4 +1774,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0862eb6089dfbf04cf0a669346e700bd80299dba6c523c648b0d3fa57b155878"
 dependencies = [
  "bitflags",
- "bytemuck",
+ "bytemuck",
+ "js-sys",
+ "log",
