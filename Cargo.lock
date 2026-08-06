@@ -1780,4 +1780,6 @@ dependencies = [
  "macro_rules_attribute",
  "naga-types",
  "raw-window-handle",
- "static_assertions",
+ "static_assertions",
+ "web-sys",
+]
