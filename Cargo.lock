@@ -1766,4 +1766,6 @@ dependencies = [
  "portable-atomic",
  "portable-atomic-util",
 ]
-
+
+[[package]]
+name = "wgpu-types"
