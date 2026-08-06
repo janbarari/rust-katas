@@ -1776,4 +1776,6 @@ dependencies = [
  "bitflags",
  "bytemuck",
  "js-sys",
- "log",
+ "log",
+ "macro_rules_attribute",
+ "naga-types",
