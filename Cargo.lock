@@ -1824,4 +1824,6 @@ dependencies = [
  "windows-interface",
  "windows-link 0.2.1",
  "windows-result",
- "windows-strings",
+ "windows-strings",
+]
+
