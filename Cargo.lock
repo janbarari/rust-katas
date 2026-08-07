@@ -1826,4 +1826,6 @@ dependencies = [
  "windows-result",
  "windows-strings",
 ]
-
+
+[[package]]
+name = "windows-future"
