@@ -1806,4 +1806,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "windows-collections"
+name = "windows-collections"
+version = "0.3.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
