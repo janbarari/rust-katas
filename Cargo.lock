@@ -1804,4 +1804,6 @@ dependencies = [
  "windows-future",
  "windows-numerics",
 ]
-
+
+[[package]]
+name = "windows-collections"
