@@ -1814,4 +1814,6 @@ dependencies = [
  "windows-core",
 ]
 
-[[package]]
+[[package]]
+name = "windows-core"
+version = "0.62.2"
