@@ -1840,4 +1840,5 @@ dependencies = [
 
 [[package]]
 name = "windows-implement"
-version = "0.60.2"
+version = "0.60.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
