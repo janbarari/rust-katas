@@ -1839,4 +1839,5 @@ dependencies = [
 ]
 
 [[package]]
-name = "windows-implement"
+name = "windows-implement"
+version = "0.60.2"
