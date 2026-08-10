@@ -1850,4 +1850,5 @@ dependencies = [
 ]
 
 [[package]]
-name = "windows-interface"
+name = "windows-interface"
+version = "0.59.3"
