@@ -1851,4 +1851,5 @@ dependencies = [
 
 [[package]]
 name = "windows-interface"
-version = "0.59.3"
+version = "0.59.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
