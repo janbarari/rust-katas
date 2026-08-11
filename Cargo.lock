@@ -1873,4 +1873,5 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
 
 [[package]]
-name = "windows-numerics"
+name = "windows-numerics"
+version = "0.3.1"
