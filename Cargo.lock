@@ -1883,4 +1883,5 @@ dependencies = [
 ]
 
 [[package]]
-name = "windows-result"
+name = "windows-result"
+version = "0.4.1"
