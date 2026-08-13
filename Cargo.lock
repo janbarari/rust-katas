@@ -1901,4 +1901,5 @@ dependencies = [
 ]
 
 [[package]]
-name = "windows-sys"
+name = "windows-sys"
+version = "0.61.2"
