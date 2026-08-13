@@ -1892,4 +1892,5 @@ dependencies = [
 ]
 
 [[package]]
-name = "windows-strings"
+name = "windows-strings"
+version = "0.5.1"
