@@ -1902,4 +1902,5 @@ dependencies = [
 
 [[package]]
 name = "windows-sys"
-version = "0.61.2"
+version = "0.61.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
