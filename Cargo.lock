@@ -1919,4 +1919,5 @@ dependencies = [
 ]
 
 [[package]]
-name = "wit-bindgen"
+name = "wit-bindgen"
+version = "0.57.1"
