@@ -1918,4 +1918,5 @@ dependencies = [
  "windows-link 0.2.1",
 ]
 
-[[package]]
+[[package]]
+name = "wit-bindgen"
