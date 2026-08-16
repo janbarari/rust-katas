@@ -1939,4 +1939,5 @@ dependencies = [
  "zerocopy-derive",
 ]
 
-[[package]]
+[[package]]
+name = "zerocopy-derive"
