@@ -1,2 +1,3 @@
 [package]
-name = "rust-katas"
+name = "rust-katas"
+version = "0.1.0"
