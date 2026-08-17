@@ -1951,4 +1951,5 @@ dependencies = [
 ]
 
 [[package]]
-name = "zmij"
+name = "zmij"
+version = "1.0.23"
