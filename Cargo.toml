@@ -4,4 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-anyhow = "1.0.105"
+anyhow = "1.0.105"
+bytemuck = { version = "1.25.2", features = ["derive"] }
