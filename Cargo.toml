@@ -19,4 +19,5 @@ path = "src/qwen3/main.rs"
 
 [[bin]]
 name = "two_sum"
-path = "src/two_sum.rs"
+path = "src/two_sum.rs"
+
