@@ -14,4 +14,5 @@ tokenizers = "0.23.2"
 wgpu = "31.0.1"
 
 [[bin]]
-name = "qwen3"
+name = "qwen3"
+path = "src/qwen3/main.rs"
