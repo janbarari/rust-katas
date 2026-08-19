@@ -21,4 +21,5 @@ path = "src/qwen3/main.rs"
 name = "two_sum"
 path = "src/two_sum.rs"
 
-[profile.dev]
+[profile.dev]
+opt-level = 3
