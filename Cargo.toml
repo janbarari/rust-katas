@@ -22,4 +22,4 @@ name = "two_sum"
 path = "src/two_sum.rs"
 
 [profile.dev]
-opt-level = 3
+opt-level = 3
