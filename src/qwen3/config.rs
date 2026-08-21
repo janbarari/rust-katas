@@ -16,3 +16,4 @@ pub struct ModelConfig {
     pub vocab_size: usize,
     pub rms_norm_eps: f32,
     pub rope_theta: f32,
+    /// Multiplier used to stretch positions for linear RoPE scaling.
