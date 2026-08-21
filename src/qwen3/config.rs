@@ -13,3 +13,4 @@ pub struct ModelConfig {
     pub num_key_value_heads: usize,
     pub max_position_embeddings: usize,
     head_dim: usize,
+    pub vocab_size: usize,
