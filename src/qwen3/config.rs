@@ -10,3 +10,4 @@ pub struct ModelConfig {
     pub intermediate_size: usize,
     pub num_hidden_layers: usize,
     pub num_attention_heads: usize,
+    pub num_key_value_heads: usize,
