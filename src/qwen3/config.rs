@@ -8,3 +8,4 @@ use std::path::Path;
 pub struct ModelConfig {
     pub hidden_size: usize,
     pub intermediate_size: usize,
+    pub num_hidden_layers: usize,
