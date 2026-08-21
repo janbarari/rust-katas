@@ -5,3 +5,4 @@ use serde::Deserialize;
 use std::path::Path;
 
 #[derive(Debug, Clone)]
+pub struct ModelConfig {
