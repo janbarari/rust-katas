@@ -1,3 +1,4 @@
 //! Parsing for the model's `config.json` and `generation_config.json`.
 
 use anyhow::{Context, Result, bail};
+use serde::Deserialize;
