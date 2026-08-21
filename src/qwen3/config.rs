@@ -15,3 +15,4 @@ pub struct ModelConfig {
     head_dim: usize,
     pub vocab_size: usize,
     pub rms_norm_eps: f32,
+    pub rope_theta: f32,
