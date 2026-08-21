@@ -7,3 +7,4 @@ use std::path::Path;
 #[derive(Debug, Clone)]
 pub struct ModelConfig {
     pub hidden_size: usize,
+    pub intermediate_size: usize,
