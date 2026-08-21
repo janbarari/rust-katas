@@ -14,3 +14,4 @@ pub struct ModelConfig {
     pub max_position_embeddings: usize,
     head_dim: usize,
     pub vocab_size: usize,
+    pub rms_norm_eps: f32,
