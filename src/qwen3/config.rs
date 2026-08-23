@@ -25,3 +25,4 @@ struct RawModelConfig {
     hidden_size: usize,
     intermediate_size: usize,
     num_hidden_layers: usize,
+    num_attention_heads: usize,
