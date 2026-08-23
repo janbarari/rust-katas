@@ -19,3 +19,5 @@ pub struct ModelConfig {
     /// Multiplier used to stretch positions for linear RoPE scaling.
     pub rope_scaling_factor: f64,
 }
+
+#[derive(Deserialize)]
