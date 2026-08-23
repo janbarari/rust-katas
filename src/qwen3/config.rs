@@ -33,3 +33,4 @@ struct RawModelConfig {
     head_dim: Option<usize>,
     vocab_size: usize,
     rms_norm_eps: f32,
+    rope_theta: f32,
