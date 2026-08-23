@@ -21,3 +21,4 @@ pub struct ModelConfig {
 }
 
 #[derive(Deserialize)]
+struct RawModelConfig {
