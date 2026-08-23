@@ -22,3 +22,4 @@ pub struct ModelConfig {
 
 #[derive(Deserialize)]
 struct RawModelConfig {
+    hidden_size: usize,
