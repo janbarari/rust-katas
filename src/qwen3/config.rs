@@ -18,3 +18,4 @@ pub struct ModelConfig {
     pub rope_theta: f32,
     /// Multiplier used to stretch positions for linear RoPE scaling.
     pub rope_scaling_factor: f64,
+}
