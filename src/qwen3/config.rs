@@ -28,3 +28,4 @@ struct RawModelConfig {
     num_attention_heads: usize,
     num_key_value_heads: usize,
     #[serde(default = "default_max_position_embeddings")]
+    max_position_embeddings: usize,
