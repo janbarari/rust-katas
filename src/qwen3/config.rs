@@ -24,3 +24,4 @@ pub struct ModelConfig {
 struct RawModelConfig {
     hidden_size: usize,
     intermediate_size: usize,
+    num_hidden_layers: usize,
