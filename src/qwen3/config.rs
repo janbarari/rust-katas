@@ -31,3 +31,4 @@ struct RawModelConfig {
     max_position_embeddings: usize,
     #[serde(default)]
     head_dim: Option<usize>,
+    vocab_size: usize,
