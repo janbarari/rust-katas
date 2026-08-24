@@ -45,3 +45,5 @@ struct RawRopeScaling {
     rope_type: Option<String>,
     factor: Option<f64>,
 }
+
+fn default_max_position_embeddings() -> usize {
