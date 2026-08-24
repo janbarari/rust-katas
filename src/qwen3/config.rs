@@ -40,3 +40,4 @@ struct RawModelConfig {
 
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]
+struct RawRopeScaling {
