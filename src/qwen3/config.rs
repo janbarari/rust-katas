@@ -35,3 +35,4 @@ struct RawModelConfig {
     rms_norm_eps: f32,
     rope_theta: f32,
     #[serde(default)]
+    rope_scaling: Option<RawRopeScaling>,
