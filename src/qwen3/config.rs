@@ -37,3 +37,5 @@ struct RawModelConfig {
     #[serde(default)]
     rope_scaling: Option<RawRopeScaling>,
 }
+
+#[derive(Deserialize)]
