@@ -47,3 +47,4 @@ struct RawRopeScaling {
 }
 
 fn default_max_position_embeddings() -> usize {
+    4096
