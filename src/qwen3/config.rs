@@ -43,3 +43,4 @@ struct RawModelConfig {
 struct RawRopeScaling {
     #[serde(alias = "type")]
     rope_type: Option<String>,
+    factor: Option<f64>,
