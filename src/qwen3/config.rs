@@ -52,3 +52,4 @@ fn default_max_position_embeddings() -> usize {
 
 impl ModelConfig {
     pub fn load(dir: &Path) -> Result<Self> {
+        let path = dir.join("config.json");
