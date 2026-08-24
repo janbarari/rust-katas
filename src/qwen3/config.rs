@@ -42,3 +42,4 @@ struct RawModelConfig {
 #[serde(deny_unknown_fields)]
 struct RawRopeScaling {
     #[serde(alias = "type")]
+    rope_type: Option<String>,
