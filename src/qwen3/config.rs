@@ -36,3 +36,4 @@ struct RawModelConfig {
     rope_theta: f32,
     #[serde(default)]
     rope_scaling: Option<RawRopeScaling>,
+}
