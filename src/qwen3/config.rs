@@ -56,3 +56,4 @@ impl ModelConfig {
         let text = std::fs::read_to_string(&path)
             .with_context(|| format!("reading model config {}", path.display()))?;
         let raw: RawModelConfig = serde_json::from_str(&text)
+            .with_context(|| format!("parsing model config {}", path.display()))?;
