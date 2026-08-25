@@ -54,3 +54,4 @@ impl ModelConfig {
     pub fn load(dir: &Path) -> Result<Self> {
         let path = dir.join("config.json");
         let text = std::fs::read_to_string(&path)
+            .with_context(|| format!("reading model config {}", path.display()))?;
