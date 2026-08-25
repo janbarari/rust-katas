@@ -58,3 +58,4 @@ impl ModelConfig {
         let raw: RawModelConfig = serde_json::from_str(&text)
             .with_context(|| format!("parsing model config {}", path.display()))?;
         Self::from_raw(raw).with_context(|| format!("validating model config {}", path.display()))
+    }
