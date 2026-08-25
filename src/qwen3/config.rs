@@ -59,3 +59,5 @@ impl ModelConfig {
             .with_context(|| format!("parsing model config {}", path.display()))?;
         Self::from_raw(raw).with_context(|| format!("validating model config {}", path.display()))
     }
+
+    fn from_raw(raw: RawModelConfig) -> Result<Self> {
