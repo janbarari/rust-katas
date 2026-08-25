@@ -62,3 +62,4 @@ impl ModelConfig {
 
     fn from_raw(raw: RawModelConfig) -> Result<Self> {
         for (name, value) in [
+            ("hidden_size", raw.hidden_size),
