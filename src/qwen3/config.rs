@@ -70,3 +70,4 @@ impl ModelConfig {
             ("max_position_embeddings", raw.max_position_embeddings),
             ("vocab_size", raw.vocab_size),
         ] {
+            if value == 0 {
