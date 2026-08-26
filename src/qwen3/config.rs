@@ -77,3 +77,5 @@ impl ModelConfig {
                 bail!("{name} ({value}) exceeds the GPU shader's u32 limit");
             }
         }
+
+        if raw.num_attention_heads % raw.num_key_value_heads != 0 {
