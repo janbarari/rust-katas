@@ -74,3 +74,4 @@ impl ModelConfig {
                 bail!("{name} must be greater than zero");
             }
             if value > u32::MAX as usize {
+                bail!("{name} ({value}) exceeds the GPU shader's u32 limit");
