@@ -68,3 +68,4 @@ impl ModelConfig {
             ("num_attention_heads", raw.num_attention_heads),
             ("num_key_value_heads", raw.num_key_value_heads),
             ("max_position_embeddings", raw.max_position_embeddings),
+            ("vocab_size", raw.vocab_size),
