@@ -81,3 +81,4 @@ impl ModelConfig {
         if raw.num_attention_heads % raw.num_key_value_heads != 0 {
             bail!(
                 "num_attention_heads ({}) must be divisible by num_key_value_heads ({}) for attention head mapping",
+                raw.num_attention_heads,
