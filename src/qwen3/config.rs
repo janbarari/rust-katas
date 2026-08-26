@@ -73,3 +73,4 @@ impl ModelConfig {
             if value == 0 {
                 bail!("{name} must be greater than zero");
             }
+            if value > u32::MAX as usize {
