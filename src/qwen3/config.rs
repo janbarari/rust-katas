@@ -79,3 +79,4 @@ impl ModelConfig {
         }
 
         if raw.num_attention_heads % raw.num_key_value_heads != 0 {
+            bail!(
