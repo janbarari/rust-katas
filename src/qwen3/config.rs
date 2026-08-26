@@ -71,3 +71,4 @@ impl ModelConfig {
             ("vocab_size", raw.vocab_size),
         ] {
             if value == 0 {
+                bail!("{name} must be greater than zero");
