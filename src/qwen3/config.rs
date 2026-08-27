@@ -92,3 +92,4 @@ impl ModelConfig {
                 if raw.hidden_size % raw.num_attention_heads != 0 {
                     bail!(
                         "hidden_size ({}) must be divisible by num_attention_heads ({}) when head_dim is not specified",
+                        raw.hidden_size,
