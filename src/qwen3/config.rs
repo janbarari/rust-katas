@@ -99,3 +99,4 @@ impl ModelConfig {
                 raw.hidden_size / raw.num_attention_heads
             }
         };
+        if head_dim < 2 || head_dim % 2 != 0 {
