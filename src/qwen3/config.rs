@@ -84,3 +84,4 @@ impl ModelConfig {
                 raw.num_attention_heads,
                 raw.num_key_value_heads
             );
+        }
