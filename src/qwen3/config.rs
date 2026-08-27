@@ -97,3 +97,4 @@ impl ModelConfig {
                     );
                 }
                 raw.hidden_size / raw.num_attention_heads
+            }
