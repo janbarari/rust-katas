@@ -88,3 +88,4 @@ impl ModelConfig {
 
         let head_dim = match raw.head_dim {
             Some(head_dim) => head_dim,
+            None => {
