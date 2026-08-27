@@ -89,3 +89,4 @@ impl ModelConfig {
         let head_dim = match raw.head_dim {
             Some(head_dim) => head_dim,
             None => {
+                if raw.hidden_size % raw.num_attention_heads != 0 {
