@@ -85,3 +85,5 @@ impl ModelConfig {
                 raw.num_key_value_heads
             );
         }
+
+        let head_dim = match raw.head_dim {
