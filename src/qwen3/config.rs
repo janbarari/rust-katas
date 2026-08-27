@@ -101,3 +101,4 @@ impl ModelConfig {
         };
         if head_dim < 2 || head_dim % 2 != 0 {
             bail!("head_dim ({head_dim}) must be a positive even number for RoPE");
+        }
