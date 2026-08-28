@@ -112,3 +112,4 @@ impl ModelConfig {
         let kv_dim = raw
             .num_key_value_heads
             .checked_mul(head_dim)
+            .context("key/value attention dimension overflows usize")?;
