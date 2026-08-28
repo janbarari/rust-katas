@@ -109,3 +109,4 @@ impl ModelConfig {
             .num_attention_heads
             .checked_mul(head_dim)
             .context("query attention dimension overflows usize")?;
+        let kv_dim = raw
