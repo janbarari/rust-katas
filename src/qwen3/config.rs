@@ -114,3 +114,4 @@ impl ModelConfig {
             .checked_mul(head_dim)
             .context("key/value attention dimension overflows usize")?;
         if query_dim > u32::MAX as usize || kv_dim > u32::MAX as usize {
+            bail!("attention dimensions exceed the GPU shader's u32 limit");
