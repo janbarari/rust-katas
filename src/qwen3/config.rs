@@ -108,3 +108,4 @@ impl ModelConfig {
         let query_dim = raw
             .num_attention_heads
             .checked_mul(head_dim)
+            .context("query attention dimension overflows usize")?;
