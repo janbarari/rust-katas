@@ -113,3 +113,4 @@ impl ModelConfig {
             .num_key_value_heads
             .checked_mul(head_dim)
             .context("key/value attention dimension overflows usize")?;
+        if query_dim > u32::MAX as usize || kv_dim > u32::MAX as usize {
