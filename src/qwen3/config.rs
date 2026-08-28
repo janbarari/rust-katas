@@ -105,3 +105,4 @@ impl ModelConfig {
         if head_dim > u32::MAX as usize {
             bail!("head_dim ({head_dim}) exceeds the GPU shader's u32 limit");
         }
+        let query_dim = raw
