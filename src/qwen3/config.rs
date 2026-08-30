@@ -122,3 +122,4 @@ impl ModelConfig {
             bail!(
                 "hidden_size ({}) must be even for the GPU matrix kernels",
                 raw.hidden_size
+            );
