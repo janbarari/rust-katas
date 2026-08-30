@@ -119,3 +119,4 @@ impl ModelConfig {
 
         // The matrix-vector shader consumes inputs in pairs of bf16 values.
         if raw.hidden_size % 2 != 0 {
+            bail!(
