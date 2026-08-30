@@ -125,3 +125,4 @@ impl ModelConfig {
             );
         }
         if raw.intermediate_size % 2 != 0 {
+            bail!(
