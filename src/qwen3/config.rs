@@ -126,3 +126,4 @@ impl ModelConfig {
         }
         if raw.intermediate_size % 2 != 0 {
             bail!(
+                "intermediate_size ({}) must be even for the GPU matrix kernels",
