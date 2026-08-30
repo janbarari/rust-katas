@@ -124,3 +124,4 @@ impl ModelConfig {
                 raw.hidden_size
             );
         }
+        if raw.intermediate_size % 2 != 0 {
