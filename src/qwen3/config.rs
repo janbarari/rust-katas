@@ -144,3 +144,4 @@ impl ModelConfig {
                     .rope_type
                     .as_deref()
                     .context("rope_scaling must specify rope_type (or legacy type)")?;
+                match rope_type {
