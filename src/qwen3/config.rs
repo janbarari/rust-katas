@@ -141,3 +141,4 @@ impl ModelConfig {
             None => 1.0,
             Some(scaling) => {
                 let rope_type = scaling
+                    .rope_type
