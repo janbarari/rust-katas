@@ -142,3 +142,4 @@ impl ModelConfig {
             Some(scaling) => {
                 let rope_type = scaling
                     .rope_type
+                    .as_deref()
