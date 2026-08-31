@@ -130,3 +130,4 @@ impl ModelConfig {
                 raw.intermediate_size
             );
         }
+        if !raw.rms_norm_eps.is_finite() || raw.rms_norm_eps <= 0.0 {
