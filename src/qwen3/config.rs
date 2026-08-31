@@ -138,3 +138,4 @@ impl ModelConfig {
         }
 
         let rope_scaling_factor = match raw.rope_scaling {
+            None => 1.0,
