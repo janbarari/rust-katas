@@ -134,3 +134,4 @@ impl ModelConfig {
             bail!("rms_norm_eps must be finite and greater than zero");
         }
         if !raw.rope_theta.is_finite() || raw.rope_theta <= 0.0 {
+            bail!("rope_theta must be finite and greater than zero");
