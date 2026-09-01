@@ -156,3 +156,4 @@ impl ModelConfig {
                             .context("linear rope_scaling must specify factor")?;
                         if !factor.is_finite() || factor < 1.0 {
                             bail!("linear rope_scaling factor must be finite and at least 1");
+                        }
