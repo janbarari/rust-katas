@@ -152,3 +152,4 @@ impl ModelConfig {
                     },
                     "linear" => {
                         let factor = scaling
+                            .factor
