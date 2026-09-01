@@ -151,3 +151,4 @@ impl ModelConfig {
                         Some(_) => bail!("rope_scaling type 'default' only supports factor 1"),
                     },
                     "linear" => {
+                        let factor = scaling
