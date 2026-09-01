@@ -154,3 +154,4 @@ impl ModelConfig {
                         let factor = scaling
                             .factor
                             .context("linear rope_scaling must specify factor")?;
+                        if !factor.is_finite() || factor < 1.0 {
