@@ -147,3 +147,4 @@ impl ModelConfig {
                 match rope_type {
                     "default" => match scaling.factor {
                         None => 1.0,
+                        Some(factor) if factor == 1.0 => 1.0,
