@@ -146,3 +146,4 @@ impl ModelConfig {
                     .context("rope_scaling must specify rope_type (or legacy type)")?;
                 match rope_type {
                     "default" => match scaling.factor {
+                        None => 1.0,
