@@ -162,3 +162,4 @@ impl ModelConfig {
                     other => bail!(
                         "unsupported rope_scaling type '{other}'; supported types are 'default' and 'linear'"
                     ),
+                }
