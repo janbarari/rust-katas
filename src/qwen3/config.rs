@@ -149,3 +149,4 @@ impl ModelConfig {
                         None => 1.0,
                         Some(factor) if factor == 1.0 => 1.0,
                         Some(_) => bail!("rope_scaling type 'default' only supports factor 1"),
+                    },
