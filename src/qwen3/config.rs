@@ -158,3 +158,4 @@ impl ModelConfig {
                             bail!("linear rope_scaling factor must be finite and at least 1");
                         }
                         factor
+                    }
