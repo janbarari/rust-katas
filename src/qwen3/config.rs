@@ -159,3 +159,4 @@ impl ModelConfig {
                         }
                         factor
                     }
+                    other => bail!(
