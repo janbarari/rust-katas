@@ -153,3 +153,4 @@ impl ModelConfig {
                     "linear" => {
                         let factor = scaling
                             .factor
+                            .context("linear rope_scaling must specify factor")?;
