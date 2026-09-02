@@ -174,3 +174,4 @@ impl ModelConfig {
             num_key_value_heads: raw.num_key_value_heads,
             max_position_embeddings: raw.max_position_embeddings,
             head_dim,
+            vocab_size: raw.vocab_size,
