@@ -167,3 +167,4 @@ impl ModelConfig {
         };
 
         Ok(Self {
+            hidden_size: raw.hidden_size,
