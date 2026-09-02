@@ -175,3 +175,4 @@ impl ModelConfig {
             max_position_embeddings: raw.max_position_embeddings,
             head_dim,
             vocab_size: raw.vocab_size,
+            rms_norm_eps: raw.rms_norm_eps,
