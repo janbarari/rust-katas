@@ -172,3 +172,4 @@ impl ModelConfig {
             num_hidden_layers: raw.num_hidden_layers,
             num_attention_heads: raw.num_attention_heads,
             num_key_value_heads: raw.num_key_value_heads,
+            max_position_embeddings: raw.max_position_embeddings,
