@@ -165,3 +165,5 @@ impl ModelConfig {
                 }
             }
         };
+
+        Ok(Self {
