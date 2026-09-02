@@ -168,3 +168,4 @@ impl ModelConfig {
 
         Ok(Self {
             hidden_size: raw.hidden_size,
+            intermediate_size: raw.intermediate_size,
