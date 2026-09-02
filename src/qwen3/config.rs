@@ -170,3 +170,4 @@ impl ModelConfig {
             hidden_size: raw.hidden_size,
             intermediate_size: raw.intermediate_size,
             num_hidden_layers: raw.num_hidden_layers,
+            num_attention_heads: raw.num_attention_heads,
