@@ -184,3 +184,4 @@ impl ModelConfig {
     pub fn head_dim(&self) -> usize {
         self.head_dim
     }
+}
