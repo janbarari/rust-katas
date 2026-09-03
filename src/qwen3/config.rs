@@ -187,3 +187,4 @@ impl ModelConfig {
 }
 
 #[derive(Deserialize)]
+#[serde(untagged)]
