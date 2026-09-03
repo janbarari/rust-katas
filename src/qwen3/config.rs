@@ -185,3 +185,5 @@ impl ModelConfig {
         self.head_dim
     }
 }
+
+#[derive(Deserialize)]
