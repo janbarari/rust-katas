@@ -189,3 +189,4 @@ impl ModelConfig {
 #[derive(Deserialize)]
 #[serde(untagged)]
 enum OneOrMany {
+    One(u32),
