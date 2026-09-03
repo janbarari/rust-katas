@@ -177,3 +177,4 @@ impl ModelConfig {
             vocab_size: raw.vocab_size,
             rms_norm_eps: raw.rms_norm_eps,
             rope_theta: raw.rope_theta,
+            rope_scaling_factor,
