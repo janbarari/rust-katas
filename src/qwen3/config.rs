@@ -188,3 +188,4 @@ impl ModelConfig {
 
 #[derive(Deserialize)]
 #[serde(untagged)]
+enum OneOrMany {
