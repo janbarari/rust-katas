@@ -190,3 +190,4 @@ impl ModelConfig {
 #[serde(untagged)]
 enum OneOrMany {
     One(u32),
+    Many(Vec<u32>),
