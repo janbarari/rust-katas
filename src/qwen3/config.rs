@@ -180,3 +180,5 @@ impl ModelConfig {
             rope_scaling_factor,
         })
     }
+
+    pub fn head_dim(&self) -> usize {
