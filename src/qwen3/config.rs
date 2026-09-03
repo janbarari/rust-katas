@@ -179,3 +179,4 @@ impl ModelConfig {
             rope_theta: raw.rope_theta,
             rope_scaling_factor,
         })
+    }
