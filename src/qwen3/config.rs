@@ -194,3 +194,4 @@ enum OneOrMany {
 }
 
 #[derive(Deserialize)]
+struct RawGenerationConfig {
