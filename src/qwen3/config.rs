@@ -192,3 +192,5 @@ enum OneOrMany {
     One(u32),
     Many(Vec<u32>),
 }
+
+#[derive(Deserialize)]
