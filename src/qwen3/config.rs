@@ -204,3 +204,4 @@ pub struct GenerationConfig {
 
 impl GenerationConfig {
     pub fn load(dir: &Path) -> Result<Self> {
+        let text = std::fs::read_to_string(dir.join("generation_config.json"))?;
