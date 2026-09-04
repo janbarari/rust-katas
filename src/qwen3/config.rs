@@ -203,3 +203,4 @@ pub struct GenerationConfig {
 }
 
 impl GenerationConfig {
+    pub fn load(dir: &Path) -> Result<Self> {
