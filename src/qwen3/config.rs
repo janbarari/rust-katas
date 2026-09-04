@@ -200,3 +200,4 @@ struct RawGenerationConfig {
 
 pub struct GenerationConfig {
     pub eos_token_ids: Vec<u32>,
+}
