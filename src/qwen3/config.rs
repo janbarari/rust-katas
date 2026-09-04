@@ -211,3 +211,4 @@ impl GenerationConfig {
             OneOrMany::Many(ids) => ids,
         };
         Ok(Self { eos_token_ids })
+    }
