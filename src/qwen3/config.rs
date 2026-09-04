@@ -197,3 +197,5 @@ enum OneOrMany {
 struct RawGenerationConfig {
     eos_token_id: OneOrMany,
 }
+
+pub struct GenerationConfig {
