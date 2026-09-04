@@ -196,3 +196,4 @@ enum OneOrMany {
 #[derive(Deserialize)]
 struct RawGenerationConfig {
     eos_token_id: OneOrMany,
+}
