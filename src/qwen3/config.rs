@@ -209,3 +209,4 @@ impl GenerationConfig {
         let eos_token_ids = match raw.eos_token_id {
             OneOrMany::One(id) => vec![id],
             OneOrMany::Many(ids) => ids,
+        };
