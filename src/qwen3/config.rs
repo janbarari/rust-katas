@@ -210,3 +210,4 @@ impl GenerationConfig {
             OneOrMany::One(id) => vec![id],
             OneOrMany::Many(ids) => ids,
         };
+        Ok(Self { eos_token_ids })
