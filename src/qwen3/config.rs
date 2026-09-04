@@ -206,3 +206,4 @@ impl GenerationConfig {
     pub fn load(dir: &Path) -> Result<Self> {
         let text = std::fs::read_to_string(dir.join("generation_config.json"))?;
         let raw: RawGenerationConfig = serde_json::from_str(&text)?;
+        let eos_token_ids = match raw.eos_token_id {
