@@ -9,3 +9,4 @@
 use crate::config::ModelConfig;
 use crate::weights::Weights;
 use anyhow::{bail, Context, Result};
+use wgpu::util::DeviceExt;
