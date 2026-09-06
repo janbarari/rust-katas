@@ -1,0 +1,1 @@
+//! GPU backend. The Qwen3 forward pass runs as wgpu compute shaders (Vulkan or
