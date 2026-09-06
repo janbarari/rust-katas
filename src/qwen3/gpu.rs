@@ -3,3 +3,4 @@
 //! one command buffer per decode step or bounded command buffers for prompt
 //! prefill. Only the next token ID is read back.
 //!
+//! Matrix weights are kept in bf16 in VRAM (half the memory traffic of f32,
