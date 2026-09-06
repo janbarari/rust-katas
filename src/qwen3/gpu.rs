@@ -1,3 +1,4 @@
 //! GPU backend. The Qwen3 forward pass runs as wgpu compute shaders (Vulkan or
 //! DX12 on Windows). Weights and the KV cache stay in VRAM; per token we submit
 //! one command buffer per decode step or bounded command buffers for prompt
+//! prefill. Only the next token ID is read back.
