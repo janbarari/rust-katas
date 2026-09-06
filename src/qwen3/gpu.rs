@@ -5,3 +5,5 @@
 //!
 //! Matrix weights are kept in bf16 in VRAM (half the memory traffic of f32,
 //! which is what limits decoding speed). Norm weights and activations are f32.
+
+use crate::config::ModelConfig;
