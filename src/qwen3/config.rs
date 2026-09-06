@@ -212,3 +212,4 @@ impl GenerationConfig {
         };
         Ok(Self { eos_token_ids })
     }
+}
