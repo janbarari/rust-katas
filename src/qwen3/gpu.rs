@@ -19,3 +19,4 @@ use wgpu::{
 };
 
 const WG: u32 = 256;
+const ATT_CHUNK: u32 = 128;
