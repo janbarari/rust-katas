@@ -20,3 +20,4 @@ use wgpu::{
 
 const WG: u32 = 256;
 const ATT_CHUNK: u32 = 128;
+const PREFILL_BATCH: usize = 32;
