@@ -33,3 +33,4 @@ const K_MLP_GATE_UP: usize = 5;
 const K_ADD: usize = 6;
 const K_ATTENTION_REDUCE: usize = 7;
 const K_ARGMAX_LOCAL: usize = 8;
+const K_ARGMAX_FINAL: usize = 9;
