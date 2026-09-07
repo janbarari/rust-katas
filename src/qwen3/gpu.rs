@@ -24,3 +24,4 @@ const PREFILL_BATCH: usize = 32;
 const INITIAL_CACHE_CAPACITY: usize = 128;
 
 // Indices into the pipeline table; must match ENTRY_POINTS.
+const K_EMBED: usize = 0;
