@@ -28,3 +28,4 @@ const K_EMBED: usize = 0;
 const K_RMS_NORM: usize = 1;
 const K_MATVEC: usize = 2;
 const K_ROPE: usize = 3;
+const K_ATTENTION: usize = 4;
