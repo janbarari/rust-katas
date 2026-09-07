@@ -17,3 +17,5 @@ use wgpu::{
     CommandEncoderDescriptor, ComputePassDescriptor, ComputePipeline, ComputePipelineDescriptor,
     Device, MapMode, PipelineLayoutDescriptor, PollType, Queue, ShaderStages,
 };
+
+const WG: u32 = 256;
