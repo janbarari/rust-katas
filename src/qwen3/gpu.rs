@@ -22,3 +22,5 @@ const WG: u32 = 256;
 const ATT_CHUNK: u32 = 128;
 const PREFILL_BATCH: usize = 32;
 const INITIAL_CACHE_CAPACITY: usize = 128;
+
+// Indices into the pipeline table; must match ENTRY_POINTS.
