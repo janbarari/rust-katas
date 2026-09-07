@@ -25,3 +25,4 @@ const INITIAL_CACHE_CAPACITY: usize = 128;
 
 // Indices into the pipeline table; must match ENTRY_POINTS.
 const K_EMBED: usize = 0;
+const K_RMS_NORM: usize = 1;
