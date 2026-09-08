@@ -45,3 +45,4 @@ const ENTRY_POINTS: [&str; 10] = [
     "k_attention_reduce",
     "k_argmax_local",
     "k_argmax_final",
+];
