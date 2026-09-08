@@ -43,3 +43,4 @@ const ENTRY_POINTS: [&str; 10] = [
     "k_mlp_gate_up",
     "k_add",
     "k_attention_reduce",
+    "k_argmax_local",
