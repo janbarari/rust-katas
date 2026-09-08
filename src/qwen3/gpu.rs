@@ -39,3 +39,4 @@ const ENTRY_POINTS: [&str; 10] = [
     "k_rms_norm",
     "k_matvec",
     "k_rope",
+    "k_attention",
