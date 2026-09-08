@@ -42,3 +42,4 @@ const ENTRY_POINTS: [&str; 10] = [
     "k_attention",
     "k_mlp_gate_up",
     "k_add",
+    "k_attention_reduce",
