@@ -46,3 +46,5 @@ const ENTRY_POINTS: [&str; 10] = [
     "k_argmax_local",
     "k_argmax_final",
 ];
+
+struct Op {
