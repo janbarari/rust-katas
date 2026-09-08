@@ -40,3 +40,4 @@ const ENTRY_POINTS: [&str; 10] = [
     "k_matvec",
     "k_rope",
     "k_attention",
+    "k_mlp_gate_up",
