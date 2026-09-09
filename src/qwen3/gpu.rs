@@ -61,3 +61,4 @@ fn create_bind_group(
     layout: &BindGroupLayout,
     dyn_buf: &Buffer,
     params: &Buffer,
+    buffers: &[Buffer; 6],
