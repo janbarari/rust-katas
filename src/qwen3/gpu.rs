@@ -63,3 +63,4 @@ fn create_bind_group(
     params: &Buffer,
     buffers: &[Buffer; 6],
 ) -> BindGroup {
+    let mut entries = vec![
