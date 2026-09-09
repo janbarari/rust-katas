@@ -65,3 +65,4 @@ fn create_bind_group(
 ) -> BindGroup {
     let mut entries = vec![
         BindGroupEntry { binding: 0, resource: params.as_entire_binding() },
+        BindGroupEntry {
