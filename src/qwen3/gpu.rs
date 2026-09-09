@@ -55,3 +55,5 @@ struct Op {
     dyn_buf: Buffer,
     buffers: [Buffer; 6],
 }
+
+fn create_bind_group(
