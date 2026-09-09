@@ -52,3 +52,4 @@ struct Op {
     bind: BindGroup,
     groups: [u32; 3],
     params: Buffer,
+    dyn_buf: Buffer,
