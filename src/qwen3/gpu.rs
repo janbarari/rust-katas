@@ -53,3 +53,4 @@ struct Op {
     groups: [u32; 3],
     params: Buffer,
     dyn_buf: Buffer,
+    buffers: [Buffer; 6],
