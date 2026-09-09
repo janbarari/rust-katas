@@ -51,3 +51,4 @@ struct Op {
     kernel: usize,
     bind: BindGroup,
     groups: [u32; 3],
+    params: Buffer,
