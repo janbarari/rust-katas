@@ -60,3 +60,4 @@ fn create_bind_group(
     device: &Device,
     layout: &BindGroupLayout,
     dyn_buf: &Buffer,
+    params: &Buffer,
