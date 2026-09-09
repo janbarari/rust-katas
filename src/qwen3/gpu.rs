@@ -48,3 +48,4 @@ const ENTRY_POINTS: [&str; 10] = [
 ];
 
 struct Op {
+    kernel: usize,
