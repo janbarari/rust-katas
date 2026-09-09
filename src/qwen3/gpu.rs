@@ -54,3 +54,4 @@ struct Op {
     params: Buffer,
     dyn_buf: Buffer,
     buffers: [Buffer; 6],
+}
