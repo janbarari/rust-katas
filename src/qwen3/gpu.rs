@@ -62,3 +62,4 @@ fn create_bind_group(
     dyn_buf: &Buffer,
     params: &Buffer,
     buffers: &[Buffer; 6],
+) -> BindGroup {
