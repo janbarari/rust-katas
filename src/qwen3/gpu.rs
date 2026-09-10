@@ -67,3 +67,4 @@ fn create_bind_group(
         BindGroupEntry { binding: 0, resource: params.as_entire_binding() },
         BindGroupEntry {
             binding: 1,
+            resource: BindingResource::Buffer(BufferBinding {
