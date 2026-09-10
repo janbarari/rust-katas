@@ -71,3 +71,4 @@ fn create_bind_group(
                 buffer: dyn_buf,
                 offset: 0,
                 size: std::num::NonZeroU64::new(16),
+            }),
