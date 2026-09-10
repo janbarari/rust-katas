@@ -69,3 +69,4 @@ fn create_bind_group(
             binding: 1,
             resource: BindingResource::Buffer(BufferBinding {
                 buffer: dyn_buf,
+                offset: 0,
