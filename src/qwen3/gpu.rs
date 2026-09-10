@@ -68,3 +68,4 @@ fn create_bind_group(
         BindGroupEntry {
             binding: 1,
             resource: BindingResource::Buffer(BufferBinding {
+                buffer: dyn_buf,
