@@ -70,3 +70,4 @@ fn create_bind_group(
             resource: BindingResource::Buffer(BufferBinding {
                 buffer: dyn_buf,
                 offset: 0,
+                size: std::num::NonZeroU64::new(16),
