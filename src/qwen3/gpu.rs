@@ -75,3 +75,4 @@ fn create_bind_group(
         },
     ];
     for (i, slot) in buffers.iter().enumerate() {
+        entries.push(BindGroupEntry {
