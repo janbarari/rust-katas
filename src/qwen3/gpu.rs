@@ -73,3 +73,4 @@ fn create_bind_group(
                 size: std::num::NonZeroU64::new(16),
             }),
         },
+    ];
