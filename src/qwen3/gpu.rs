@@ -85,3 +85,4 @@ fn create_bind_group(
         layout,
         entries: &entries,
     })
+}
