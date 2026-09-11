@@ -82,3 +82,4 @@ fn create_bind_group(
     }
     device.create_bind_group(&BindGroupDescriptor {
         label: None,
+        layout,
