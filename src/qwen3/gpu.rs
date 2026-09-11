@@ -78,3 +78,4 @@ fn create_bind_group(
         entries.push(BindGroupEntry {
             binding: 2 + i as u32,
             resource: slot.as_entire_binding(),
+        });
