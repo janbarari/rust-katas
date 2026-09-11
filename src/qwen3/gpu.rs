@@ -88,3 +88,4 @@ fn create_bind_group(
 }
 
 fn substitute_buffer(buffer: &Buffer, replacements: &[(Buffer, Buffer)]) -> Buffer {
+    replacements
