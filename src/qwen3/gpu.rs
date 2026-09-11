@@ -80,3 +80,4 @@ fn create_bind_group(
             resource: slot.as_entire_binding(),
         });
     }
+    device.create_bind_group(&BindGroupDescriptor {
