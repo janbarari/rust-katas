@@ -77,3 +77,4 @@ fn create_bind_group(
     for (i, slot) in buffers.iter().enumerate() {
         entries.push(BindGroupEntry {
             binding: 2 + i as u32,
+            resource: slot.as_entire_binding(),
