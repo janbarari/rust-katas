@@ -93,3 +93,5 @@ fn substitute_buffer(buffer: &Buffer, replacements: &[(Buffer, Buffer)]) -> Buff
         .find(|(old, _)| old == buffer)
         .map_or_else(|| buffer.clone(), |(_, new)| new.clone())
 }
+
+impl Op {
