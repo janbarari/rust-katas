@@ -103,3 +103,4 @@ impl Op {
         replacements: &[(Buffer, Buffer)],
     ) {
         self.dyn_buf = dyn_buf.clone();
+        self.buffers = std::array::from_fn(|i| substitute_buffer(&self.buffers[i], replacements));
