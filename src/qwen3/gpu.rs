@@ -95,3 +95,4 @@ fn substitute_buffer(buffer: &Buffer, replacements: &[(Buffer, Buffer)]) -> Buff
 }
 
 impl Op {
+    fn rebind(
