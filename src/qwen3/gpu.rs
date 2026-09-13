@@ -98,3 +98,4 @@ impl Op {
     fn rebind(
         &mut self,
         device: &Device,
+        layout: &BindGroupLayout,
