@@ -100,3 +100,4 @@ impl Op {
         device: &Device,
         layout: &BindGroupLayout,
         dyn_buf: &Buffer,
+        replacements: &[(Buffer, Buffer)],
