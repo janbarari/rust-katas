@@ -102,3 +102,4 @@ impl Op {
         dyn_buf: &Buffer,
         replacements: &[(Buffer, Buffer)],
     ) {
+        self.dyn_buf = dyn_buf.clone();
