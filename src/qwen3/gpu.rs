@@ -99,3 +99,4 @@ impl Op {
         &mut self,
         device: &Device,
         layout: &BindGroupLayout,
+        dyn_buf: &Buffer,
