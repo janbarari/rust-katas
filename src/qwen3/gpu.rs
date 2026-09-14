@@ -107,3 +107,5 @@ impl Op {
         self.bind = create_bind_group(device, layout, &self.dyn_buf, &self.params, &self.buffers);
     }
 }
+
+pub struct GpuModel {
