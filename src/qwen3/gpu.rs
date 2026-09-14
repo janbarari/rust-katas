@@ -118,3 +118,4 @@ pub struct GpuModel {
     /// Dispatches for the final norm and output projection.
     head: Vec<Op>,
     dyn_buf: Buffer,
+    dyn_stride: u64,
