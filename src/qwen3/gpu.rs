@@ -119,3 +119,4 @@ pub struct GpuModel {
     head: Vec<Op>,
     dyn_buf: Buffer,
     dyn_stride: u64,
+    k_cache: Vec<Buffer>,
