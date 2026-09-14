@@ -104,3 +104,4 @@ impl Op {
     ) {
         self.dyn_buf = dyn_buf.clone();
         self.buffers = std::array::from_fn(|i| substitute_buffer(&self.buffers[i], replacements));
+        self.bind = create_bind_group(device, layout, &self.dyn_buf, &self.params, &self.buffers);
