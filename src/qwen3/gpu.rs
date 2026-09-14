@@ -111,3 +111,4 @@ impl Op {
 pub struct GpuModel {
     device: Device,
     queue: Queue,
+    pipes: Vec<ComputePipeline>,
