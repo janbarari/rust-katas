@@ -114,3 +114,4 @@ pub struct GpuModel {
     pipes: Vec<ComputePipeline>,
     layout: BindGroupLayout,
     /// Dispatches for embedding and all transformer layers.
+    body: Vec<Op>,
