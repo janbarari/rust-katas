@@ -129,3 +129,4 @@ pub struct GpuModel {
     head_dim: usize,
     token_id: Buffer,
     staging: Buffer,
+    pos: u32,
