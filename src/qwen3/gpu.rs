@@ -123,3 +123,4 @@ pub struct GpuModel {
     v_cache: Vec<Buffer>,
     attn_partials: Buffer,
     cache_capacity: usize,
+    max_ctx: usize,
