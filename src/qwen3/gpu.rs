@@ -132,3 +132,5 @@ pub struct GpuModel {
     pos: u32,
     pub adapter_name: String,
 }
+
+fn ceil_div(n: u32, d: u32) -> u32 {
