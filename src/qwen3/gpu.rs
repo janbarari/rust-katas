@@ -136,3 +136,5 @@ pub struct GpuModel {
 fn ceil_div(n: u32, d: u32) -> u32 {
     n.div_ceil(d)
 }
+
+/// One workgroup per output row; rows are split over x and y to stay under
