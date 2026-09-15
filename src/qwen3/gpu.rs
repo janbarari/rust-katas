@@ -128,3 +128,4 @@ pub struct GpuModel {
     num_attention_heads: usize,
     head_dim: usize,
     token_id: Buffer,
+    staging: Buffer,
