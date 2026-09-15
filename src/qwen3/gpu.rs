@@ -124,3 +124,4 @@ pub struct GpuModel {
     attn_partials: Buffer,
     cache_capacity: usize,
     max_ctx: usize,
+    kv_dim: usize,
