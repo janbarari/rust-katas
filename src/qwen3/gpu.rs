@@ -131,3 +131,4 @@ pub struct GpuModel {
     staging: Buffer,
     pos: u32,
     pub adapter_name: String,
+}
