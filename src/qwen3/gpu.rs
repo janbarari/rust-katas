@@ -125,3 +125,4 @@ pub struct GpuModel {
     cache_capacity: usize,
     max_ctx: usize,
     kv_dim: usize,
+    num_attention_heads: usize,
