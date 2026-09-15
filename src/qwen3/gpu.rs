@@ -127,3 +127,4 @@ pub struct GpuModel {
     kv_dim: usize,
     num_attention_heads: usize,
     head_dim: usize,
+    token_id: Buffer,
