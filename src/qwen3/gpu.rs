@@ -142,3 +142,5 @@ fn ceil_div(n: u32, d: u32) -> u32 {
 fn matvec_groups(rows: u32) -> [u32; 3] {
     [rows.min(65535), ceil_div(rows, 65535), 1]
 }
+
+fn upload_f32(device: &Device, data: &[f32], label: &str) -> Buffer {
