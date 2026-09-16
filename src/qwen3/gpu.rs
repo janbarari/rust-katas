@@ -140,3 +140,4 @@ fn ceil_div(n: u32, d: u32) -> u32 {
 /// One workgroup per output row; rows are split over x and y to stay under
 /// the 65535-per-dimension dispatch limit.
 fn matvec_groups(rows: u32) -> [u32; 3] {
+    [rows.min(65535), ceil_div(rows, 65535), 1]
