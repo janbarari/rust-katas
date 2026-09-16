@@ -147,3 +147,4 @@ fn upload_f32(device: &Device, data: &[f32], label: &str) -> Buffer {
     device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
         label: Some(label),
         contents: bytemuck::cast_slice(data),
+        usage: BufferUsages::STORAGE | BufferUsages::COPY_DST,
