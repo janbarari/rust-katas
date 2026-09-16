@@ -146,3 +146,4 @@ fn matvec_groups(rows: u32) -> [u32; 3] {
 fn upload_f32(device: &Device, data: &[f32], label: &str) -> Buffer {
     device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
         label: Some(label),
+        contents: bytemuck::cast_slice(data),
