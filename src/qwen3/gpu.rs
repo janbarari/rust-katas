@@ -149,3 +149,4 @@ fn upload_f32(device: &Device, data: &[f32], label: &str) -> Buffer {
         contents: bytemuck::cast_slice(data),
         usage: BufferUsages::STORAGE | BufferUsages::COPY_DST,
     })
+}
