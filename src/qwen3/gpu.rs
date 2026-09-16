@@ -150,3 +150,5 @@ fn upload_f32(device: &Device, data: &[f32], label: &str) -> Buffer {
         usage: BufferUsages::STORAGE | BufferUsages::COPY_DST,
     })
 }
+
+/// Uploads raw bf16 bytes unchanged. The shader reads them as packed u32 words.
