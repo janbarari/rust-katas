@@ -156,3 +156,4 @@ fn upload_bf16(device: &Device, bytes: &[u8], label: &str) -> Buffer {
     device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
         label: Some(label),
         contents: bytes,
+        usage: BufferUsages::STORAGE | BufferUsages::COPY_DST,
