@@ -155,3 +155,4 @@ fn upload_f32(device: &Device, data: &[f32], label: &str) -> Buffer {
 fn upload_bf16(device: &Device, bytes: &[u8], label: &str) -> Buffer {
     device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
         label: Some(label),
+        contents: bytes,
