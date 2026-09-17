@@ -157,3 +157,4 @@ fn upload_bf16(device: &Device, bytes: &[u8], label: &str) -> Buffer {
         label: Some(label),
         contents: bytes,
         usage: BufferUsages::STORAGE | BufferUsages::COPY_DST,
+    })
