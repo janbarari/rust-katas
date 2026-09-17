@@ -159,3 +159,5 @@ fn upload_bf16(device: &Device, bytes: &[u8], label: &str) -> Buffer {
         usage: BufferUsages::STORAGE | BufferUsages::COPY_DST,
     })
 }
+
+fn scratch(device: &Device, floats: usize, label: &str) -> Buffer {
