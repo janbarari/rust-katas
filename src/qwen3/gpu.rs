@@ -168,3 +168,5 @@ fn scratch(device: &Device, floats: usize, label: &str) -> Buffer {
         mapped_at_creation: false,
     })
 }
+
+fn init_device() -> Result<(Device, Queue, String)> {
