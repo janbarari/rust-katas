@@ -167,3 +167,4 @@ fn scratch(device: &Device, floats: usize, label: &str) -> Buffer {
         usage: BufferUsages::STORAGE | BufferUsages::COPY_SRC | BufferUsages::COPY_DST,
         mapped_at_creation: false,
     })
+}
