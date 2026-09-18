@@ -183,3 +183,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
         label: Some("qwen3"),
         // Weights are single bindings of up to ~300 MB; take the adapter's
         // full limits so large storage bindings are allowed.
+        required_limits: adapter.limits(),
