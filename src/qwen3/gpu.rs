@@ -170,3 +170,4 @@ fn scratch(device: &Device, floats: usize, label: &str) -> Buffer {
 }
 
 fn init_device() -> Result<(Device, Queue, String)> {
+    let instance = wgpu::Instance::new(wgpu::InstanceDescriptor::new_without_display_handle());
