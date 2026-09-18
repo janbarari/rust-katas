@@ -189,3 +189,5 @@ fn init_device() -> Result<(Device, Queue, String)> {
     .context("requesting GPU device")?;
     Ok((device, queue, format!("{} ({:?})", info.name, info.backend)))
 }
+
+/// Builds dispatches that all share one bind group layout (see shaders.wgsl).
