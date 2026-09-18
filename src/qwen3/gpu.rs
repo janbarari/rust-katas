@@ -172,3 +172,4 @@ fn scratch(device: &Device, floats: usize, label: &str) -> Buffer {
 fn init_device() -> Result<(Device, Queue, String)> {
     let instance = wgpu::Instance::new(wgpu::InstanceDescriptor::new_without_display_handle());
     let adapter = pollster::block_on(instance.request_adapter(&wgpu::RequestAdapterOptions {
+        power_preference: wgpu::PowerPreference::HighPerformance,
