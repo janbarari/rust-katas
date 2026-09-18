@@ -187,3 +187,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
         ..Default::default()
     }))
     .context("requesting GPU device")?;
+    Ok((device, queue, format!("{} ({:?})", info.name, info.backend)))
