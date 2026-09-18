@@ -174,3 +174,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
     let adapter = pollster::block_on(instance.request_adapter(&wgpu::RequestAdapterOptions {
         power_preference: wgpu::PowerPreference::HighPerformance,
         force_fallback_adapter: false,
+        compatible_surface: None,
