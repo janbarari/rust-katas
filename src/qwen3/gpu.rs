@@ -176,3 +176,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
         force_fallback_adapter: false,
         compatible_surface: None,
         apply_limit_buckets: false,
+    }))
