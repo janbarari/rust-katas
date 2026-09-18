@@ -182,3 +182,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
     let (device, queue) = pollster::block_on(adapter.request_device(&wgpu::DeviceDescriptor {
         label: Some("qwen3"),
         // Weights are single bindings of up to ~300 MB; take the adapter's
+        // full limits so large storage bindings are allowed.
