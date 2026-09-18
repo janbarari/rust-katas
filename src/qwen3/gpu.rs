@@ -177,3 +177,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
         compatible_surface: None,
         apply_limit_buckets: false,
     }))
+    .context("no GPU adapter found (is the Vulkan or DX12 driver installed?)")?;
