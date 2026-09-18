@@ -179,3 +179,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
     }))
     .context("no GPU adapter found (is the Vulkan or DX12 driver installed?)")?;
     let info = adapter.get_info();
+    let (device, queue) = pollster::block_on(adapter.request_device(&wgpu::DeviceDescriptor {
