@@ -185,3 +185,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
         // full limits so large storage bindings are allowed.
         required_limits: adapter.limits(),
         ..Default::default()
+    }))
