@@ -186,3 +186,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
         required_limits: adapter.limits(),
         ..Default::default()
     }))
+    .context("requesting GPU device")?;
