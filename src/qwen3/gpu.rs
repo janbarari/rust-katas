@@ -205,3 +205,4 @@ impl Builder<'_> {
         let params_buf = self.device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
             label: None,
             contents: bytemuck::cast_slice(&params),
+            usage: BufferUsages::UNIFORM,
