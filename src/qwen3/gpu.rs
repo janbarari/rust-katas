@@ -197,3 +197,5 @@ struct Builder<'a> {
     dyn_buf: &'a Buffer,
     ops: Vec<Op>,
 }
+
+impl Builder<'_> {
