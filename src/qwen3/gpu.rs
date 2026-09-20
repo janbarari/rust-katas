@@ -191,3 +191,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
 }
 
 /// Builds dispatches that all share one bind group layout (see shaders.wgsl).
+struct Builder<'a> {
