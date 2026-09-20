@@ -201,3 +201,4 @@ struct Builder<'a> {
 impl Builder<'_> {
     /// `bufs` are the storage slots: indices 0..5 are S0..S4 (f32 activations),
     /// index 5 is W (packed bf16 weights). `None` slots get a throwaway buffer.
+    fn push(&mut self, kernel: usize, params: [u32; 4], bufs: [Option<&Buffer>; 6], groups: [u32; 3]) {
