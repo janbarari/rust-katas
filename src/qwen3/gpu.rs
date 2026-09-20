@@ -196,3 +196,4 @@ struct Builder<'a> {
     layout: &'a BindGroupLayout,
     dyn_buf: &'a Buffer,
     ops: Vec<Op>,
+}
