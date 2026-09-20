@@ -195,3 +195,4 @@ struct Builder<'a> {
     device: &'a Device,
     layout: &'a BindGroupLayout,
     dyn_buf: &'a Buffer,
+    ops: Vec<Op>,
