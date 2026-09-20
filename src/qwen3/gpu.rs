@@ -203,3 +203,4 @@ impl Builder<'_> {
     /// index 5 is W (packed bf16 weights). `None` slots get a throwaway buffer.
     fn push(&mut self, kernel: usize, params: [u32; 4], bufs: [Option<&Buffer>; 6], groups: [u32; 3]) {
         let params_buf = self.device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
+            label: None,
