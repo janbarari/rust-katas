@@ -206,3 +206,4 @@ impl Builder<'_> {
             label: None,
             contents: bytemuck::cast_slice(&params),
             usage: BufferUsages::UNIFORM,
+        });
