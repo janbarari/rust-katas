@@ -207,3 +207,4 @@ impl Builder<'_> {
             contents: bytemuck::cast_slice(&params),
             usage: BufferUsages::UNIFORM,
         });
+        let slots = std::array::from_fn(|i| match bufs[i] {
