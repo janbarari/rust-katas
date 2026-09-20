@@ -199,3 +199,4 @@ struct Builder<'a> {
 }
 
 impl Builder<'_> {
+    /// `bufs` are the storage slots: indices 0..5 are S0..S4 (f32 activations),
