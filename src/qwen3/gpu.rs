@@ -204,3 +204,4 @@ impl Builder<'_> {
     fn push(&mut self, kernel: usize, params: [u32; 4], bufs: [Option<&Buffer>; 6], groups: [u32; 3]) {
         let params_buf = self.device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
             label: None,
+            contents: bytemuck::cast_slice(&params),
