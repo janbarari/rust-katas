@@ -194,3 +194,4 @@ fn init_device() -> Result<(Device, Queue, String)> {
 struct Builder<'a> {
     device: &'a Device,
     layout: &'a BindGroupLayout,
+    dyn_buf: &'a Buffer,
