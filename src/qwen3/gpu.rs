@@ -209,3 +209,4 @@ impl Builder<'_> {
         });
         let slots = std::array::from_fn(|i| match bufs[i] {
             Some(buf) => buf.clone(),
+            None => self.device.create_buffer(&BufferDescriptor {
