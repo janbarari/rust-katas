@@ -214,3 +214,4 @@ impl Builder<'_> {
                 size: 4,
                 usage: BufferUsages::STORAGE,
                 mapped_at_creation: false,
+            }),
