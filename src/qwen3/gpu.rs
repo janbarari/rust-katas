@@ -211,3 +211,4 @@ impl Builder<'_> {
             Some(buf) => buf.clone(),
             None => self.device.create_buffer(&BufferDescriptor {
                 label: None,
+                size: 4,
