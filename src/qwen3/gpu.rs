@@ -217,3 +217,4 @@ impl Builder<'_> {
             }),
         });
         let bind = create_bind_group(self.device, self.layout, self.dyn_buf, &params_buf, &slots);
+        self.ops.push(Op {
