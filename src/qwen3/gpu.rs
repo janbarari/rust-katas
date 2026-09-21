@@ -212,3 +212,4 @@ impl Builder<'_> {
             None => self.device.create_buffer(&BufferDescriptor {
                 label: None,
                 size: 4,
+                usage: BufferUsages::STORAGE,
