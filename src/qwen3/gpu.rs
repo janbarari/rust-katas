@@ -222,3 +222,4 @@ impl Builder<'_> {
             bind,
             groups,
             params: params_buf,
+            dyn_buf: self.dyn_buf.clone(),
