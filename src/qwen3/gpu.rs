@@ -223,3 +223,4 @@ impl Builder<'_> {
             groups,
             params: params_buf,
             dyn_buf: self.dyn_buf.clone(),
+            buffers: slots,
