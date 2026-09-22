@@ -221,3 +221,4 @@ impl Builder<'_> {
             kernel,
             bind,
             groups,
+            params: params_buf,
