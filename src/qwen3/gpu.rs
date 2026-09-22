@@ -231,3 +231,5 @@ impl Builder<'_> {
 impl GpuModel {
     pub fn load(cfg: &ModelConfig, w: &mut Weights) -> Result<Self> {
         let (device, queue, adapter_name) = init_device()?;
+
+        let configured_max_ctx = cfg.max_position_embeddings;
