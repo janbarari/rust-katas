@@ -220,3 +220,4 @@ impl Builder<'_> {
         self.ops.push(Op {
             kernel,
             bind,
+            groups,
