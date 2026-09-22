@@ -227,3 +227,5 @@ impl Builder<'_> {
         });
     }
 }
+
+impl GpuModel {
