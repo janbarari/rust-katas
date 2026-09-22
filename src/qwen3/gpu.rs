@@ -226,3 +226,4 @@ impl Builder<'_> {
             buffers: slots,
         });
     }
+}
