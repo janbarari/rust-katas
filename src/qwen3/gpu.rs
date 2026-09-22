@@ -229,3 +229,4 @@ impl Builder<'_> {
 }
 
 impl GpuModel {
+    pub fn load(cfg: &ModelConfig, w: &mut Weights) -> Result<Self> {
