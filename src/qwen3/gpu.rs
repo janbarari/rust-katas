@@ -225,3 +225,4 @@ impl Builder<'_> {
             dyn_buf: self.dyn_buf.clone(),
             buffers: slots,
         });
+    }
