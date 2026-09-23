@@ -247,3 +247,4 @@ impl GpuModel {
         let kv_dim = nkv * hd;
         let bytes_per_position = kv_dim.checked_mul(4).context("KV cache size overflow")?;
         if bytes_per_position == 0 {
+            bail!("model KV cache dimensions must be nonzero");
