@@ -236,3 +236,5 @@ impl GpuModel {
         if configured_max_ctx == 0 || configured_max_ctx > u32::MAX as usize {
             bail!("invalid model context length: {configured_max_ctx}");
         }
+
+        let h = cfg.hidden_size;
