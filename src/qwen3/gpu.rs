@@ -250,3 +250,4 @@ impl GpuModel {
             bail!("model KV cache dimensions must be nonzero");
         }
         let adapter_max_ctx = device.limits().max_storage_buffer_binding_size as usize
+            / bytes_per_position;
