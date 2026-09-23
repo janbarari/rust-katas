@@ -241,3 +241,4 @@ impl GpuModel {
         let hd = cfg.head_dim();
         let nh = cfg.num_attention_heads;
         let nkv = cfg.num_key_value_heads;
+        let inter = cfg.intermediate_size;
