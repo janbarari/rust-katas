@@ -251,3 +251,4 @@ impl GpuModel {
         }
         let adapter_max_ctx = device.limits().max_storage_buffer_binding_size as usize
             / bytes_per_position;
+        if adapter_max_ctx == 0 {
