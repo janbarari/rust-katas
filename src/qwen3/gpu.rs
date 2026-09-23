@@ -243,3 +243,4 @@ impl GpuModel {
         let nkv = cfg.num_key_value_heads;
         let inter = cfg.intermediate_size;
         let vocab = cfg.vocab_size;
+        let q_dim = nh * hd;
