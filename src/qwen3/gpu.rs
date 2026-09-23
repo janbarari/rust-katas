@@ -245,3 +245,4 @@ impl GpuModel {
         let vocab = cfg.vocab_size;
         let q_dim = nh * hd;
         let kv_dim = nkv * hd;
+        let bytes_per_position = kv_dim.checked_mul(4).context("KV cache size overflow")?;
