@@ -253,3 +253,4 @@ impl GpuModel {
             / bytes_per_position;
         if adapter_max_ctx == 0 {
             bail!("GPU storage binding limit is too small for one KV cache position");
+        }
