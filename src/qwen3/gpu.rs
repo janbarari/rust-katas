@@ -238,3 +238,4 @@ impl GpuModel {
         }
 
         let h = cfg.hidden_size;
+        let hd = cfg.head_dim();
