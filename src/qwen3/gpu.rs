@@ -265,3 +265,4 @@ impl GpuModel {
         let eps = cfg.rms_norm_eps.to_bits();
 
         // ---- weights (moved to VRAM one tensor at a time)
+        let embed = upload_bf16(
