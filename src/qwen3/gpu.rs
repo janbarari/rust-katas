@@ -257,3 +257,4 @@ impl GpuModel {
         let max_ctx = configured_max_ctx.min(adapter_max_ctx);
         if max_ctx < configured_max_ctx {
             eprintln!(
+                "GPU storage binding limit caps context at {max_ctx} tokens (model config: {configured_max_ctx})"
