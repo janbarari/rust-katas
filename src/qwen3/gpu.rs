@@ -260,3 +260,4 @@ impl GpuModel {
                 "GPU storage binding limit caps context at {max_ctx} tokens (model config: {configured_max_ctx})"
             );
         }
+        let cache_capacity = max_ctx.min(INITIAL_CACHE_CAPACITY);
