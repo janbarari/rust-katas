@@ -254,3 +254,4 @@ impl GpuModel {
         if adapter_max_ctx == 0 {
             bail!("GPU storage binding limit is too small for one KV cache position");
         }
+        let max_ctx = configured_max_ctx.min(adapter_max_ctx);
