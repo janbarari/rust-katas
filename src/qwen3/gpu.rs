@@ -262,3 +262,4 @@ impl GpuModel {
         }
         let cache_capacity = max_ctx.min(INITIAL_CACHE_CAPACITY);
         let half = hd / 2;
+        let eps = cfg.rms_norm_eps.to_bits();
