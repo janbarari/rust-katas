@@ -259,3 +259,4 @@ impl GpuModel {
             eprintln!(
                 "GPU storage binding limit caps context at {max_ctx} tokens (model config: {configured_max_ctx})"
             );
+        }
