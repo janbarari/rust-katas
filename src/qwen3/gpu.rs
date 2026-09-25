@@ -278,3 +278,4 @@ impl GpuModel {
                 w.take_bf16_bytes("lm_head.weight", &[vocab, h])?,
                 "lm_head",
             ))
+        } else {
