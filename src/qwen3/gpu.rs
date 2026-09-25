@@ -281,3 +281,4 @@ impl GpuModel {
         } else {
             None
         };
+        let lm_head = lm_head_own.as_ref().unwrap_or(&embed);
