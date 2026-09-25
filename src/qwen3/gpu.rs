@@ -270,3 +270,4 @@ impl GpuModel {
             w.take_bf16_bytes("model.embed_tokens.weight", &[vocab, h])?,
             "embed",
         );
+        // Tied output head: when the file has no separate lm_head, the embedding
