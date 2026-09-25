@@ -269,3 +269,4 @@ impl GpuModel {
             &device,
             w.take_bf16_bytes("model.embed_tokens.weight", &[vocab, h])?,
             "embed",
+        );
