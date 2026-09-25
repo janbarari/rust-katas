@@ -273,3 +273,4 @@ impl GpuModel {
         // Tied output head: when the file has no separate lm_head, the embedding
         // matrix is the output projection.
         let lm_head_own = if w.contains("lm_head.weight") {
+            Some(upload_bf16(
