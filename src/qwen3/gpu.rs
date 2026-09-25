@@ -280,3 +280,4 @@ impl GpuModel {
             ))
         } else {
             None
+        };
