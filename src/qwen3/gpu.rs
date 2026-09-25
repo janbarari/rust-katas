@@ -271,3 +271,4 @@ impl GpuModel {
             "embed",
         );
         // Tied output head: when the file has no separate lm_head, the embedding
+        // matrix is the output projection.
