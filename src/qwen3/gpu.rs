@@ -274,3 +274,4 @@ impl GpuModel {
         // matrix is the output projection.
         let lm_head_own = if w.contains("lm_head.weight") {
             Some(upload_bf16(
+                &device,
