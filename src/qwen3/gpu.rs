@@ -266,3 +266,4 @@ impl GpuModel {
 
         // ---- weights (moved to VRAM one tensor at a time)
         let embed = upload_bf16(
+            &device,
