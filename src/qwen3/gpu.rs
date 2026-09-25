@@ -279,3 +279,4 @@ impl GpuModel {
                 "lm_head",
             ))
         } else {
+            None
