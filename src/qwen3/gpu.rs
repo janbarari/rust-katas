@@ -268,3 +268,4 @@ impl GpuModel {
         let embed = upload_bf16(
             &device,
             w.take_bf16_bytes("model.embed_tokens.weight", &[vocab, h])?,
+            "embed",
