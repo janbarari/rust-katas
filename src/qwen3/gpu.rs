@@ -275,3 +275,4 @@ impl GpuModel {
         let lm_head_own = if w.contains("lm_head.weight") {
             Some(upload_bf16(
                 &device,
+                w.take_bf16_bytes("lm_head.weight", &[vocab, h])?,
