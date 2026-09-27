@@ -285,3 +285,4 @@ impl GpuModel {
 
         struct LayerBufs {
             input_norm: Buffer,
+            q: Buffer,
