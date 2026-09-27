@@ -288,3 +288,4 @@ impl GpuModel {
             q: Buffer,
             k: Buffer,
             v: Buffer,
+            o: Buffer,
