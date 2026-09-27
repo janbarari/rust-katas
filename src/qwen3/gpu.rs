@@ -294,3 +294,4 @@ impl GpuModel {
             post_norm: Buffer,
             gate_up: Buffer,
             down: Buffer,
+        }
