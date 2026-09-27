@@ -287,3 +287,4 @@ impl GpuModel {
             input_norm: Buffer,
             q: Buffer,
             k: Buffer,
+            v: Buffer,
