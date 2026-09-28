@@ -299,3 +299,4 @@ impl GpuModel {
         for i in 0..cfg.num_hidden_layers {
             let p = format!("model.layers.{i}");
             let mut gate_up_bytes = w
+                .take_bf16_bytes(&format!("{p}.mlp.gate_proj.weight"), &[inter, h])?
