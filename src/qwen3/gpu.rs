@@ -301,3 +301,4 @@ impl GpuModel {
             let mut gate_up_bytes = w
                 .take_bf16_bytes(&format!("{p}.mlp.gate_proj.weight"), &[inter, h])?
                 .to_vec();
+            gate_up_bytes.extend_from_slice(
