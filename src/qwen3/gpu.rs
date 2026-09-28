@@ -305,3 +305,4 @@ impl GpuModel {
                 w.take_bf16_bytes(&format!("{p}.mlp.up_proj.weight"), &[inter, h])?,
             );
             layers.push(LayerBufs {
+                input_norm: upload_f32(&device, &w.take(&format!("{p}.input_layernorm.weight"), &[h])?, "in_norm"),
