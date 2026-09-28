@@ -295,3 +295,4 @@ impl GpuModel {
             gate_up: Buffer,
             down: Buffer,
         }
+        let mut layers = Vec::with_capacity(cfg.num_hidden_layers);
