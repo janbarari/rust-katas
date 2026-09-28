@@ -310,3 +310,4 @@ impl GpuModel {
                 k: upload_bf16(&device, w.take_bf16_bytes(&format!("{p}.self_attn.k_proj.weight"), &[kv_dim, h])?, "k"),
                 v: upload_bf16(&device, w.take_bf16_bytes(&format!("{p}.self_attn.v_proj.weight"), &[kv_dim, h])?, "v"),
                 o: upload_bf16(&device, w.take_bf16_bytes(&format!("{p}.self_attn.o_proj.weight"), &[h, q_dim])?, "o"),
+                q_norm: upload_f32(&device, &w.take(&format!("{p}.self_attn.q_norm.weight"), &[hd])?, "q_norm"),
