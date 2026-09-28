@@ -298,3 +298,4 @@ impl GpuModel {
         let mut layers = Vec::with_capacity(cfg.num_hidden_layers);
         for i in 0..cfg.num_hidden_layers {
             let p = format!("model.layers.{i}");
+            let mut gate_up_bytes = w
