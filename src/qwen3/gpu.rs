@@ -318,3 +318,5 @@ impl GpuModel {
             });
         }
         let final_norm = upload_f32(&device, &w.take("model.norm.weight", &[h])?, "final_norm");
+
+        // ---- KV cache, scratch, and RoPE table
