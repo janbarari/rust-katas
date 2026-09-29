@@ -320,3 +320,4 @@ impl GpuModel {
         let final_norm = upload_f32(&device, &w.take("model.norm.weight", &[h])?, "final_norm");
 
         // ---- KV cache, scratch, and RoPE table
+        let k_cache: Vec<Buffer> = (0..cfg.num_hidden_layers)
