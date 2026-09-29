@@ -324,3 +324,4 @@ impl GpuModel {
             .map(|_| scratch(&device, cache_capacity * kv_dim, "k_cache"))
             .collect();
         let v_cache: Vec<Buffer> = (0..cfg.num_hidden_layers)
+            .map(|_| scratch(&device, cache_capacity * kv_dim, "v_cache"))
