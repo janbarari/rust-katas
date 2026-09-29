@@ -332,3 +332,4 @@ impl GpuModel {
         let k_raw = scratch(&device, kv_dim, "k_raw");
         let q_n = scratch(&device, q_dim, "q_n");
         let k_n = scratch(&device, kv_dim, "k_n");
+        let q_r = scratch(&device, q_dim, "q_r");
