@@ -327,3 +327,4 @@ impl GpuModel {
             .map(|_| scratch(&device, cache_capacity * kv_dim, "v_cache"))
             .collect();
         let x = scratch(&device, h, "x");
+        let xn = scratch(&device, h, "xn");
