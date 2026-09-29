@@ -315,3 +315,4 @@ impl GpuModel {
                 post_norm: upload_f32(&device, &w.take(&format!("{p}.post_attention_layernorm.weight"), &[h])?, "post_norm"),
                 gate_up: upload_bf16(&device, &gate_up_bytes, "gate_up"),
                 down: upload_bf16(&device, w.take_bf16_bytes(&format!("{p}.mlp.down_proj.weight"), &[h, inter])?, "down"),
+            });
