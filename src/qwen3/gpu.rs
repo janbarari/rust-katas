@@ -316,3 +316,4 @@ impl GpuModel {
                 gate_up: upload_bf16(&device, &gate_up_bytes, "gate_up"),
                 down: upload_bf16(&device, w.take_bf16_bytes(&format!("{p}.mlp.down_proj.weight"), &[h, inter])?, "down"),
             });
+        }
