@@ -317,3 +317,4 @@ impl GpuModel {
                 down: upload_bf16(&device, w.take_bf16_bytes(&format!("{p}.mlp.down_proj.weight"), &[h, inter])?, "down"),
             });
         }
+        let final_norm = upload_f32(&device, &w.take("model.norm.weight", &[h])?, "final_norm");
