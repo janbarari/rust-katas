@@ -336,3 +336,4 @@ impl GpuModel {
         let attn = scratch(&device, q_dim, "attn");
         let attn_partials = scratch(
             &device,
+            nh * cache_capacity.div_ceil(ATT_CHUNK as usize) * (hd + 2),
