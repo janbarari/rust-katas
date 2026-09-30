@@ -346,3 +346,4 @@ impl GpuModel {
         let argmax_partials = ceil_div(vocab as u32, WG) as usize;
         let argmax_values = scratch(&device, argmax_partials, "argmax_values");
         let argmax_indices = scratch(&device, argmax_partials, "argmax_indices");
+        let token_id = scratch(&device, 1, "argmax_token_id");
