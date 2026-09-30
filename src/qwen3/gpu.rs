@@ -341,3 +341,4 @@ impl GpuModel {
         );
         let proj = scratch(&device, h, "proj");
         let act = scratch(&device, inter, "act");
+        let down = scratch(&device, h, "down");
