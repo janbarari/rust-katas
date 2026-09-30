@@ -344,3 +344,4 @@ impl GpuModel {
         let down = scratch(&device, h, "down");
         let logits = scratch(&device, vocab, "logits");
         let argmax_partials = ceil_div(vocab as u32, WG) as usize;
+        let argmax_values = scratch(&device, argmax_partials, "argmax_values");
