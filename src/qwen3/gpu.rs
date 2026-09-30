@@ -340,3 +340,4 @@ impl GpuModel {
             "attn_partials",
         );
         let proj = scratch(&device, h, "proj");
+        let act = scratch(&device, inter, "act");
