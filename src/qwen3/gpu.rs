@@ -353,3 +353,5 @@ impl GpuModel {
             usage: BufferUsages::MAP_READ | BufferUsages::COPY_DST,
             mapped_at_creation: false,
         });
+
+        // [pos][cos(half), sin(half)] for every position.
