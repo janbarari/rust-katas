@@ -349,3 +349,4 @@ impl GpuModel {
         let token_id = scratch(&device, 1, "argmax_token_id");
         let staging = device.create_buffer(&BufferDescriptor {
             label: Some("token_id_staging"),
+            size: 4,
