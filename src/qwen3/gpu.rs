@@ -360,3 +360,4 @@ impl GpuModel {
             .map(|i| (cfg.rope_theta as f64).powf(-(2.0 * i as f64) / hd as f64))
             .collect();
         for p in 0..max_ctx {
+            for i in 0..half {
