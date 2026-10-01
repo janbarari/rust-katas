@@ -352,3 +352,4 @@ impl GpuModel {
             size: 4,
             usage: BufferUsages::MAP_READ | BufferUsages::COPY_DST,
             mapped_at_creation: false,
+        });
