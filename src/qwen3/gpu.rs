@@ -350,3 +350,4 @@ impl GpuModel {
         let staging = device.create_buffer(&BufferDescriptor {
             label: Some("token_id_staging"),
             size: 4,
+            usage: BufferUsages::MAP_READ | BufferUsages::COPY_DST,
