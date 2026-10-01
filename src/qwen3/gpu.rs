@@ -357,3 +357,4 @@ impl GpuModel {
         // [pos][cos(half), sin(half)] for every position.
         let mut rope = vec![0f32; max_ctx * 2 * half];
         let inv_freq: Vec<f64> = (0..half)
+            .map(|i| (cfg.rope_theta as f64).powf(-(2.0 * i as f64) / hd as f64))
