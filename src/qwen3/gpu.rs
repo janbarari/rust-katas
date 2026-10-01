@@ -351,3 +351,4 @@ impl GpuModel {
             label: Some("token_id_staging"),
             size: 4,
             usage: BufferUsages::MAP_READ | BufferUsages::COPY_DST,
+            mapped_at_creation: false,
