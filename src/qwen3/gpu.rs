@@ -362,3 +362,4 @@ impl GpuModel {
         for p in 0..max_ctx {
             for i in 0..half {
                 let ang = p as f64 / cfg.rope_scaling_factor * inv_freq[i];
+                let (sin, cos) = ang.sin_cos();
