@@ -348,3 +348,4 @@ impl GpuModel {
         let argmax_indices = scratch(&device, argmax_partials, "argmax_indices");
         let token_id = scratch(&device, 1, "argmax_token_id");
         let staging = device.create_buffer(&BufferDescriptor {
+            label: Some("token_id_staging"),
