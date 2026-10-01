@@ -355,3 +355,4 @@ impl GpuModel {
         });
 
         // [pos][cos(half), sin(half)] for every position.
+        let mut rope = vec![0f32; max_ctx * 2 * half];
