@@ -367,3 +367,4 @@ impl GpuModel {
                 rope[p * 2 * half + half + i] = sin as f32;
             }
         }
+        let rope_tab = upload_f32(&device, &rope, "rope");
