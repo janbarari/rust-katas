@@ -366,3 +366,4 @@ impl GpuModel {
                 rope[p * 2 * half + i] = cos as f32;
                 rope[p * 2 * half + half + i] = sin as f32;
             }
+        }
