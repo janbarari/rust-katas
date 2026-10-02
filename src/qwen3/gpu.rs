@@ -375,3 +375,4 @@ impl GpuModel {
         let dyn_buf = device.create_buffer(&BufferDescriptor {
             label: Some("dyn"),
             size: dyn_stride * cache_capacity as u64,
+            usage: BufferUsages::UNIFORM | BufferUsages::COPY_DST,
