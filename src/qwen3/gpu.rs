@@ -370,3 +370,4 @@ impl GpuModel {
         let rope_tab = upload_f32(&device, &rope, "rope");
 
         // ---- pipelines
+        let dyn_alignment = device.limits().min_uniform_buffer_offset_alignment as u64;
