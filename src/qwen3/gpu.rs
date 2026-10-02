@@ -368,3 +368,5 @@ impl GpuModel {
             }
         }
         let rope_tab = upload_f32(&device, &rope, "rope");
+
+        // ---- pipelines
