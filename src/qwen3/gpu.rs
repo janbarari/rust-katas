@@ -371,3 +371,4 @@ impl GpuModel {
 
         // ---- pipelines
         let dyn_alignment = device.limits().min_uniform_buffer_offset_alignment as u64;
+        let dyn_stride = 16u64.div_ceil(dyn_alignment) * dyn_alignment;
