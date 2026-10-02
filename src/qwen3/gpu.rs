@@ -374,3 +374,4 @@ impl GpuModel {
         let dyn_stride = 16u64.div_ceil(dyn_alignment) * dyn_alignment;
         let dyn_buf = device.create_buffer(&BufferDescriptor {
             label: Some("dyn"),
+            size: dyn_stride * cache_capacity as u64,
