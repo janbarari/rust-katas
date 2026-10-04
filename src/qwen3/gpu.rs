@@ -379,3 +379,4 @@ impl GpuModel {
             mapped_at_creation: false,
         });
         let uniform = |binding| BindGroupLayoutEntry {
+            binding,
