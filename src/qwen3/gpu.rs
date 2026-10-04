@@ -384,3 +384,4 @@ impl GpuModel {
             ty: BindingType::Buffer {
                 ty: BufferBindingType::Uniform,
                 has_dynamic_offset: binding == 1,
+                min_binding_size: (binding == 1).then(|| std::num::NonZeroU64::new(16).unwrap()),
