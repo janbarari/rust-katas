@@ -376,3 +376,4 @@ impl GpuModel {
             label: Some("dyn"),
             size: dyn_stride * cache_capacity as u64,
             usage: BufferUsages::UNIFORM | BufferUsages::COPY_DST,
+            mapped_at_creation: false,
