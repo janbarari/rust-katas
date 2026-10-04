@@ -381,3 +381,4 @@ impl GpuModel {
         let uniform = |binding| BindGroupLayoutEntry {
             binding,
             visibility: ShaderStages::COMPUTE,
+            ty: BindingType::Buffer {
