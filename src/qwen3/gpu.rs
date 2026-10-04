@@ -383,3 +383,4 @@ impl GpuModel {
             visibility: ShaderStages::COMPUTE,
             ty: BindingType::Buffer {
                 ty: BufferBindingType::Uniform,
+                has_dynamic_offset: binding == 1,
