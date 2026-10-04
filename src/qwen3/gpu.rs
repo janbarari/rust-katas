@@ -387,3 +387,4 @@ impl GpuModel {
                 min_binding_size: (binding == 1).then(|| std::num::NonZeroU64::new(16).unwrap()),
             },
             count: None,
+        };
