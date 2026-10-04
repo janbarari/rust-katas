@@ -388,3 +388,4 @@ impl GpuModel {
             },
             count: None,
         };
+        let storage = |binding, read_only| BindGroupLayoutEntry {
