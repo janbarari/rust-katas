@@ -390,3 +390,4 @@ impl GpuModel {
         };
         let storage = |binding, read_only| BindGroupLayoutEntry {
             binding,
+            visibility: ShaderStages::COMPUTE,
