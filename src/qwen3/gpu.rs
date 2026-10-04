@@ -392,3 +392,4 @@ impl GpuModel {
             binding,
             visibility: ShaderStages::COMPUTE,
             ty: BindingType::Buffer {
+                ty: BufferBindingType::Storage { read_only },
