@@ -378,3 +378,4 @@ impl GpuModel {
             usage: BufferUsages::UNIFORM | BufferUsages::COPY_DST,
             mapped_at_creation: false,
         });
+        let uniform = |binding| BindGroupLayoutEntry {
