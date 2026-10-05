@@ -405,3 +405,4 @@ impl GpuModel {
                 uniform(1),
                 storage(2, false),
                 storage(3, false),
+                storage(4, false),
