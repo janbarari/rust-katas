@@ -404,3 +404,4 @@ impl GpuModel {
                 uniform(0),
                 uniform(1),
                 storage(2, false),
+                storage(3, false),
