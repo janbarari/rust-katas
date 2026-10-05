@@ -396,3 +396,4 @@ impl GpuModel {
                 has_dynamic_offset: false,
                 min_binding_size: None,
             },
+            count: None,
