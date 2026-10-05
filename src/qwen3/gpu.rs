@@ -395,3 +395,4 @@ impl GpuModel {
                 ty: BufferBindingType::Storage { read_only },
                 has_dynamic_offset: false,
                 min_binding_size: None,
+            },
