@@ -406,3 +406,4 @@ impl GpuModel {
                 storage(2, false),
                 storage(3, false),
                 storage(4, false),
+                storage(5, false),
