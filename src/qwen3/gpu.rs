@@ -402,3 +402,4 @@ impl GpuModel {
             label: Some("qwen3_layout"),
             entries: &[
                 uniform(0),
+                uniform(1),
