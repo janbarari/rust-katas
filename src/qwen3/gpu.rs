@@ -397,3 +397,4 @@ impl GpuModel {
                 min_binding_size: None,
             },
             count: None,
+        };
