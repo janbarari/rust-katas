@@ -398,3 +398,4 @@ impl GpuModel {
             },
             count: None,
         };
+        let layout = device.create_bind_group_layout(&BindGroupLayoutDescriptor {
