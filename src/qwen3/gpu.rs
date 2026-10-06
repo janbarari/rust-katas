@@ -420,3 +420,4 @@ impl GpuModel {
             label: Some("qwen3_kernels"),
             source: wgpu::ShaderSource::Wgsl(include_str!("shaders.wgsl").into()),
         });
+        let pipes: Vec<ComputePipeline> = ENTRY_POINTS
