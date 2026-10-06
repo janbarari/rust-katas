@@ -422,3 +422,4 @@ impl GpuModel {
         });
         let pipes: Vec<ComputePipeline> = ENTRY_POINTS
             .iter()
+            .map(|name| {
