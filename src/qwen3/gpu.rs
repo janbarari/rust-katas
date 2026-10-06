@@ -412,3 +412,4 @@ impl GpuModel {
             ],
         });
         let pipeline_layout = device.create_pipeline_layout(&PipelineLayoutDescriptor {
+            label: Some("qwen3_pipeline_layout"),
