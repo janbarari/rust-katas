@@ -411,3 +411,4 @@ impl GpuModel {
                 storage(7, true),
             ],
         });
+        let pipeline_layout = device.create_pipeline_layout(&PipelineLayoutDescriptor {
