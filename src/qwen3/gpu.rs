@@ -417,3 +417,4 @@ impl GpuModel {
             immediate_size: 0,
         });
         let module = device.create_shader_module(wgpu::ShaderModuleDescriptor {
+            label: Some("qwen3_kernels"),
