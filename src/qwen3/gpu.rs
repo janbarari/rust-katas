@@ -415,3 +415,4 @@ impl GpuModel {
             label: Some("qwen3_pipeline_layout"),
             bind_group_layouts: &[Some(&layout)],
             immediate_size: 0,
+        });
