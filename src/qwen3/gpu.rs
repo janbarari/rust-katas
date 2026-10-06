@@ -418,3 +418,4 @@ impl GpuModel {
         });
         let module = device.create_shader_module(wgpu::ShaderModuleDescriptor {
             label: Some("qwen3_kernels"),
+            source: wgpu::ShaderSource::Wgsl(include_str!("shaders.wgsl").into()),
