@@ -421,3 +421,4 @@ impl GpuModel {
             source: wgpu::ShaderSource::Wgsl(include_str!("shaders.wgsl").into()),
         });
         let pipes: Vec<ComputePipeline> = ENTRY_POINTS
+            .iter()
