@@ -442,3 +442,4 @@ impl GpuModel {
         for (li, l) in layers.iter().enumerate() {
             // Attention
             b.push(K_RMS_NORM, [h as u32, 1, eps, 0], [Some(&x), Some(&l.input_norm), Some(&xn), None, None, None], [1, 1, 1]);
+            b.push(K_MATVEC, [q_dim as u32, h as u32, 0, 0], [None, Some(&xn), Some(&q_raw), None, None, Some(&l.q)], matvec_groups(q_dim as u32));
