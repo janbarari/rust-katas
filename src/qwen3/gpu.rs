@@ -424,3 +424,4 @@ impl GpuModel {
             .iter()
             .map(|name| {
                 device.create_compute_pipeline(&ComputePipelineDescriptor {
+                    label: Some(name),
