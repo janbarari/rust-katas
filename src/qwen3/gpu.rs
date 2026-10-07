@@ -427,3 +427,4 @@ impl GpuModel {
                     label: Some(name),
                     layout: Some(&pipeline_layout),
                     module: &module,
+                    entry_point: Some(name),
