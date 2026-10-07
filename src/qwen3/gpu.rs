@@ -428,3 +428,4 @@ impl GpuModel {
                     layout: Some(&pipeline_layout),
                     module: &module,
                     entry_point: Some(name),
+                    compilation_options: Default::default(),
