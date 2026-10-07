@@ -429,3 +429,4 @@ impl GpuModel {
                     module: &module,
                     entry_point: Some(name),
                     compilation_options: Default::default(),
+                    cache: None,
