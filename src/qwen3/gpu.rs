@@ -431,3 +431,4 @@ impl GpuModel {
                     compilation_options: Default::default(),
                     cache: None,
                 })
+            })
