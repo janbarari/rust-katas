@@ -435,3 +435,4 @@ impl GpuModel {
             .collect();
 
         // ---- dispatch list. Slot order: S0..S4, W.
+        let mut b = Builder { device: &device, layout: &layout, dyn_buf: &dyn_buf, ops: Vec::new() };
