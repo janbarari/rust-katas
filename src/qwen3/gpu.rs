@@ -432,3 +432,4 @@ impl GpuModel {
                     cache: None,
                 })
             })
+            .collect();
