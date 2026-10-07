@@ -426,3 +426,4 @@ impl GpuModel {
                 device.create_compute_pipeline(&ComputePipelineDescriptor {
                     label: Some(name),
                     layout: Some(&pipeline_layout),
+                    module: &module,
