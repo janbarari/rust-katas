@@ -437,3 +437,5 @@ impl GpuModel {
         // ---- dispatch list. Slot order: S0..S4, W.
         let mut b = Builder { device: &device, layout: &layout, dyn_buf: &dyn_buf, ops: Vec::new() };
         let elem = |n: usize| [ceil_div(n as u32, WG), 1, 1];
+
+        b.push(K_EMBED, [h as u32, 0, 0, 0], [None, Some(&x), None, None, None, Some(&embed)], elem(h));
