@@ -441,3 +441,4 @@ impl GpuModel {
         b.push(K_EMBED, [h as u32, 0, 0, 0], [None, Some(&x), None, None, None, Some(&embed)], elem(h));
         for (li, l) in layers.iter().enumerate() {
             // Attention
+            b.push(K_RMS_NORM, [h as u32, 1, eps, 0], [Some(&x), Some(&l.input_norm), Some(&xn), None, None, None], [1, 1, 1]);
