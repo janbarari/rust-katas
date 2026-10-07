@@ -433,3 +433,5 @@ impl GpuModel {
                 })
             })
             .collect();
+
+        // ---- dispatch list. Slot order: S0..S4, W.
