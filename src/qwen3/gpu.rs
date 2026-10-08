@@ -449,3 +449,4 @@ impl GpuModel {
             b.push(K_RMS_NORM, [hd as u32, nh as u32, eps, 0], [Some(&q_raw), Some(&l.q_norm), Some(&q_n), None, None, None], [nh as u32, 1, 1]);
             b.push(K_RMS_NORM, [hd as u32, nkv as u32, eps, 0], [Some(&k_raw), Some(&l.k_norm), Some(&k_n), None, None, None], [nkv as u32, 1, 1]);
             b.push(K_ROPE, [nh as u32, hd as u32, 0, 0], [Some(&q_n), Some(&q_r), Some(&rope_tab), None, None, None], elem(nh * half));
+            b.push(K_ROPE, [nkv as u32, hd as u32, 0, 1], [Some(&k_n), Some(&k_cache[li]), Some(&rope_tab), None, None, None], elem(nkv * half));
