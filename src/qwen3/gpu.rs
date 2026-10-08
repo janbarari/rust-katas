@@ -445,3 +445,4 @@ impl GpuModel {
             b.push(K_MATVEC, [q_dim as u32, h as u32, 0, 0], [None, Some(&xn), Some(&q_raw), None, None, Some(&l.q)], matvec_groups(q_dim as u32));
             b.push(K_MATVEC, [kv_dim as u32, h as u32, 0, 0], [None, Some(&xn), Some(&k_raw), None, None, Some(&l.k)], matvec_groups(kv_dim as u32));
             // V goes straight into the cache at the current position.
+            b.push(K_MATVEC, [kv_dim as u32, h as u32, 0, 1], [None, Some(&xn), Some(&v_cache[li]), None, None, Some(&l.v)], matvec_groups(kv_dim as u32));
