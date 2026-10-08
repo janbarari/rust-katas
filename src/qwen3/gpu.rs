@@ -453,3 +453,4 @@ impl GpuModel {
             b.push(K_ATTENTION, [nh as u32, nkv as u32, hd as u32, 0], [Some(&q_r), Some(&k_cache[li]), Some(&v_cache[li]), Some(&attn_partials), Some(&attn), None], [nh as u32, ceil_div(cache_capacity as u32, ATT_CHUNK), 1]);
             b.push(K_ATTENTION_REDUCE, [nh as u32, nkv as u32, hd as u32, 0], [None, None, None, Some(&attn_partials), Some(&attn), None], [nh as u32, 1, 1]);
             b.push(K_MATVEC, [h as u32, q_dim as u32, 0, 0], [None, Some(&attn), Some(&proj), None, None, Some(&l.o)], matvec_groups(h as u32));
+            b.push(K_ADD, [h as u32, 0, 0, 0], [Some(&x), Some(&proj), None, None, None, None], elem(h));
