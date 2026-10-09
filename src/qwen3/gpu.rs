@@ -461,3 +461,4 @@ impl GpuModel {
             b.push(K_ADD, [h as u32, 0, 0, 0], [Some(&x), Some(&down), None, None, None, None], elem(h));
         }
         let body_len = b.ops.len();
+        b.push(K_RMS_NORM, [h as u32, 1, eps, 0], [Some(&x), Some(&final_norm), Some(&xn), None, None, None], [1, 1, 1]);
