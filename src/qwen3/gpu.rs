@@ -456,3 +456,4 @@ impl GpuModel {
             b.push(K_ADD, [h as u32, 0, 0, 0], [Some(&x), Some(&proj), None, None, None, None], elem(h));
             // MLP
             b.push(K_RMS_NORM, [h as u32, 1, eps, 0], [Some(&x), Some(&l.post_norm), Some(&xn), None, None, None], [1, 1, 1]);
+            b.push(K_MLP_GATE_UP, [inter as u32, h as u32, 0, 0], [None, Some(&xn), Some(&act), None, None, Some(&l.gate_up)], matvec_groups(inter as u32));
