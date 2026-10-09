@@ -472,3 +472,4 @@ impl GpuModel {
         b.push(
             K_ARGMAX_FINAL,
             [argmax_partials as u32, 0, 0, 0],
+            [Some(&argmax_values), Some(&argmax_indices), Some(&token_id), None, None, None],
