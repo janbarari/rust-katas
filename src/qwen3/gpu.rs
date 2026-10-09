@@ -467,3 +467,4 @@ impl GpuModel {
             K_ARGMAX_LOCAL,
             [vocab as u32, 0, 0, 0],
             [Some(&logits), Some(&argmax_values), Some(&argmax_indices), None, None, None],
+            [argmax_partials as u32, 1, 1],
