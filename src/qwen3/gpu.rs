@@ -460,3 +460,4 @@ impl GpuModel {
             b.push(K_MATVEC, [h as u32, inter as u32, 0, 0], [None, Some(&act), Some(&down), None, None, Some(&l.down)], matvec_groups(h as u32));
             b.push(K_ADD, [h as u32, 0, 0, 0], [Some(&x), Some(&down), None, None, None, None], elem(h));
         }
+        let body_len = b.ops.len();
