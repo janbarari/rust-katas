@@ -471,3 +471,4 @@ impl GpuModel {
         );
         b.push(
             K_ARGMAX_FINAL,
+            [argmax_partials as u32, 0, 0, 0],
