@@ -465,3 +465,4 @@ impl GpuModel {
         b.push(K_MATVEC, [vocab as u32, h as u32, 0, 0], [None, Some(&xn), Some(&logits), None, None, Some(lm_head)], matvec_groups(vocab as u32));
         b.push(
             K_ARGMAX_LOCAL,
+            [vocab as u32, 0, 0, 0],
