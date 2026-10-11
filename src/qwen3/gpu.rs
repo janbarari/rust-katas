@@ -485,3 +485,4 @@ impl GpuModel {
             layout,
             body: ops,
             head,
+            dyn_buf,
