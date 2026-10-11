@@ -483,3 +483,4 @@ impl GpuModel {
             queue,
             pipes,
             layout,
+            body: ops,
