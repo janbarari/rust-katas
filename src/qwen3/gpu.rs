@@ -479,3 +479,4 @@ impl GpuModel {
         let head = ops.split_off(body_len);
 
         Ok(Self {
+            device,
