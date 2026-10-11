@@ -475,3 +475,4 @@ impl GpuModel {
             [Some(&argmax_values), Some(&argmax_indices), Some(&token_id), None, None, None],
             [1, 1, 1],
         );
+        let mut ops = b.ops;
