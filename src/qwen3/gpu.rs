@@ -486,3 +486,4 @@ impl GpuModel {
             body: ops,
             head,
             dyn_buf,
+            dyn_stride,
