@@ -477,3 +477,5 @@ impl GpuModel {
         );
         let mut ops = b.ops;
         let head = ops.split_off(body_len);
+
+        Ok(Self {
