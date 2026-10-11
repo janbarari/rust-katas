@@ -482,3 +482,4 @@ impl GpuModel {
             device,
             queue,
             pipes,
+            layout,
