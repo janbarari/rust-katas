@@ -480,3 +480,4 @@ impl GpuModel {
 
         Ok(Self {
             device,
+            queue,
