@@ -492,3 +492,4 @@ impl GpuModel {
             attn_partials,
             cache_capacity,
             max_ctx,
+            kv_dim,
