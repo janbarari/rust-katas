@@ -496,3 +496,4 @@ impl GpuModel {
             num_attention_heads: nh,
             head_dim: hd,
             token_id,
+            staging,
