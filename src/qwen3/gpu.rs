@@ -490,3 +490,4 @@ impl GpuModel {
             k_cache,
             v_cache,
             attn_partials,
+            cache_capacity,
