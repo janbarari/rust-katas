@@ -494,3 +494,4 @@ impl GpuModel {
             max_ctx,
             kv_dim,
             num_attention_heads: nh,
+            head_dim: hd,
