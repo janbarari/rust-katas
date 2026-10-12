@@ -497,3 +497,4 @@ impl GpuModel {
             head_dim: hd,
             token_id,
             staging,
+            pos: 0,
