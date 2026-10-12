@@ -489,3 +489,4 @@ impl GpuModel {
             dyn_stride,
             k_cache,
             v_cache,
+            attn_partials,
