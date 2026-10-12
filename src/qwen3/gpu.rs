@@ -503,3 +503,4 @@ impl GpuModel {
     }
 
     pub fn max_ctx(&self) -> usize {
+        self.max_ctx
