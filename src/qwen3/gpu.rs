@@ -499,3 +499,4 @@ impl GpuModel {
             staging,
             pos: 0,
             adapter_name,
+        })
