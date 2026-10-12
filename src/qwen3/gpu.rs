@@ -500,3 +500,4 @@ impl GpuModel {
             pos: 0,
             adapter_name,
         })
+    }
