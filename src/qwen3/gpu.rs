@@ -487,3 +487,4 @@ impl GpuModel {
             head,
             dyn_buf,
             dyn_stride,
+            k_cache,
