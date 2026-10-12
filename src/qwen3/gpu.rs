@@ -495,3 +495,4 @@ impl GpuModel {
             kv_dim,
             num_attention_heads: nh,
             head_dim: hd,
+            token_id,
