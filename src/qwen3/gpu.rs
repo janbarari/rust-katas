@@ -493,3 +493,4 @@ impl GpuModel {
             cache_capacity,
             max_ctx,
             kv_dim,
+            num_attention_heads: nh,
