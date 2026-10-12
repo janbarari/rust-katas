@@ -498,3 +498,4 @@ impl GpuModel {
             token_id,
             staging,
             pos: 0,
+            adapter_name,
