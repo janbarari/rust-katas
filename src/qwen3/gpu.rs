@@ -509,3 +509,4 @@ impl GpuModel {
     fn ensure_capacity(&mut self, required: usize) -> Result<()> {
         if required > self.max_ctx {
             bail!("sequence exceeds the model context limit of {} tokens", self.max_ctx);
+        }
