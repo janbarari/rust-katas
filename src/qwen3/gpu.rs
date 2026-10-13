@@ -515,3 +515,4 @@ impl GpuModel {
         }
 
         let mut capacity = self.cache_capacity;
+        while capacity < required {
