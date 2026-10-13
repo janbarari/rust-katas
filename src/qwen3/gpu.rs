@@ -511,3 +511,4 @@ impl GpuModel {
             bail!("sequence exceeds the model context limit of {} tokens", self.max_ctx);
         }
         if required <= self.cache_capacity {
+            return Ok(());
