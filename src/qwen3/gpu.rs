@@ -513,3 +513,5 @@ impl GpuModel {
         if required <= self.cache_capacity {
             return Ok(());
         }
+
+        let mut capacity = self.cache_capacity;
