@@ -505,3 +505,5 @@ impl GpuModel {
     pub fn max_ctx(&self) -> usize {
         self.max_ctx
     }
+
+    fn ensure_capacity(&mut self, required: usize) -> Result<()> {
