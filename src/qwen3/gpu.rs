@@ -512,3 +512,4 @@ impl GpuModel {
         }
         if required <= self.cache_capacity {
             return Ok(());
+        }
