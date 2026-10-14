@@ -516,3 +516,4 @@ impl GpuModel {
 
         let mut capacity = self.cache_capacity;
         while capacity < required {
+            capacity = capacity.saturating_mul(2).min(self.max_ctx);
