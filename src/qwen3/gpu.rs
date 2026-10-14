@@ -518,3 +518,5 @@ impl GpuModel {
         while capacity < required {
             capacity = capacity.saturating_mul(2).min(self.max_ctx);
         }
+
+        let new_k: Vec<Buffer> = (0..self.k_cache.len())
