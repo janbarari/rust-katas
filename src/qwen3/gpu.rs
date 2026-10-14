@@ -526,3 +526,4 @@ impl GpuModel {
             .map(|_| scratch(&self.device, capacity * self.kv_dim, "v_cache"))
             .collect();
         let new_partials = scratch(
+            &self.device,
