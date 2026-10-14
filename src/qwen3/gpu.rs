@@ -521,3 +521,4 @@ impl GpuModel {
 
         let new_k: Vec<Buffer> = (0..self.k_cache.len())
             .map(|_| scratch(&self.device, capacity * self.kv_dim, "k_cache"))
+            .collect();
