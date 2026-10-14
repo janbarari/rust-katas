@@ -527,3 +527,4 @@ impl GpuModel {
             .collect();
         let new_partials = scratch(
             &self.device,
+            self.num_attention_heads * capacity.div_ceil(ATT_CHUNK as usize) * (self.head_dim + 2),
