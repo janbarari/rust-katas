@@ -542,3 +542,4 @@ impl GpuModel {
             let mut encoder = self.device.create_command_encoder(&CommandEncoderDescriptor {
                 label: Some("grow_kv_cache"),
             });
+            for ((old, new), (old_v, new_v)) in self
