@@ -541,3 +541,4 @@ impl GpuModel {
             let copy_size = self.pos as u64 * self.kv_dim as u64 * 4;
             let mut encoder = self.device.create_command_encoder(&CommandEncoderDescriptor {
                 label: Some("grow_kv_cache"),
+            });
