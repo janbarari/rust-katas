@@ -548,3 +548,4 @@ impl GpuModel {
                 .zip(&new_k)
                 .zip(self.v_cache.iter().zip(&new_v))
             {
+                encoder.copy_buffer_to_buffer(old, 0, new, 0, copy_size);
