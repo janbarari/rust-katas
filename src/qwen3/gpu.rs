@@ -543,3 +543,4 @@ impl GpuModel {
                 label: Some("grow_kv_cache"),
             });
             for ((old, new), (old_v, new_v)) in self
+                .k_cache
