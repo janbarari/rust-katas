@@ -532,3 +532,4 @@ impl GpuModel {
         );
         let new_dyn = self.device.create_buffer(&BufferDescriptor {
             label: Some("dyn"),
+            size: self.dyn_stride * capacity as u64,
