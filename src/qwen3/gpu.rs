@@ -534,3 +534,4 @@ impl GpuModel {
             label: Some("dyn"),
             size: self.dyn_stride * capacity as u64,
             usage: BufferUsages::UNIFORM | BufferUsages::COPY_DST,
+            mapped_at_creation: false,
