@@ -531,3 +531,4 @@ impl GpuModel {
             "attn_partials",
         );
         let new_dyn = self.device.create_buffer(&BufferDescriptor {
+            label: Some("dyn"),
