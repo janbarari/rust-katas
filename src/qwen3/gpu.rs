@@ -544,3 +544,4 @@ impl GpuModel {
             });
             for ((old, new), (old_v, new_v)) in self
                 .k_cache
+                .iter()
