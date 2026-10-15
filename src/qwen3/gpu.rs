@@ -547,3 +547,4 @@ impl GpuModel {
                 .iter()
                 .zip(&new_k)
                 .zip(self.v_cache.iter().zip(&new_v))
+            {
