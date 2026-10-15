@@ -536,3 +536,5 @@ impl GpuModel {
             usage: BufferUsages::UNIFORM | BufferUsages::COPY_DST,
             mapped_at_creation: false,
         });
+
+        if self.pos > 0 {
