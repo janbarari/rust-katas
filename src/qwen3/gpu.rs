@@ -552,3 +552,4 @@ impl GpuModel {
                 encoder.copy_buffer_to_buffer(old_v, 0, new_v, 0, copy_size);
             }
             self.queue.submit(Some(encoder.finish()));
+        }
