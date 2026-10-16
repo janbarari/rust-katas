@@ -557,3 +557,4 @@ impl GpuModel {
         let mut replacements: Vec<(Buffer, Buffer)> = Vec::with_capacity(
             self.k_cache.len() * 2 + 1,
         );
+        replacements.extend(self.k_cache.iter().cloned().zip(new_k.iter().cloned()));
