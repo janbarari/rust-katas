@@ -553,3 +553,5 @@ impl GpuModel {
             }
             self.queue.submit(Some(encoder.finish()));
         }
+
+        let mut replacements: Vec<(Buffer, Buffer)> = Vec::with_capacity(
