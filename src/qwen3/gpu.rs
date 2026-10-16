@@ -561,3 +561,4 @@ impl GpuModel {
         replacements.extend(self.v_cache.iter().cloned().zip(new_v.iter().cloned()));
         replacements.push((self.attn_partials.clone(), new_partials.clone()));
         for op in self.body.iter_mut().chain(&mut self.head) {
+            op.rebind(&self.device, &self.layout, &new_dyn, &replacements);
