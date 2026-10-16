@@ -558,3 +558,4 @@ impl GpuModel {
             self.k_cache.len() * 2 + 1,
         );
         replacements.extend(self.k_cache.iter().cloned().zip(new_k.iter().cloned()));
+        replacements.extend(self.v_cache.iter().cloned().zip(new_v.iter().cloned()));
