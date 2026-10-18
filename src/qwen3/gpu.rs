@@ -569,3 +569,4 @@ impl GpuModel {
         self.attn_partials = new_partials;
         self.dyn_buf = new_dyn;
         self.cache_capacity = capacity;
+        Ok(())
