@@ -577,3 +577,5 @@ impl GpuModel {
     pub fn truncate(&mut self, len: usize) {
         self.pos = len.min(self.pos as usize) as u32;
     }
+
+    /// Processes prompt tokens in order with bounded command buffers and a
