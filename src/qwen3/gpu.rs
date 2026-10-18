@@ -575,3 +575,4 @@ impl GpuModel {
     /// Keeps the first `len` cached positions; later ones are overwritten by
     /// the next tokens.
     pub fn truncate(&mut self, len: usize) {
+        self.pos = len.min(self.pos as usize) as u32;
