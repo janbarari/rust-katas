@@ -579,3 +579,4 @@ impl GpuModel {
     }
 
     /// Processes prompt tokens in order with bounded command buffers and a
+    /// single logits readback. The transformer body still advances through
