@@ -571,3 +571,5 @@ impl GpuModel {
         self.cache_capacity = capacity;
         Ok(())
     }
+
+    /// Keeps the first `len` cached positions; later ones are overwritten by
