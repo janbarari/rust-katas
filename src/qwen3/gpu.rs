@@ -563,3 +563,5 @@ impl GpuModel {
         for op in self.body.iter_mut().chain(&mut self.head) {
             op.rebind(&self.device, &self.layout, &new_dyn, &replacements);
         }
+
+        self.k_cache = new_k;
