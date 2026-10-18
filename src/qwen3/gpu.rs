@@ -576,3 +576,4 @@ impl GpuModel {
     /// the next tokens.
     pub fn truncate(&mut self, len: usize) {
         self.pos = len.min(self.pos as usize) as u32;
+    }
