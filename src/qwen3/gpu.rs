@@ -570,3 +570,4 @@ impl GpuModel {
         self.dyn_buf = new_dyn;
         self.cache_capacity = capacity;
         Ok(())
+    }
