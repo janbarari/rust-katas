@@ -565,3 +565,4 @@ impl GpuModel {
         }
 
         self.k_cache = new_k;
+        self.v_cache = new_v;
