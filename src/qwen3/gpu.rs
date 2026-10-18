@@ -567,3 +567,4 @@ impl GpuModel {
         self.k_cache = new_k;
         self.v_cache = new_v;
         self.attn_partials = new_partials;
+        self.dyn_buf = new_dyn;
