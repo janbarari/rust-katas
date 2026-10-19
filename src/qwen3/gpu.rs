@@ -586,3 +586,4 @@ impl GpuModel {
             bail!("cannot prefill an empty prompt");
         }
         let end = (self.pos as usize)
+            .checked_add(tokens.len())
