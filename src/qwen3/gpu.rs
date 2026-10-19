@@ -592,3 +592,4 @@ impl GpuModel {
 
         let start = self.pos;
         let words_per_slot = (self.dyn_stride / 4) as usize;
+        let mut dyn_values = vec![0u32; words_per_slot * tokens.len()];
