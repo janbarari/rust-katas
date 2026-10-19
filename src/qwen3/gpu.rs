@@ -584,3 +584,4 @@ impl GpuModel {
     pub fn prefill(&mut self, tokens: &[u32]) -> Result<u32> {
         if tokens.is_empty() {
             bail!("cannot prefill an empty prompt");
+        }
