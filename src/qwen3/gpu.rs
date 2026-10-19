@@ -587,3 +587,4 @@ impl GpuModel {
         }
         let end = (self.pos as usize)
             .checked_add(tokens.len())
+            .context("prompt length overflow")?;
