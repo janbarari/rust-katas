@@ -582,3 +582,4 @@ impl GpuModel {
     /// single logits readback. The transformer body still advances through
     /// the causal sequence token by token, reusing the normal scratch buffers.
     pub fn prefill(&mut self, tokens: &[u32]) -> Result<u32> {
+        if tokens.is_empty() {
