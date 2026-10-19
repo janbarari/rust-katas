@@ -585,3 +585,4 @@ impl GpuModel {
         if tokens.is_empty() {
             bail!("cannot prefill an empty prompt");
         }
+        let end = (self.pos as usize)
