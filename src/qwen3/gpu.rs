@@ -591,3 +591,4 @@ impl GpuModel {
         self.ensure_capacity(end)?;
 
         let start = self.pos;
+        let words_per_slot = (self.dyn_stride / 4) as usize;
