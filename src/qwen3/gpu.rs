@@ -599,3 +599,4 @@ impl GpuModel {
         }
         self.queue.write_buffer(
             &self.dyn_buf,
+            start as u64 * self.dyn_stride,
