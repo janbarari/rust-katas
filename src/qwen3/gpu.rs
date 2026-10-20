@@ -610,3 +610,4 @@ impl GpuModel {
                 .create_command_encoder(&CommandEncoderDescriptor { label: Some("prefill") });
             {
                 let mut pass = enc.begin_compute_pass(&ComputePassDescriptor {
+                    label: Some("prefill"),
