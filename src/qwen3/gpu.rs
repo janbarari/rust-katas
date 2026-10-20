@@ -607,3 +607,4 @@ impl GpuModel {
             let first = batch_index * PREFILL_BATCH;
             let mut enc = self
                 .device
+                .create_command_encoder(&CommandEncoderDescriptor { label: Some("prefill") });
