@@ -605,3 +605,4 @@ impl GpuModel {
 
         for (batch_index, batch) in tokens.chunks(PREFILL_BATCH).enumerate() {
             let first = batch_index * PREFILL_BATCH;
+            let mut enc = self
