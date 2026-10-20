@@ -598,3 +598,4 @@ impl GpuModel {
             dyn_values[base..base + 4].copy_from_slice(&[start + i as u32, token, 0, 0]);
         }
         self.queue.write_buffer(
+            &self.dyn_buf,
