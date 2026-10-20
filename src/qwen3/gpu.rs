@@ -596,3 +596,4 @@ impl GpuModel {
         for (i, &token) in tokens.iter().enumerate() {
             let base = i * words_per_slot;
             dyn_values[base..base + 4].copy_from_slice(&[start + i as u32, token, 0, 0]);
+        }
