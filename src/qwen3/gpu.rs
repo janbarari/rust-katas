@@ -601,3 +601,4 @@ impl GpuModel {
             &self.dyn_buf,
             start as u64 * self.dyn_stride,
             bytemuck::cast_slice(&dyn_values),
+        );
