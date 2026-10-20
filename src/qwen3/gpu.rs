@@ -602,3 +602,5 @@ impl GpuModel {
             start as u64 * self.dyn_stride,
             bytemuck::cast_slice(&dyn_values),
         );
+
+        for (batch_index, batch) in tokens.chunks(PREFILL_BATCH).enumerate() {
