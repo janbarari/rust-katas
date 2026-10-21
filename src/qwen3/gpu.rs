@@ -620,3 +620,4 @@ impl GpuModel {
                     if prompt_index + 1 == tokens.len() {
                         dispatch_ops(&mut pass, &self.pipes, &self.head, pos, self.dyn_stride);
                     }
+                }
