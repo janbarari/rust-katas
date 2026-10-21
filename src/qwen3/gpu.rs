@@ -625,3 +625,4 @@ impl GpuModel {
             if first + batch.len() == tokens.len() {
                 enc.copy_buffer_to_buffer(&self.token_id, 0, &self.staging, 0, 4);
             }
+            // Submit each bounded batch immediately so encoded command memory
