@@ -631,3 +631,4 @@ impl GpuModel {
             self.queue.submit(Some(enc.finish()));
         }
         self.pos = end as u32;
+        self.read_token()
