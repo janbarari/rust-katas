@@ -612,3 +612,4 @@ impl GpuModel {
                 let mut pass = enc.begin_compute_pass(&ComputePassDescriptor {
                     label: Some("prefill"),
                     timestamp_writes: None,
+                });
