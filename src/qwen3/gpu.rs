@@ -626,3 +626,4 @@ impl GpuModel {
                 enc.copy_buffer_to_buffer(&self.token_id, 0, &self.staging, 0, 4);
             }
             // Submit each bounded batch immediately so encoded command memory
+            // does not grow with the complete prompt. Queue ordering preserves
