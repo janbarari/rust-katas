@@ -615,3 +615,4 @@ impl GpuModel {
                 });
                 for i in 0..batch.len() {
                     let prompt_index = first + i;
+                    let pos = start + prompt_index as u32;
