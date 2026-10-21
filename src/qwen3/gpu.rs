@@ -628,3 +628,4 @@ impl GpuModel {
             // Submit each bounded batch immediately so encoded command memory
             // does not grow with the complete prompt. Queue ordering preserves
             // the causal order across these submissions.
+            self.queue.submit(Some(enc.finish()));
