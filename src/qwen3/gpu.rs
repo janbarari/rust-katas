@@ -622,3 +622,4 @@ impl GpuModel {
                     }
                 }
             }
+            if first + batch.len() == tokens.len() {
