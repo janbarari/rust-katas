@@ -621,3 +621,4 @@ impl GpuModel {
                         dispatch_ops(&mut pass, &self.pipes, &self.head, pos, self.dyn_stride);
                     }
                 }
+            }
