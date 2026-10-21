@@ -613,3 +613,4 @@ impl GpuModel {
                     label: Some("prefill"),
                     timestamp_writes: None,
                 });
+                for i in 0..batch.len() {
