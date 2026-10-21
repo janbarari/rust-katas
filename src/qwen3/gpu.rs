@@ -614,3 +614,4 @@ impl GpuModel {
                     timestamp_writes: None,
                 });
                 for i in 0..batch.len() {
+                    let prompt_index = first + i;
