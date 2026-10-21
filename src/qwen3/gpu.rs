@@ -618,3 +618,4 @@ impl GpuModel {
                     let pos = start + prompt_index as u32;
                     dispatch_ops(&mut pass, &self.pipes, &self.body, pos, self.dyn_stride);
                     if prompt_index + 1 == tokens.len() {
+                        dispatch_ops(&mut pass, &self.pipes, &self.head, pos, self.dyn_stride);
