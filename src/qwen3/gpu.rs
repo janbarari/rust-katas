@@ -630,3 +630,4 @@ impl GpuModel {
             // the causal order across these submissions.
             self.queue.submit(Some(enc.finish()));
         }
+        self.pos = end as u32;
