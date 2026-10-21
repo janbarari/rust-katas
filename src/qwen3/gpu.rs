@@ -629,3 +629,4 @@ impl GpuModel {
             // does not grow with the complete prompt. Queue ordering preserves
             // the causal order across these submissions.
             self.queue.submit(Some(enc.finish()));
+        }
