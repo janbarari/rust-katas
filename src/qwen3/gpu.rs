@@ -632,3 +632,4 @@ impl GpuModel {
         }
         self.pos = end as u32;
         self.read_token()
+    }
