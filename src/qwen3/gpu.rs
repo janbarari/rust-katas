@@ -616,3 +616,4 @@ impl GpuModel {
                 for i in 0..batch.len() {
                     let prompt_index = first + i;
                     let pos = start + prompt_index as u32;
+                    dispatch_ops(&mut pass, &self.pipes, &self.body, pos, self.dyn_stride);
