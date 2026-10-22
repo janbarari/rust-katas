@@ -644,3 +644,4 @@ impl GpuModel {
         );
 
         let mut enc = self
+            .device
