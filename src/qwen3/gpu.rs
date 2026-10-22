@@ -640,3 +640,4 @@ impl GpuModel {
         self.queue.write_buffer(
             &self.dyn_buf,
             self.pos as u64 * self.dyn_stride,
+            bytemuck::cast_slice(&[self.pos, token, 0, 0]),
