@@ -638,3 +638,4 @@ impl GpuModel {
     pub fn forward(&mut self, token: u32, want_token: bool) -> Result<Option<u32>> {
         self.ensure_capacity(self.pos as usize + 1)?;
         self.queue.write_buffer(
+            &self.dyn_buf,
