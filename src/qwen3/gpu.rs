@@ -637,3 +637,4 @@ impl GpuModel {
     /// Processes one token at the next position. Returns the next token ID if requested.
     pub fn forward(&mut self, token: u32, want_token: bool) -> Result<Option<u32>> {
         self.ensure_capacity(self.pos as usize + 1)?;
+        self.queue.write_buffer(
