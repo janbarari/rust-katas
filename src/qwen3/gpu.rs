@@ -646,3 +646,4 @@ impl GpuModel {
         let mut enc = self
             .device
             .create_command_encoder(&CommandEncoderDescriptor { label: Some("forward") });
+        {
