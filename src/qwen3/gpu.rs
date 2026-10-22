@@ -633,3 +633,5 @@ impl GpuModel {
         self.pos = end as u32;
         self.read_token()
     }
+
+    /// Processes one token at the next position. Returns the next token ID if requested.
