@@ -639,3 +639,4 @@ impl GpuModel {
         self.ensure_capacity(self.pos as usize + 1)?;
         self.queue.write_buffer(
             &self.dyn_buf,
+            self.pos as u64 * self.dyn_stride,
