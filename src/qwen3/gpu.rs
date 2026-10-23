@@ -655,3 +655,4 @@ impl GpuModel {
             if want_token {
                 dispatch_ops(&mut pass, &self.pipes, &self.head, self.pos, self.dyn_stride);
             }
+        }
