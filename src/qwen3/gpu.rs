@@ -661,3 +661,5 @@ impl GpuModel {
         }
         self.queue.submit(Some(enc.finish()));
         self.pos += 1;
+
+        if !want_token {
