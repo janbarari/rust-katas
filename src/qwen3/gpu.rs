@@ -651,3 +651,4 @@ impl GpuModel {
                 label: Some("forward"),
                 timestamp_writes: None,
             });
+            dispatch_ops(&mut pass, &self.pipes, &self.body, self.pos, self.dyn_stride);
