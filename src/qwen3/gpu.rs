@@ -658,3 +658,4 @@ impl GpuModel {
         }
         if want_token {
             enc.copy_buffer_to_buffer(&self.token_id, 0, &self.staging, 0, 4);
+        }
