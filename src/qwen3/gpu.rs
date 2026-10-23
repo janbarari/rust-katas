@@ -649,3 +649,4 @@ impl GpuModel {
         {
             let mut pass = enc.begin_compute_pass(&ComputePassDescriptor {
                 label: Some("forward"),
+                timestamp_writes: None,
