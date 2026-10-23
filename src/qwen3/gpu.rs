@@ -663,3 +663,4 @@ impl GpuModel {
         self.pos += 1;
 
         if !want_token {
+            return Ok(None);
