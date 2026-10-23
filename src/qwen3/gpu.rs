@@ -652,3 +652,4 @@ impl GpuModel {
                 timestamp_writes: None,
             });
             dispatch_ops(&mut pass, &self.pipes, &self.body, self.pos, self.dyn_stride);
+            if want_token {
