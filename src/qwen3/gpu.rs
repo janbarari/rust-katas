@@ -664,3 +664,4 @@ impl GpuModel {
 
         if !want_token {
             return Ok(None);
+        }
