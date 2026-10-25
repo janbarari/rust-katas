@@ -678,3 +678,4 @@ impl GpuModel {
         rx.recv()?.context("mapping token ID buffer")?;
         let token_id = {
             let view = slice.get_mapped_range()?;
+            bytemuck::cast_slice::<u8, u32>(&view)[0]
