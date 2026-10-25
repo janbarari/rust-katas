@@ -667,3 +667,5 @@ impl GpuModel {
         }
         self.read_token().map(Some)
     }
+
+    fn read_token(&self) -> Result<u32> {
