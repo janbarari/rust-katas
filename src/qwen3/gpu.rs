@@ -677,3 +677,4 @@ impl GpuModel {
         self.device.poll(PollType::wait_indefinitely())?;
         rx.recv()?.context("mapping token ID buffer")?;
         let token_id = {
+            let view = slice.get_mapped_range()?;
