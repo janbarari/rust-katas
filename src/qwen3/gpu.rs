@@ -669,3 +669,4 @@ impl GpuModel {
     }
 
     fn read_token(&self) -> Result<u32> {
+        let slice = self.staging.slice(..);
