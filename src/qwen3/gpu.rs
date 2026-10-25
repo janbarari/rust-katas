@@ -675,3 +675,4 @@ impl GpuModel {
             let _ = tx.send(r);
         });
         self.device.poll(PollType::wait_indefinitely())?;
+        rx.recv()?.context("mapping token ID buffer")?;
