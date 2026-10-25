@@ -666,3 +666,4 @@ impl GpuModel {
             return Ok(None);
         }
         self.read_token().map(Some)
+    }
