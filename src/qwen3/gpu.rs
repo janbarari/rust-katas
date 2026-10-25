@@ -673,3 +673,4 @@ impl GpuModel {
         let (tx, rx) = std::sync::mpsc::channel();
         slice.map_async(MapMode::Read, move |r| {
             let _ = tx.send(r);
+        });
