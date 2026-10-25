@@ -674,3 +674,4 @@ impl GpuModel {
         slice.map_async(MapMode::Read, move |r| {
             let _ = tx.send(r);
         });
+        self.device.poll(PollType::wait_indefinitely())?;
