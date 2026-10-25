@@ -665,3 +665,4 @@ impl GpuModel {
         if !want_token {
             return Ok(None);
         }
+        self.read_token().map(Some)
