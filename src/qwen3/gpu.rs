@@ -680,3 +680,4 @@ impl GpuModel {
             let view = slice.get_mapped_range()?;
             bytemuck::cast_slice::<u8, u32>(&view)[0]
         };
+        self.staging.unmap();
