@@ -682,3 +682,4 @@ impl GpuModel {
         };
         self.staging.unmap();
         Ok(token_id)
+    }
