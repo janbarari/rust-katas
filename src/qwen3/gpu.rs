@@ -696,3 +696,4 @@ fn dispatch_ops(
     let mut current_kernel = None;
     for op in ops {
         if op.kernel == K_ATTENTION_REDUCE && pos + 1 <= ATT_CHUNK {
+            continue;
