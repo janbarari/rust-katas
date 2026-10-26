@@ -695,3 +695,4 @@ fn dispatch_ops(
     let dynamic_offset = (pos as u64 * dyn_stride) as u32;
     let mut current_kernel = None;
     for op in ops {
+        if op.kernel == K_ATTENTION_REDUCE && pos + 1 <= ATT_CHUNK {
