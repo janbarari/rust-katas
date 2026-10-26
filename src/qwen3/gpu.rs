@@ -690,3 +690,4 @@ fn dispatch_ops(
     pipes: &[ComputePipeline],
     ops: &[Op],
     pos: u32,
+    dyn_stride: u64,
