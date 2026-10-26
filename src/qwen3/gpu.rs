@@ -687,3 +687,4 @@ impl GpuModel {
 
 fn dispatch_ops(
     pass: &mut wgpu::ComputePass<'_>,
+    pipes: &[ComputePipeline],
