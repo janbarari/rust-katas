@@ -684,3 +684,5 @@ impl GpuModel {
         Ok(token_id)
     }
 }
+
+fn dispatch_ops(
