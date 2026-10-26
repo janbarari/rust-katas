@@ -698,3 +698,4 @@ fn dispatch_ops(
         if op.kernel == K_ATTENTION_REDUCE && pos + 1 <= ATT_CHUNK {
             continue;
         }
+        if current_kernel != Some(op.kernel) {
