@@ -689,3 +689,4 @@ fn dispatch_ops(
     pass: &mut wgpu::ComputePass<'_>,
     pipes: &[ComputePipeline],
     ops: &[Op],
+    pos: u32,
