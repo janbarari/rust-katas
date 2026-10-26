@@ -692,3 +692,4 @@ fn dispatch_ops(
     pos: u32,
     dyn_stride: u64,
 ) {
+    let dynamic_offset = (pos as u64 * dyn_stride) as u32;
