@@ -699,3 +699,4 @@ fn dispatch_ops(
             continue;
         }
         if current_kernel != Some(op.kernel) {
+            pass.set_pipeline(&pipes[op.kernel]);
