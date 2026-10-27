@@ -702,3 +702,4 @@ fn dispatch_ops(
             pass.set_pipeline(&pipes[op.kernel]);
             current_kernel = Some(op.kernel);
         }
+        pass.set_bind_group(0, &op.bind, &[dynamic_offset]);
