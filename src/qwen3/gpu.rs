@@ -704,3 +704,4 @@ fn dispatch_ops(
         }
         pass.set_bind_group(0, &op.bind, &[dynamic_offset]);
         let mut groups = op.groups;
+        if op.kernel == K_ATTENTION {
