@@ -700,3 +700,4 @@ fn dispatch_ops(
         }
         if current_kernel != Some(op.kernel) {
             pass.set_pipeline(&pipes[op.kernel]);
+            current_kernel = Some(op.kernel);
