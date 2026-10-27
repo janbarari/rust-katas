@@ -709,3 +709,4 @@ fn dispatch_ops(
         }
         pass.dispatch_workgroups(groups[0], groups[1], groups[2]);
     }
+}
