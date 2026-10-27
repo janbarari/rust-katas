@@ -708,3 +708,4 @@ fn dispatch_ops(
             groups[1] = ceil_div(pos + 1, ATT_CHUNK);
         }
         pass.dispatch_workgroups(groups[0], groups[1], groups[2]);
+    }
