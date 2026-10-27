@@ -703,3 +703,4 @@ fn dispatch_ops(
             current_kernel = Some(op.kernel);
         }
         pass.set_bind_group(0, &op.bind, &[dynamic_offset]);
+        let mut groups = op.groups;
