@@ -1,0 +1,1 @@
+//! Chat with Qwen3 in the terminal. The conversation is kept in the model's KV
