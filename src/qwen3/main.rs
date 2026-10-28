@@ -1,3 +1,5 @@
 //! Chat with Qwen3 in the terminal. The conversation is kept in the model's KV
 //! cache: each turn tokenizes only the new turn and current answer, then reuses
 //! the unchanged prefix.
+
+mod config;
