@@ -8,3 +8,4 @@ mod weights;
 
 use crate::config::{GenerationConfig, ModelConfig};
 use crate::gpu::GpuModel;
+use crate::weights::Weights;
