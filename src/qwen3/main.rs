@@ -5,3 +5,5 @@
 mod config;
 mod gpu;
 mod weights;
+
+use crate::config::{GenerationConfig, ModelConfig};
