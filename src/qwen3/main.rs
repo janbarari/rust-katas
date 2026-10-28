@@ -11,3 +11,4 @@ use crate::gpu::GpuModel;
 use crate::weights::Weights;
 use anyhow::{anyhow, bail, Context, Result};
 use std::io::{self, BufRead, Write};
+use std::path::Path;
