@@ -27,3 +27,4 @@ pub struct Generation {
     pub reused_tokens: usize,
     pub prefill_secs: f64,
     pub decode_secs: f64,
+}
