@@ -31,3 +31,4 @@ pub struct Generation {
 
 impl Generation {
     /// Generated tokens per second, measured over decoding only.
+    pub fn tok_per_sec(&self) -> f64 {
