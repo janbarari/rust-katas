@@ -20,3 +20,4 @@ use tokenizers::Tokenizer;
 pub struct Generation {
     pub text: String,
     /// Generated tokens.
+    pub tokens: usize,
