@@ -17,3 +17,4 @@ use std::time::Instant;
 use tokenizers::Tokenizer;
 
 /// One completed answer and how long each phase took.
+pub struct Generation {
