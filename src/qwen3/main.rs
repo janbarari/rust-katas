@@ -21,3 +21,4 @@ pub struct Generation {
     pub text: String,
     /// Generated tokens.
     pub tokens: usize,
+    /// Prompt tokens that had to be processed this turn.
