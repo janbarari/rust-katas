@@ -15,3 +15,5 @@ use std::path::Path;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::Instant;
 use tokenizers::Tokenizer;
+
+/// One completed answer and how long each phase took.
