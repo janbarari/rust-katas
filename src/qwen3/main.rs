@@ -30,3 +30,4 @@ pub struct Generation {
 }
 
 impl Generation {
+    /// Generated tokens per second, measured over decoding only.
