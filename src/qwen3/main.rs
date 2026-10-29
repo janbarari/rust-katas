@@ -28,3 +28,5 @@ pub struct Generation {
     pub prefill_secs: f64,
     pub decode_secs: f64,
 }
+
+impl Generation {
