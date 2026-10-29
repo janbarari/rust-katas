@@ -22,3 +22,4 @@ pub struct Generation {
     /// Generated tokens.
     pub tokens: usize,
     /// Prompt tokens that had to be processed this turn.
+    pub prompt_tokens: usize,
