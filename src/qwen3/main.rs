@@ -23,3 +23,4 @@ pub struct Generation {
     pub tokens: usize,
     /// Prompt tokens that had to be processed this turn.
     pub prompt_tokens: usize,
+    /// Prompt tokens reused from the KV cache (earlier turns).
