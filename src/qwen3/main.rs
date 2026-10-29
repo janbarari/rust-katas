@@ -19,3 +19,4 @@ use tokenizers::Tokenizer;
 /// One completed answer and how long each phase took.
 pub struct Generation {
     pub text: String,
+    /// Generated tokens.
