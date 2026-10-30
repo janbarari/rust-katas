@@ -38,3 +38,4 @@ impl Generation {
             0.0
         }
     }
+}
