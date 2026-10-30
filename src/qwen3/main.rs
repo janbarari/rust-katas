@@ -39,3 +39,5 @@ impl Generation {
         }
     }
 }
+
+/// Conversation state. The engine tracks the single token prefix currently in
