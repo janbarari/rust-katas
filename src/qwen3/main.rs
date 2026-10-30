@@ -37,3 +37,4 @@ impl Generation {
         } else {
             0.0
         }
+    }
