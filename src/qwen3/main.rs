@@ -42,3 +42,4 @@ impl Generation {
 
 /// Conversation state. The engine tracks the single token prefix currently in
 /// VRAM and only reuses it while this chat remains active.
+pub struct Chat {
