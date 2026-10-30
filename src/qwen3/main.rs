@@ -36,3 +36,4 @@ impl Generation {
             self.tokens as f64 / self.decode_secs
         } else {
             0.0
+        }
