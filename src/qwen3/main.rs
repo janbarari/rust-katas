@@ -45,3 +45,4 @@ impl Generation {
 pub struct Chat {
     id: u64,
     history_ids: Vec<u32>,
+    cached: Vec<u32>,
