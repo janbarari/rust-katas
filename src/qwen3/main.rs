@@ -44,3 +44,4 @@ impl Generation {
 /// VRAM and only reuses it while this chat remains active.
 pub struct Chat {
     id: u64,
+    history_ids: Vec<u32>,
