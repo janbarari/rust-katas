@@ -56,3 +56,4 @@ impl Default for Chat {
         Self {
             id: NEXT_CHAT_ID.fetch_add(1, Ordering::Relaxed),
             history_ids: Vec::new(),
+            cached: Vec::new(),
