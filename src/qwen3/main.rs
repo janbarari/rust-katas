@@ -61,3 +61,5 @@ impl Default for Chat {
         }
     }
 }
+
+impl Chat {
