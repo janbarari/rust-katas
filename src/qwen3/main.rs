@@ -60,3 +60,4 @@ impl Default for Chat {
             reusable_prefix: 0,
         }
     }
+}
