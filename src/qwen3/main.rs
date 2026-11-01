@@ -58,3 +58,4 @@ impl Default for Chat {
             history_ids: Vec::new(),
             cached: Vec::new(),
             reusable_prefix: 0,
+        }
