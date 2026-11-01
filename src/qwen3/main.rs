@@ -47,3 +47,4 @@ pub struct Chat {
     history_ids: Vec<u32>,
     cached: Vec<u32>,
     reusable_prefix: usize,
+}
