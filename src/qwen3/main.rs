@@ -66,3 +66,4 @@ impl Chat {
     pub fn reset(&mut self) {
         *self = Self::default();
     }
+}
