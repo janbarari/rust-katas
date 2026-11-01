@@ -50,3 +50,5 @@ pub struct Chat {
 }
 
 static NEXT_CHAT_ID: AtomicU64 = AtomicU64::new(1);
+
+impl Default for Chat {
