@@ -48,3 +48,5 @@ pub struct Chat {
     cached: Vec<u32>,
     reusable_prefix: usize,
 }
+
+static NEXT_CHAT_ID: AtomicU64 = AtomicU64::new(1);
