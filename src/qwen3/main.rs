@@ -59,3 +59,4 @@ impl Default for Chat {
             cached: Vec::new(),
             reusable_prefix: 0,
         }
+    }
