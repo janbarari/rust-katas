@@ -70,3 +70,4 @@ impl Chat {
 
 pub struct Engine {
     gen_cfg: GenerationConfig,
+    tokenizer: Tokenizer,
