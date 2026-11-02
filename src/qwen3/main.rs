@@ -72,3 +72,4 @@ pub struct Engine {
     gen_cfg: GenerationConfig,
     tokenizer: Tokenizer,
     assistant_ids: Vec<u32>,
+    gpu: GpuModel,
