@@ -74,3 +74,4 @@ pub struct Engine {
     assistant_ids: Vec<u32>,
     gpu: GpuModel,
     /// The GPU has one KV cache, so it can only reuse one chat at a time.
+    active_chat_id: Option<u64>,
