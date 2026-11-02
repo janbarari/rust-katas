@@ -76,3 +76,5 @@ pub struct Engine {
     /// The GPU has one KV cache, so it can only reuse one chat at a time.
     active_chat_id: Option<u64>,
 }
+
+const ASSISTANT_TURN: &str = "<|im_start|>assistant\n<think>\n\n</think>\n\n";
