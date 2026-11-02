@@ -67,3 +67,5 @@ impl Chat {
         *self = Self::default();
     }
 }
+
+pub struct Engine {
