@@ -73,3 +73,4 @@ pub struct Engine {
     tokenizer: Tokenizer,
     assistant_ids: Vec<u32>,
     gpu: GpuModel,
+    /// The GPU has one KV cache, so it can only reuse one chat at a time.
