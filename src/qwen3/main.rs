@@ -81,3 +81,4 @@ const ASSISTANT_TURN: &str = "<|im_start|>assistant\n<think>\n\n</think>\n\n";
 
 impl Engine {
     /// Loads the model from `dir` onto the GPU.
+    pub fn load(dir: &Path) -> Result<Self> {
