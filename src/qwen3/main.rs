@@ -93,3 +93,4 @@ impl Engine {
             .to_vec();
 
         eprintln!("loading weights (GPU)...");
+        let mut weights = Weights::load(&dir.join("model.safetensors"))?;
