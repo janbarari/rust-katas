@@ -84,3 +84,4 @@ impl Engine {
     pub fn load(dir: &Path) -> Result<Self> {
         let cfg = ModelConfig::load(dir)?;
         let gen_cfg = GenerationConfig::load(dir)?;
+        let tokenizer = Tokenizer::from_file(dir.join("tokenizer.json"))
