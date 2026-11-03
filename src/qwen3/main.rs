@@ -90,3 +90,4 @@ impl Engine {
             .encode(ASSISTANT_TURN, false)
             .map_err(|e| anyhow!("encoding assistant prompt: {e}"))?
             .get_ids()
+            .to_vec();
