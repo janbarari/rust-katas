@@ -83,3 +83,4 @@ impl Engine {
     /// Loads the model from `dir` onto the GPU.
     pub fn load(dir: &Path) -> Result<Self> {
         let cfg = ModelConfig::load(dir)?;
+        let gen_cfg = GenerationConfig::load(dir)?;
