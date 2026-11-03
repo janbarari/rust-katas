@@ -98,3 +98,4 @@ impl Engine {
         eprintln!("using GPU: {}", gpu.adapter_name);
 
         Ok(Self {
+            gen_cfg,
