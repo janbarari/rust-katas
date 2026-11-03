@@ -96,3 +96,5 @@ impl Engine {
         let mut weights = Weights::load(&dir.join("model.safetensors"))?;
         let gpu = GpuModel::load(&cfg, &mut weights).context("loading GPU model")?;
         eprintln!("using GPU: {}", gpu.adapter_name);
+
+        Ok(Self {
