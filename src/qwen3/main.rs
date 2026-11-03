@@ -87,3 +87,4 @@ impl Engine {
         let tokenizer = Tokenizer::from_file(dir.join("tokenizer.json"))
             .map_err(|e| anyhow!("loading tokenizer: {e}"))?;
         let assistant_ids = tokenizer
+            .encode(ASSISTANT_TURN, false)
