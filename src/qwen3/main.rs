@@ -91,3 +91,5 @@ impl Engine {
             .map_err(|e| anyhow!("encoding assistant prompt: {e}"))?
             .get_ids()
             .to_vec();
+
+        eprintln!("loading weights (GPU)...");
