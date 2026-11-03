@@ -86,3 +86,4 @@ impl Engine {
         let gen_cfg = GenerationConfig::load(dir)?;
         let tokenizer = Tokenizer::from_file(dir.join("tokenizer.json"))
             .map_err(|e| anyhow!("loading tokenizer: {e}"))?;
+        let assistant_ids = tokenizer
