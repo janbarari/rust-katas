@@ -102,3 +102,4 @@ impl Engine {
             tokenizer,
             assistant_ids,
             gpu,
+            active_chat_id: None,
