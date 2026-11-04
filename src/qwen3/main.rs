@@ -108,3 +108,4 @@ impl Engine {
 
     /// One user turn in `chat`. Encodes only the new user text and the current
     /// assistant response, reuses the cached prefix, then decodes greedily.
+    pub fn chat_turn(&mut self, chat: &mut Chat, user: &str, max_new: usize) -> Result<Generation> {
