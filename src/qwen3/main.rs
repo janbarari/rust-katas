@@ -104,3 +104,4 @@ impl Engine {
             gpu,
             active_chat_id: None,
         })
+    }
