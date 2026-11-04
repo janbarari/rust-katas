@@ -110,3 +110,4 @@ impl Engine {
     /// assistant response, reuses the cached prefix, then decodes greedily.
     pub fn chat_turn(&mut self, chat: &mut Chat, user: &str, max_new: usize) -> Result<Generation> {
         // The special ChatML markers separate turns, so tokenizing this user
+        // segment is independent of all earlier conversation text.
