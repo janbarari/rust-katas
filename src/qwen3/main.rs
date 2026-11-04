@@ -100,3 +100,4 @@ impl Engine {
         Ok(Self {
             gen_cfg,
             tokenizer,
+            assistant_ids,
