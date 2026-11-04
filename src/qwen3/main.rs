@@ -107,3 +107,4 @@ impl Engine {
     }
 
     /// One user turn in `chat`. Encodes only the new user text and the current
+    /// assistant response, reuses the cached prefix, then decodes greedily.
