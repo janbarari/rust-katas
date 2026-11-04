@@ -103,3 +103,4 @@ impl Engine {
             assistant_ids,
             gpu,
             active_chat_id: None,
+        })
