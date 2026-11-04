@@ -101,3 +101,4 @@ impl Engine {
             gen_cfg,
             tokenizer,
             assistant_ids,
+            gpu,
