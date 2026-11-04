@@ -105,3 +105,5 @@ impl Engine {
             active_chat_id: None,
         })
     }
+
+    /// One user turn in `chat`. Encodes only the new user text and the current
