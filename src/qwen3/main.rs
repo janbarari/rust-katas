@@ -113,3 +113,4 @@ impl Engine {
         // segment is independent of all earlier conversation text.
         let user_text = format!("<|im_start|>user\n{user}<|im_end|>\n");
         let user_ids = self
+            .tokenizer
