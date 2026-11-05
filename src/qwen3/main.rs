@@ -114,3 +114,4 @@ impl Engine {
         let user_text = format!("<|im_start|>user\n{user}<|im_end|>\n");
         let user_ids = self
             .tokenizer
+            .encode(user_text.as_str(), false)
