@@ -121,3 +121,5 @@ impl Engine {
         if user_ids.is_empty() || self.assistant_ids.is_empty() {
             bail!("prompt encoded to zero tokens");
         }
+
+        let assistant_start = chat.history_ids.len() + user_ids.len();
