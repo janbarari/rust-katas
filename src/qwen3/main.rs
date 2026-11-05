@@ -115,3 +115,4 @@ impl Engine {
         let user_ids = self
             .tokenizer
             .encode(user_text.as_str(), false)
+            .map_err(|e| anyhow!("encoding prompt: {e}"))?
