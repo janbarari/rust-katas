@@ -118,3 +118,4 @@ impl Engine {
             .map_err(|e| anyhow!("encoding prompt: {e}"))?
             .get_ids()
             .to_vec();
+        if user_ids.is_empty() || self.assistant_ids.is_empty() {
