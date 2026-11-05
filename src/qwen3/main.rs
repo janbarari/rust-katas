@@ -120,3 +120,4 @@ impl Engine {
             .to_vec();
         if user_ids.is_empty() || self.assistant_ids.is_empty() {
             bail!("prompt encoded to zero tokens");
+        }
