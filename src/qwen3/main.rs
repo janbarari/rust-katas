@@ -112,3 +112,4 @@ impl Engine {
         // The special ChatML markers separate turns, so tokenizing this user
         // segment is independent of all earlier conversation text.
         let user_text = format!("<|im_start|>user\n{user}<|im_end|>\n");
+        let user_ids = self
