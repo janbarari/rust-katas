@@ -117,3 +117,4 @@ impl Engine {
             .encode(user_text.as_str(), false)
             .map_err(|e| anyhow!("encoding prompt: {e}"))?
             .get_ids()
+            .to_vec();
