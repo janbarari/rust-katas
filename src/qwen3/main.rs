@@ -123,3 +123,4 @@ impl Engine {
         }
 
         let assistant_start = chat.history_ids.len() + user_ids.len();
+        let prompt_len = assistant_start + self.assistant_ids.len();
