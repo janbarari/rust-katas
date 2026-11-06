@@ -137,3 +137,4 @@ impl Engine {
             bail!(
                 "conversation is full ({} tokens); type /reset to start a new one",
                 prompt_len
+            );
