@@ -143,3 +143,4 @@ impl Engine {
 
         let prompt_suffix: Vec<u32> = chat
             .history_ids
+            .iter()
