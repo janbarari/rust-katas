@@ -135,3 +135,4 @@ impl Engine {
         let budget = self.gpu.max_ctx().saturating_sub(prompt_len);
         if budget == 0 {
             bail!(
+                "conversation is full ({} tokens); type /reset to start a new one",
