@@ -130,3 +130,4 @@ impl Engine {
                 .min(prompt_len - 1)
         } else {
             0
+        };
