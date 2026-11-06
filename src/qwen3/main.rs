@@ -129,3 +129,4 @@ impl Engine {
                 .min(chat.cached.len())
                 .min(prompt_len - 1)
         } else {
+            0
