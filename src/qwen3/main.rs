@@ -132,3 +132,4 @@ impl Engine {
             0
         };
         // Stop before the context window is full, so a turn never fails midway.
+        let budget = self.gpu.max_ctx().saturating_sub(prompt_len);
