@@ -126,3 +126,4 @@ impl Engine {
         let prompt_len = assistant_start + self.assistant_ids.len();
         let reused = if self.active_chat_id == Some(chat.id) {
             chat.reusable_prefix
+                .min(chat.cached.len())
