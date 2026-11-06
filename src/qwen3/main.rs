@@ -140,3 +140,5 @@ impl Engine {
             );
         }
         let max_new = max_new.min(budget);
+
+        let prompt_suffix: Vec<u32> = chat
