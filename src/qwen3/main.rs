@@ -128,3 +128,4 @@ impl Engine {
             chat.reusable_prefix
                 .min(chat.cached.len())
                 .min(prompt_len - 1)
+        } else {
