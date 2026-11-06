@@ -131,3 +131,4 @@ impl Engine {
         } else {
             0
         };
+        // Stop before the context window is full, so a turn never fails midway.
