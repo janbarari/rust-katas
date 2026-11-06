@@ -139,3 +139,4 @@ impl Engine {
                 prompt_len
             );
         }
+        let max_new = max_new.min(budget);
