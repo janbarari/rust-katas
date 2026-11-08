@@ -149,3 +149,5 @@ impl Engine {
             .skip(reused)
             .copied()
             .collect();
+
+        // Any failure after truncation may leave the device cache partially
