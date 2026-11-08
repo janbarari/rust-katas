@@ -152,3 +152,4 @@ impl Engine {
 
         // Any failure after truncation may leave the device cache partially
         // updated, so only mark it reusable once the turn has fully completed.
+        self.active_chat_id = None;
