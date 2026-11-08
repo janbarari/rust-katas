@@ -151,3 +151,4 @@ impl Engine {
             .collect();
 
         // Any failure after truncation may leave the device cache partially
+        // updated, so only mark it reusable once the turn has fully completed.
