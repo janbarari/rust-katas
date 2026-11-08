@@ -145,3 +145,4 @@ impl Engine {
             .history_ids
             .iter()
             .chain(&user_ids)
+            .chain(&self.assistant_ids)
