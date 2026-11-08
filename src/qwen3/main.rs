@@ -156,3 +156,4 @@ impl Engine {
         self.gpu.truncate(reused);
         let prefill_start = Instant::now();
         let first_token = self.gpu.prefill(&prompt_suffix)?;
+        let prefill_secs = prefill_start.elapsed().as_secs_f64();
