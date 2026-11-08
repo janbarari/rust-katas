@@ -148,3 +148,4 @@ impl Engine {
             .chain(&self.assistant_ids)
             .skip(reused)
             .copied()
+            .collect();
