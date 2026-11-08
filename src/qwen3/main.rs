@@ -154,3 +154,4 @@ impl Engine {
         // updated, so only mark it reusable once the turn has fully completed.
         self.active_chat_id = None;
         self.gpu.truncate(reused);
+        let prefill_start = Instant::now();
