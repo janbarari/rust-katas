@@ -146,3 +146,4 @@ impl Engine {
             .iter()
             .chain(&user_ids)
             .chain(&self.assistant_ids)
+            .skip(reused)
