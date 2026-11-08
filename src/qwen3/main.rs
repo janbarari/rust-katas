@@ -159,3 +159,4 @@ impl Engine {
         let prefill_secs = prefill_start.elapsed().as_secs_f64();
 
         let decode_start = Instant::now();
+        let mut generated: Vec<u32> = Vec::with_capacity(max_new);
