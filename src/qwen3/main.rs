@@ -155,3 +155,4 @@ impl Engine {
         self.active_chat_id = None;
         self.gpu.truncate(reused);
         let prefill_start = Instant::now();
+        let first_token = self.gpu.prefill(&prompt_suffix)?;
