@@ -170,3 +170,4 @@ impl Engine {
             // Each next token depends on this one, so submit and read one step.
             // The final body pass keeps its KV entry without an unused logit pass.
             let want_token = step + 1 < max_new;
+            let output = self.gpu.forward(next, want_token)?;
