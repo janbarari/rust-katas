@@ -162,3 +162,4 @@ impl Engine {
         let mut generated: Vec<u32> = Vec::with_capacity(max_new);
         let mut next_token = Some(first_token);
         for step in 0..max_new {
+            let next = next_token.context("next token requested")?;
