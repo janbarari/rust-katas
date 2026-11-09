@@ -166,3 +166,4 @@ impl Engine {
             if self.gen_cfg.eos_token_ids.contains(&next) {
                 break;
             }
+            generated.push(next);
