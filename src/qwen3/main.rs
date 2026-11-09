@@ -178,3 +178,4 @@ impl Engine {
         let decode_secs = decode_start.elapsed().as_secs_f64();
 
         // Re-render only this assistant response. Its text may tokenize
+        // differently from the generated IDs, so replace the current
