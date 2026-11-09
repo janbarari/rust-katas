@@ -167,3 +167,4 @@ impl Engine {
                 break;
             }
             generated.push(next);
+            // Each next token depends on this one, so submit and read one step.
