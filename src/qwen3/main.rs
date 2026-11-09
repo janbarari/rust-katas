@@ -165,3 +165,4 @@ impl Engine {
             let next = next_token.context("next token requested")?;
             if self.gen_cfg.eos_token_ids.contains(&next) {
                 break;
+            }
