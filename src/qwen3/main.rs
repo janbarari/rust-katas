@@ -163,3 +163,4 @@ impl Engine {
         let mut next_token = Some(first_token);
         for step in 0..max_new {
             let next = next_token.context("next token requested")?;
+            if self.gen_cfg.eos_token_ids.contains(&next) {
