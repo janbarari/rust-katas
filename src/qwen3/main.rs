@@ -173,3 +173,4 @@ impl Engine {
             let output = self.gpu.forward(next, want_token)?;
             if want_token {
                 next_token = Some(output.context("next token requested")?);
+            }
