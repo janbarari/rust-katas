@@ -180,3 +180,4 @@ impl Engine {
         // Re-render only this assistant response. Its text may tokenize
         // differently from the generated IDs, so replace the current
         // assistant segment in the canonical history and record the matching
+        // prefix for the next turn.
