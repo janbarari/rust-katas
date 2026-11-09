@@ -174,3 +174,4 @@ impl Engine {
             if want_token {
                 next_token = Some(output.context("next token requested")?);
             }
+        }
