@@ -168,3 +168,4 @@ impl Engine {
             }
             generated.push(next);
             // Each next token depends on this one, so submit and read one step.
+            // The final body pass keeps its KV entry without an unused logit pass.
