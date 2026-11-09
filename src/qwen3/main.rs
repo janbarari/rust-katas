@@ -175,3 +175,4 @@ impl Engine {
                 next_token = Some(output.context("next token requested")?);
             }
         }
+        let decode_secs = decode_start.elapsed().as_secs_f64();
