@@ -187,3 +187,4 @@ impl Engine {
             .map_err(|e| anyhow!("decoding: {e}"))?;
         let assistant_text = format!("{ASSISTANT_TURN}{raw}<|im_end|>\n");
         let assistant_history_ids = self
+            .tokenizer
