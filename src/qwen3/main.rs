@@ -190,3 +190,4 @@ impl Engine {
             .tokenizer
             .encode(assistant_text.as_str(), false)
             .map_err(|e| anyhow!("encoding assistant response: {e}"))?
+            .get_ids()
