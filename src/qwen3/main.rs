@@ -181,3 +181,4 @@ impl Engine {
         // differently from the generated IDs, so replace the current
         // assistant segment in the canonical history and record the matching
         // prefix for the next turn.
+        let raw = self
