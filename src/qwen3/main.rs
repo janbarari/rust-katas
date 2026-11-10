@@ -189,3 +189,4 @@ impl Engine {
         let assistant_history_ids = self
             .tokenizer
             .encode(assistant_text.as_str(), false)
+            .map_err(|e| anyhow!("encoding assistant response: {e}"))?
