@@ -192,3 +192,5 @@ impl Engine {
             .map_err(|e| anyhow!("encoding assistant response: {e}"))?
             .get_ids()
             .to_vec();
+
+        chat.cached.truncate(reused);
