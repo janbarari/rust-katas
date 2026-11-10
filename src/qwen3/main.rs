@@ -184,3 +184,4 @@ impl Engine {
         let raw = self
             .tokenizer
             .decode(&generated, true)
+            .map_err(|e| anyhow!("decoding: {e}"))?;
