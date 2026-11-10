@@ -188,3 +188,4 @@ impl Engine {
         let assistant_text = format!("{ASSISTANT_TURN}{raw}<|im_end|>\n");
         let assistant_history_ids = self
             .tokenizer
+            .encode(assistant_text.as_str(), false)
