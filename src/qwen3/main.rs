@@ -183,3 +183,4 @@ impl Engine {
         // prefix for the next turn.
         let raw = self
             .tokenizer
+            .decode(&generated, true)
