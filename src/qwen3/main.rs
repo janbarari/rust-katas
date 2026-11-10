@@ -182,3 +182,4 @@ impl Engine {
         // assistant segment in the canonical history and record the matching
         // prefix for the next turn.
         let raw = self
+            .tokenizer
