@@ -197,3 +197,4 @@ impl Engine {
         chat.cached.extend_from_slice(&prompt_suffix);
         chat.cached.extend_from_slice(&generated);
         chat.history_ids.extend_from_slice(&user_ids);
+        chat.history_ids.extend_from_slice(&assistant_history_ids);
