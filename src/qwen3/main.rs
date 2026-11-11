@@ -206,3 +206,4 @@ impl Engine {
             .take_while(|(a, b)| a == b)
             .count();
         chat.reusable_prefix = assistant_start + matching_tail;
+        self.active_chat_id = Some(chat.id);
