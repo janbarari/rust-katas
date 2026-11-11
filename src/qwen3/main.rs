@@ -200,3 +200,4 @@ impl Engine {
         chat.history_ids.extend_from_slice(&assistant_history_ids);
         let matching_tail = chat
             .cached
+            .iter()
