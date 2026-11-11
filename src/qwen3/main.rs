@@ -204,3 +204,4 @@ impl Engine {
             .skip(assistant_start)
             .zip(chat.history_ids.iter().skip(assistant_start))
             .take_while(|(a, b)| a == b)
+            .count();
