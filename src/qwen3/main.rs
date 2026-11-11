@@ -202,3 +202,4 @@ impl Engine {
             .cached
             .iter()
             .skip(assistant_start)
+            .zip(chat.history_ids.iter().skip(assistant_start))
