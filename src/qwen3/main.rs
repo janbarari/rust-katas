@@ -194,3 +194,4 @@ impl Engine {
             .to_vec();
 
         chat.cached.truncate(reused);
+        chat.cached.extend_from_slice(&prompt_suffix);
