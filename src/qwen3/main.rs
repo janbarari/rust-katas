@@ -210,3 +210,4 @@ impl Engine {
 
         Ok(Generation {
             text: raw.trim().to_string(),
+            tokens: generated.len(),
