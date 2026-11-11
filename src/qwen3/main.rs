@@ -209,3 +209,4 @@ impl Engine {
         self.active_chat_id = Some(chat.id);
 
         Ok(Generation {
+            text: raw.trim().to_string(),
