@@ -205,3 +205,4 @@ impl Engine {
             .zip(chat.history_ids.iter().skip(assistant_start))
             .take_while(|(a, b)| a == b)
             .count();
+        chat.reusable_prefix = assistant_start + matching_tail;
