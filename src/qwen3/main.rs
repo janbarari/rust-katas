@@ -201,3 +201,4 @@ impl Engine {
         let matching_tail = chat
             .cached
             .iter()
+            .skip(assistant_start)
