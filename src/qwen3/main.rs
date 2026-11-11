@@ -198,3 +198,4 @@ impl Engine {
         chat.cached.extend_from_slice(&generated);
         chat.history_ids.extend_from_slice(&user_ids);
         chat.history_ids.extend_from_slice(&assistant_history_ids);
+        let matching_tail = chat
