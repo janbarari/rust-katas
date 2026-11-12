@@ -211,3 +211,4 @@ impl Engine {
         Ok(Generation {
             text: raw.trim().to_string(),
             tokens: generated.len(),
+            prompt_tokens: prompt_len - reused,
