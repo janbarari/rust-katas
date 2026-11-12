@@ -221,3 +221,4 @@ impl Engine {
 
 /// Chats in the terminal. The conversation continues across prompts.
 /// `/reset` starts a new conversation; `/exit`, an empty line, or end of input quits.
+fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
