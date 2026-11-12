@@ -213,3 +213,4 @@ impl Engine {
             tokens: generated.len(),
             prompt_tokens: prompt_len - reused,
             reused_tokens: reused,
+            prefill_secs,
