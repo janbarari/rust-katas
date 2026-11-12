@@ -218,3 +218,5 @@ impl Engine {
         })
     }
 }
+
+/// Chats in the terminal. The conversation continues across prompts.
