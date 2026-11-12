@@ -216,3 +216,4 @@ impl Engine {
             prefill_secs,
             decode_secs,
         })
+    }
