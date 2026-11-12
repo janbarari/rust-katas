@@ -227,3 +227,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
     let mut chat = Chat::default();
     loop {
         print!("\nyou> ");
+        io::stdout().flush()?;
