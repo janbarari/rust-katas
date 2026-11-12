@@ -228,3 +228,5 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
     loop {
         print!("\nyou> ");
         io::stdout().flush()?;
+
+        let mut line = String::new();
