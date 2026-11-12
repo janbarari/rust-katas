@@ -225,3 +225,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
     println!("Chat with the model. /reset starts a new conversation, /exit quits.");
     let stdin = io::stdin();
     let mut chat = Chat::default();
+    loop {
