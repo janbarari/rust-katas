@@ -223,3 +223,4 @@ impl Engine {
 /// `/reset` starts a new conversation; `/exit`, an empty line, or end of input quits.
 fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
     println!("Chat with the model. /reset starts a new conversation, /exit quits.");
+    let stdin = io::stdin();
