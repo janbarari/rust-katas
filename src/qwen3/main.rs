@@ -215,3 +215,4 @@ impl Engine {
             reused_tokens: reused,
             prefill_secs,
             decode_secs,
+        })
