@@ -214,3 +214,4 @@ impl Engine {
             prompt_tokens: prompt_len - reused,
             reused_tokens: reused,
             prefill_secs,
+            decode_secs,
