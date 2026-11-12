@@ -231,3 +231,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
 
         let mut line = String::new();
         if stdin.lock().read_line(&mut line)? == 0 {
+            break;
