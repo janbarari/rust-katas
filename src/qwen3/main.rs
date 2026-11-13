@@ -238,3 +238,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
             break;
         }
         if prompt == "/reset" {
+            chat.reset();
