@@ -241,3 +241,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
             chat.reset();
             println!("conversation cleared");
             continue;
+        }
