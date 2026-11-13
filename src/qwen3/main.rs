@@ -237,3 +237,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
         if prompt.is_empty() {
             break;
         }
+        if prompt == "/reset" {
