@@ -233,3 +233,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
         if stdin.lock().read_line(&mut line)? == 0 {
             break;
         }
+        let prompt = line.trim();
