@@ -235,3 +235,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
         }
         let prompt = line.trim();
         if prompt.is_empty() {
+            break;
