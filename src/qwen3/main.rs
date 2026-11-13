@@ -242,3 +242,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
             println!("conversation cleared");
             continue;
         }
+        if prompt == "/exit" {
