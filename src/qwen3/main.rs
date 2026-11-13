@@ -244,3 +244,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
         }
         if prompt == "/exit" {
             break;
+        }
