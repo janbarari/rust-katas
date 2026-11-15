@@ -255,3 +255,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
 }
 
 fn print_result(g: &Generation) {
+    println!("\n{}", g.text);
