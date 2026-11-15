@@ -251,3 +251,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
             Err(e) => eprintln!("error: {e:#}"),
         }
     }
+    Ok(())
