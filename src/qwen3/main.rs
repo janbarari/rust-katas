@@ -253,3 +253,5 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
     }
     Ok(())
 }
+
+fn print_result(g: &Generation) {
