@@ -250,3 +250,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
             Ok(generation) => print_result(&generation),
             Err(e) => eprintln!("error: {e:#}"),
         }
+    }
