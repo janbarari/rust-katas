@@ -262,3 +262,4 @@ fn print_result(g: &Generation) {
         g.tokens,
         g.decode_secs,
         g.prompt_tokens,
+        g.prefill_secs,
