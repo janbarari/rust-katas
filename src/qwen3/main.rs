@@ -264,3 +264,4 @@ fn print_result(g: &Generation) {
         g.prompt_tokens,
         g.prefill_secs,
         g.reused_tokens
+    );
