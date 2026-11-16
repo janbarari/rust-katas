@@ -268,3 +268,5 @@ fn print_result(g: &Generation) {
 }
 
 const DEFAULT_MODEL_DIR: &str = "src/qwen3/qwen3_0.6B";
+
+const USAGE: &str = "usage: qwen3 [model_dir]
