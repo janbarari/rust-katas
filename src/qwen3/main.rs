@@ -257,3 +257,4 @@ fn interactive(engine: &mut Engine, max_new: usize) -> Result<()> {
 fn print_result(g: &Generation) {
     println!("\n{}", g.text);
     println!(
+        "\n[{:.1} tok/s: {} tokens in {:.2}s | prompt: {} new tokens in {:.2}s, {} reused]",
