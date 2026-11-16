@@ -260,3 +260,4 @@ fn print_result(g: &Generation) {
         "\n[{:.1} tok/s: {} tokens in {:.2}s | prompt: {} new tokens in {:.2}s, {} reused]",
         g.tok_per_sec(),
         g.tokens,
+        g.decode_secs,
