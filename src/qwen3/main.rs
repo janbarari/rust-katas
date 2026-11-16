@@ -265,3 +265,4 @@ fn print_result(g: &Generation) {
         g.prefill_secs,
         g.reused_tokens
     );
+}
