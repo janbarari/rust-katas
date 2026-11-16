@@ -266,3 +266,5 @@ fn print_result(g: &Generation) {
         g.reused_tokens
     );
 }
+
+const DEFAULT_MODEL_DIR: &str = "src/qwen3/qwen3_0.6B";
