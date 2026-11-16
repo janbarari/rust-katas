@@ -261,3 +261,4 @@ fn print_result(g: &Generation) {
         g.tok_per_sec(),
         g.tokens,
         g.decode_secs,
+        g.prompt_tokens,
