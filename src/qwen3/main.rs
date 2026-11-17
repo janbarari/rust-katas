@@ -283,3 +283,4 @@ fn main() -> Result<()> {
     for arg in &args {
         if arg.starts_with('-') {
             bail!("unknown option '{arg}'\n{USAGE}");
+        }
