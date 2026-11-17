@@ -279,3 +279,4 @@ fn main() -> Result<()> {
         println!("{USAGE}");
         return Ok(());
     }
+    let mut dir = None;
