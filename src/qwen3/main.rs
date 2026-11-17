@@ -288,3 +288,4 @@ fn main() -> Result<()> {
             bail!("expected at most one model directory\n{USAGE}");
         }
     }
+    let mut engine = Engine::load(Path::new(dir.unwrap_or(DEFAULT_MODEL_DIR)))?;
