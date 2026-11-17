@@ -284,3 +284,4 @@ fn main() -> Result<()> {
         if arg.starts_with('-') {
             bail!("unknown option '{arg}'\n{USAGE}");
         }
+        if dir.replace(arg.as_str()).is_some() {
