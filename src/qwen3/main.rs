@@ -274,3 +274,4 @@ const USAGE: &str = "usage: qwen3 [model_dir]
   Chats with the model on the GPU. model_dir defaults to src/qwen3/qwen3_0.6B.";
 
 fn main() -> Result<()> {
+    let args: Vec<String> = std::env::args().skip(1).collect();
