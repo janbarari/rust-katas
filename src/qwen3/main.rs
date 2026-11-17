@@ -289,3 +289,4 @@ fn main() -> Result<()> {
         }
     }
     let mut engine = Engine::load(Path::new(dir.unwrap_or(DEFAULT_MODEL_DIR)))?;
+    interactive(&mut engine, 256)
