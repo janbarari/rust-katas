@@ -280,3 +280,4 @@ fn main() -> Result<()> {
         return Ok(());
     }
     let mut dir = None;
+    for arg in &args {
