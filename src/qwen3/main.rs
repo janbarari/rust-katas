@@ -281,3 +281,4 @@ fn main() -> Result<()> {
     }
     let mut dir = None;
     for arg in &args {
+        if arg.starts_with('-') {
