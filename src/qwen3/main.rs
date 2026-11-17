@@ -285,3 +285,4 @@ fn main() -> Result<()> {
             bail!("unknown option '{arg}'\n{USAGE}");
         }
         if dir.replace(arg.as_str()).is_some() {
+            bail!("expected at most one model directory\n{USAGE}");
