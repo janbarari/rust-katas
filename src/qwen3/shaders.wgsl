@@ -4,4 +4,5 @@
 //   @binding(2..6) S0..S4 f32 storage buffers (roles documented per kernel)
 //   @binding(7)    W  packed bf16 weights (read-only)
 
-struct Params {
+struct Params {
+    a: u32,
