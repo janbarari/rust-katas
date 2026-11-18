@@ -1,3 +1,4 @@
 // Qwen3 compute kernels. Every entry point shares one bind group layout:
 //   @binding(0) P   per-op constants (meaning depends on the kernel)
-//   @binding(1) D   per-token dynamic values: pos, token
+//   @binding(1) D   per-token dynamic values: pos, token
+//   @binding(2..6) S0..S4 f32 storage buffers (roles documented per kernel)
