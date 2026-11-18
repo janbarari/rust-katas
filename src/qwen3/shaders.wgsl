@@ -6,4 +6,5 @@
 
 struct Params {
     a: u32,
-    b: u32,
+    b: u32,
+    c: u32,
