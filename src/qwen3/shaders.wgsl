@@ -5,4 +5,5 @@
 //   @binding(7)    W  packed bf16 weights (read-only)
 
 struct Params {
-    a: u32,
+    a: u32,
+    b: u32,
