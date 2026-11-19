@@ -19,4 +19,5 @@ struct Dyn {
 }
 
 @group(0) @binding(0) var<uniform> P: Params;
-@group(0) @binding(1) var<uniform> D: Dyn;
+@group(0) @binding(1) var<uniform> D: Dyn;
+@group(0) @binding(2) var<storage, read_write> S0: array<f32>;
