@@ -12,4 +12,5 @@ struct Params {
 }
 
 struct Dyn {
-    pos: u32,
+    pos: u32,
+    token: u32,
