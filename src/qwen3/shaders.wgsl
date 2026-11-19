@@ -10,4 +10,5 @@ struct Params {
     c: u32,
     d: u32,
 }
-
+
+struct Dyn {
