@@ -11,4 +11,5 @@ struct Params {
     d: u32,
 }
 
-struct Dyn {
+struct Dyn {
+    pos: u32,
