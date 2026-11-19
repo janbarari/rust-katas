@@ -23,4 +23,5 @@ struct Dyn {
 @group(0) @binding(2) var<storage, read_write> S0: array<f32>;
 @group(0) @binding(3) var<storage, read_write> S1: array<f32>;
 @group(0) @binding(4) var<storage, read_write> S2: array<f32>;
-@group(0) @binding(5) var<storage, read_write> S3: array<f32>;
+@group(0) @binding(5) var<storage, read_write> S3: array<f32>;
+@group(0) @binding(6) var<storage, read_write> S4: array<f32>;
