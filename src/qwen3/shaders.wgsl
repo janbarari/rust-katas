@@ -17,4 +17,5 @@ struct Dyn {
     p2: u32,
     p3: u32,
 }
-
+
+@group(0) @binding(0) var<uniform> P: Params;
