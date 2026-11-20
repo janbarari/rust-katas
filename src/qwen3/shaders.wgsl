@@ -28,4 +28,5 @@ struct Dyn {
 // Packed bf16 weights: two values per u32, element 2k in the low half.
 @group(0) @binding(7) var<storage, read> W: array<u32>;
 
-// bf16 -> f32 is a shift into the high half of the f32 bit pattern.
+// bf16 -> f32 is a shift into the high half of the f32 bit pattern.
+fn bf16_lo(w: u32) -> f32 {
