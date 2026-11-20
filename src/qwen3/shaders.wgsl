@@ -40,4 +40,5 @@ fn bf16_hi(w: u32) -> f32 {
 const WG: u32 = 256u;
 // Reduce each workgroup's 256 accumulators in two synchronized stages.
 const REDUCE_PARTIALS: u32 = 16u;
-const REDUCE_STRIDE: u32 = WG / REDUCE_PARTIALS;
+const REDUCE_STRIDE: u32 = WG / REDUCE_PARTIALS;
+const ATT_WG: u32 = 128u;
