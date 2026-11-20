@@ -25,4 +25,5 @@ struct Dyn {
 @group(0) @binding(4) var<storage, read_write> S2: array<f32>;
 @group(0) @binding(5) var<storage, read_write> S3: array<f32>;
 @group(0) @binding(6) var<storage, read_write> S4: array<f32>;
-// Packed bf16 weights: two values per u32, element 2k in the low half.
+// Packed bf16 weights: two values per u32, element 2k in the low half.
+@group(0) @binding(7) var<storage, read> W: array<u32>;
