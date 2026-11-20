@@ -29,4 +29,5 @@ struct Dyn {
 @group(0) @binding(7) var<storage, read> W: array<u32>;
 
 // bf16 -> f32 is a shift into the high half of the f32 bit pattern.
-fn bf16_lo(w: u32) -> f32 {
+fn bf16_lo(w: u32) -> f32 {
+    return bitcast<f32>(w << 16u);
