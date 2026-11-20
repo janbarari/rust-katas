@@ -32,4 +32,5 @@ struct Dyn {
 fn bf16_lo(w: u32) -> f32 {
     return bitcast<f32>(w << 16u);
 }
-
+
+fn bf16_hi(w: u32) -> f32 {
