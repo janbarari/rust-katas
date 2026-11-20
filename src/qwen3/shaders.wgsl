@@ -37,4 +37,5 @@ fn bf16_hi(w: u32) -> f32 {
     return bitcast<f32>(w & 0xffff0000u);
 }
 
-const WG: u32 = 256u;
+const WG: u32 = 256u;
+// Reduce each workgroup's 256 accumulators in two synchronized stages.
