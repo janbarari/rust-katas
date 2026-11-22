@@ -57,4 +57,5 @@ fn as_f32(v: u32) -> f32 {
 // Token embedding lookup.
 // W = embedding table [vocab, dim] (bf16), S1 = output [dim]. P.a = dim.
 @compute @workgroup_size(256)
-fn k_embed(@builtin(global_invocation_id) gid: vec3<u32>) {
+fn k_embed(@builtin(global_invocation_id) gid: vec3<u32>) {
+    let i = gid.x;
