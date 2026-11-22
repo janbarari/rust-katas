@@ -55,4 +55,5 @@ fn as_f32(v: u32) -> f32 {
 }
 
 // Token embedding lookup.
-// W = embedding table [vocab, dim] (bf16), S1 = output [dim]. P.a = dim.
+// W = embedding table [vocab, dim] (bf16), S1 = output [dim]. P.a = dim.
+@compute @workgroup_size(256)
