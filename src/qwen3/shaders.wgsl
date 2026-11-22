@@ -54,4 +54,5 @@ fn as_f32(v: u32) -> f32 {
     return bitcast<f32>(v);
 }
 
-// Token embedding lookup.
+// Token embedding lookup.
+// W = embedding table [vocab, dim] (bf16), S1 = output [dim]. P.a = dim.
