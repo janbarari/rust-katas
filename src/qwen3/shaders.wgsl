@@ -60,4 +60,5 @@ fn as_f32(v: u32) -> f32 {
 fn k_embed(@builtin(global_invocation_id) gid: vec3<u32>) {
     let i = gid.x;
     if (i < P.a) {
-        let e = D.token * P.a + i;
+        let e = D.token * P.a + i;
+        let w = W[e >> 1u];
