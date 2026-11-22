@@ -48,4 +48,5 @@ var<workgroup> red: array<f32, 256>;
 var<workgroup> red_idx: array<u32, 256>;
 var<workgroup> red_up: array<f32, 256>;
 var<workgroup> red_part: array<f32, 16>;
-var<workgroup> red_up_part: array<f32, 16>;
+var<workgroup> red_up_part: array<f32, 16>;
+
