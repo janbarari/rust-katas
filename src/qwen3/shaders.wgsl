@@ -44,4 +44,5 @@ const REDUCE_STRIDE: u32 = WG / REDUCE_PARTIALS;
 const ATT_WG: u32 = 128u;
 const ATT_CHUNK: u32 = 128u;
 
-var<workgroup> red: array<f32, 256>;
+var<workgroup> red: array<f32, 256>;
+var<workgroup> red_idx: array<u32, 256>;
