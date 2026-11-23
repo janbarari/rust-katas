@@ -68,4 +68,5 @@ fn k_embed(@builtin(global_invocation_id) gid: vec3<u32>) {
 
 // RMSNorm over `P.b` contiguous groups of length `P.a`, one workgroup per group.
 // S0 = input, S1 = weight [P.a], S2 = output. P.c = eps as f32 bits.
-@compute @workgroup_size(256)
+@compute @workgroup_size(256)
+fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_id) lid: vec3<u32>) {
