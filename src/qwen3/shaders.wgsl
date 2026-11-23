@@ -71,4 +71,5 @@ fn k_embed(@builtin(global_invocation_id) gid: vec3<u32>) {
 @compute @workgroup_size(256)
 fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_id) lid: vec3<u32>) {
     let dim = P.a;
-    let base = wid.x * dim;
+    let base = wid.x * dim;
+    var acc = 0.0;
