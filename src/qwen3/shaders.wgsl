@@ -62,4 +62,5 @@ fn k_embed(@builtin(global_invocation_id) gid: vec3<u32>) {
     if (i < P.a) {
         let e = D.token * P.a + i;
         let w = W[e >> 1u];
-        S1[i] = select(bf16_lo(w), bf16_hi(w), (e & 1u) == 1u);
+        S1[i] = select(bf16_lo(w), bf16_hi(w), (e & 1u) == 1u);
+    }
