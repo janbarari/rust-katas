@@ -78,4 +78,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
         acc += v * v;
     }
     red[lid.x] = acc;
-    workgroupBarrier();
+    workgroupBarrier();
+    for (var s = WG / 2u; s > 0u; s = s / 2u) {
