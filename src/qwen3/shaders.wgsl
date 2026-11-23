@@ -75,4 +75,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
     var acc = 0.0;
     for (var i = lid.x; i < dim; i += WG) {
         let v = S0[base + i];
-        acc += v * v;
+        acc += v * v;
+    }
