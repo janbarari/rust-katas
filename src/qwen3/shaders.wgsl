@@ -65,4 +65,5 @@ fn k_embed(@builtin(global_invocation_id) gid: vec3<u32>) {
         S1[i] = select(bf16_lo(w), bf16_hi(w), (e & 1u) == 1u);
     }
 }
-
+
+// RMSNorm over `P.b` contiguous groups of length `P.a`, one workgroup per group.
