@@ -77,4 +77,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
         let v = S0[base + i];
         acc += v * v;
     }
-    red[lid.x] = acc;
+    red[lid.x] = acc;
+    workgroupBarrier();
