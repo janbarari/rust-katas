@@ -84,4 +84,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
             red[lid.x] += red[lid.x + s];
         }
         workgroupBarrier();
-    }
+    }
+    let inv = inverseSqrt(red[0] / f32(dim) + as_f32(P.c));
