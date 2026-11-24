@@ -86,4 +86,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
         workgroupBarrier();
     }
     let inv = inverseSqrt(red[0] / f32(dim) + as_f32(P.c));
-    for (var i = lid.x; i < dim; i += WG) {
+    for (var i = lid.x; i < dim; i += WG) {
+        S2[base + i] = S0[base + i] * inv * S1[i];
