@@ -82,4 +82,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
     for (var s = WG / 2u; s > 0u; s = s / 2u) {
         if (lid.x < s) {
             red[lid.x] += red[lid.x + s];
-        }
+        }
+        workgroupBarrier();
