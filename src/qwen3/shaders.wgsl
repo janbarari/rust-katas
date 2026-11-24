@@ -90,4 +90,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
         S2[base + i] = S0[base + i] * inv * S1[i];
     }
 }
-
+
+// y = W x. One workgroup per output row. Reads two weights per iteration.
