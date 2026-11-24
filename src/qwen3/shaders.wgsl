@@ -91,4 +91,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
     }
 }
 
-// y = W x. One workgroup per output row. Reads two weights per iteration.
+// y = W x. One workgroup per output row. Reads two weights per iteration.
+// W = [P.a rows, P.b cols] (bf16, P.b must be even), S1 = x [P.b], S2 = y.
