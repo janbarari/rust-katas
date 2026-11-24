@@ -95,4 +95,5 @@ fn k_rms_norm(@builtin(workgroup_id) wid: vec3<u32>, @builtin(local_invocation_i
 // W = [P.a rows, P.b cols] (bf16, P.b must be even), S1 = x [P.b], S2 = y.
 // If P.d == 1, y is written at offset pos * rows (used to fill the KV cache).
 @compute @workgroup_size(256)
-fn k_matvec(
+fn k_matvec(
+    @builtin(workgroup_id) wid: vec3<u32>,
