@@ -101,4 +101,5 @@ fn k_matvec(
     @builtin(local_invocation_id) lid: vec3<u32>,
 ) {
     let row = wid.x + wid.y * nwg.x;
-    if (row >= P.a) {
+    if (row >= P.a) {
+        return;
