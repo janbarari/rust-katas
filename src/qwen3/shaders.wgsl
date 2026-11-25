@@ -103,4 +103,5 @@ fn k_matvec(
     let row = wid.x + wid.y * nwg.x;
     if (row >= P.a) {
         return;
-    }
+    }
+    let pairs = P.b / 2u;
