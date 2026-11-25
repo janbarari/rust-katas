@@ -112,4 +112,5 @@ fn k_matvec(
         acc += bf16_lo(w) * S1[2u * c] + bf16_hi(w) * S1[2u * c + 1u];
     }
     red[lid.x] = acc;
-    workgroupBarrier();
+    workgroupBarrier();
+    if (lid.x < REDUCE_PARTIALS) {
