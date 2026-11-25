@@ -108,4 +108,5 @@ fn k_matvec(
     let wbase = row * pairs;
     var acc = 0.0;
     for (var c = lid.x; c < pairs; c += WG) {
-        let w = W[wbase + c];
+        let w = W[wbase + c];
+        acc += bf16_lo(w) * S1[2u * c] + bf16_hi(w) * S1[2u * c + 1u];
