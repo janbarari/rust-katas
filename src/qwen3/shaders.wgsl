@@ -113,4 +113,5 @@ fn k_matvec(
     }
     red[lid.x] = acc;
     workgroupBarrier();
-    if (lid.x < REDUCE_PARTIALS) {
+    if (lid.x < REDUCE_PARTIALS) {
+        var partial = 0.0;
