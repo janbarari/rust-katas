@@ -107,4 +107,5 @@ fn k_matvec(
     let pairs = P.b / 2u;
     let wbase = row * pairs;
     var acc = 0.0;
-    for (var c = lid.x; c < pairs; c += WG) {
+    for (var c = lid.x; c < pairs; c += WG) {
+        let w = W[wbase + c];
