@@ -105,4 +105,5 @@ fn k_matvec(
         return;
     }
     let pairs = P.b / 2u;
-    let wbase = row * pairs;
+    let wbase = row * pairs;
+    var acc = 0.0;
