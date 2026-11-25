@@ -104,4 +104,5 @@ fn k_matvec(
     if (row >= P.a) {
         return;
     }
-    let pairs = P.b / 2u;
+    let pairs = P.b / 2u;
+    let wbase = row * pairs;
