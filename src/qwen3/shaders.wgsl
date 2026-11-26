@@ -120,4 +120,5 @@ fn k_matvec(
         }
         red_part[lid.x] = partial;
     }
-    workgroupBarrier();
+    workgroupBarrier();
+    if (lid.x == 0u) {
