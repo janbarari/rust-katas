@@ -117,4 +117,5 @@ fn k_matvec(
         var partial = 0.0;
         for (var i = 0u; i < REDUCE_STRIDE; i += 1u) {
             partial += red[i * REDUCE_PARTIALS + lid.x];
-        }
+        }
+        red_part[lid.x] = partial;
