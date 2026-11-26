@@ -119,4 +119,5 @@ fn k_matvec(
             partial += red[i * REDUCE_PARTIALS + lid.x];
         }
         red_part[lid.x] = partial;
-    }
+    }
+    workgroupBarrier();
