@@ -114,4 +114,5 @@ fn k_matvec(
     red[lid.x] = acc;
     workgroupBarrier();
     if (lid.x < REDUCE_PARTIALS) {
-        var partial = 0.0;
+        var partial = 0.0;
+        for (var i = 0u; i < REDUCE_STRIDE; i += 1u) {
