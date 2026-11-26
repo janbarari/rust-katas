@@ -122,4 +122,5 @@ fn k_matvec(
     }
     workgroupBarrier();
     if (lid.x == 0u) {
-        var sum = 0.0;
+        var sum = 0.0;
+        for (var i = 0u; i < REDUCE_PARTIALS; i += 1u) {
