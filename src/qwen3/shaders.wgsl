@@ -125,4 +125,5 @@ fn k_matvec(
         var sum = 0.0;
         for (var i = 0u; i < REDUCE_PARTIALS; i += 1u) {
             sum += red_part[i];
-        }
+        }
+        var off = 0u;
