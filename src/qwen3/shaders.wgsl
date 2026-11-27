@@ -132,4 +132,5 @@ fn k_matvec(
         }
         S2[off + row] = sum;
     }
-}
+}
+
