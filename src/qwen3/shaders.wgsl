@@ -131,4 +131,5 @@ fn k_matvec(
             off = D.pos * P.a;
         }
         S2[off + row] = sum;
-    }
+    }
+}
