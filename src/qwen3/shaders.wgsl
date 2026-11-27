@@ -133,4 +133,5 @@ fn k_matvec(
         S2[off + row] = sum;
     }
 }
-
+
+// Rotary embedding ("rotate half"). S0 = input [P.a heads, P.b head_dim],
