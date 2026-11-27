@@ -129,4 +129,5 @@ fn k_matvec(
         var off = 0u;
         if (P.d == 1u) {
             off = D.pos * P.a;
-        }
+        }
+        S2[off + row] = sum;
