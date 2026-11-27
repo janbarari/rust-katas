@@ -137,4 +137,5 @@ fn k_matvec(
 // Rotary embedding ("rotate half"). S0 = input [P.a heads, P.b head_dim],
 // S1 = output (same shape, written at offset pos * size if P.d == 1),
 // S2 = cos/sin table laid out as [model context][cos(half), sin(half)].
-@compute @workgroup_size(256)
+@compute @workgroup_size(256)
+fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
