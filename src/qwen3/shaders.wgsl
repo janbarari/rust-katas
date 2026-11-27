@@ -130,4 +130,5 @@ fn k_matvec(
         if (P.d == 1u) {
             off = D.pos * P.a;
         }
-        S2[off + row] = sum;
+        S2[off + row] = sum;
+    }
