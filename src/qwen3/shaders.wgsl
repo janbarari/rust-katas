@@ -127,4 +127,5 @@ fn k_matvec(
             sum += red_part[i];
         }
         var off = 0u;
-        if (P.d == 1u) {
+        if (P.d == 1u) {
+            off = D.pos * P.a;
