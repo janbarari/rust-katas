@@ -148,4 +148,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
     let h = idx / hf;
     let i = idx % hf;
     let tbl = D.pos * 2u * hf;
-    let c = S2[tbl + i];
+    let c = S2[tbl + i];
+    let s = S2[tbl + hf + i];
