@@ -145,4 +145,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
     if (idx >= P.a * hf) {
         return;
     }
-    let h = idx / hf;
+    let h = idx / hf;
+    let i = idx % hf;
