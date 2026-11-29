@@ -140,4 +140,5 @@ fn k_matvec(
 @compute @workgroup_size(256)
 fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
     let hd = P.b;
-    let hf = hd / 2u;
+    let hf = hd / 2u;
+    let idx = gid.x;
