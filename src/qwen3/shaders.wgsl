@@ -151,4 +151,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
     let c = S2[tbl + i];
     let s = S2[tbl + hf + i];
     let base = h * hd;
-    let a = S0[base + i];
+    let a = S0[base + i];
+    let b = S0[base + i + hf];
