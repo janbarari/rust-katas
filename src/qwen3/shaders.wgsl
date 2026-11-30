@@ -160,4 +160,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
     S1[off + base + i] = a * c - b * s;
     S1[off + base + i + hf] = b * c + a * s;
 }
-
+
+// Causal attention partial for one query head and context chunk per workgroup.
