@@ -163,4 +163,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
 
 // Causal attention partial for one query head and context chunk per workgroup.
 // S3 stores [max, sum, weighted V...] for every (head, chunk).
-// S0 = q [nh, hd], S1 = K cache, S2 = V cache. P.a = nh, P.b = nkv, P.c = hd.
+// S0 = q [nh, hd], S1 = K cache, S2 = V cache. P.a = nh, P.b = nkv, P.c = hd.
+var<workgroup> wred: array<f32, 128>;
