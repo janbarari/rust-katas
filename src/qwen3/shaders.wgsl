@@ -166,4 +166,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
 // S0 = q [nh, hd], S1 = K cache, S2 = V cache. P.a = nh, P.b = nkv, P.c = hd.
 var<workgroup> wred: array<f32, 128>;
 var<workgroup> att_scores: array<f32, 128>;
-
+
+@compute @workgroup_size(128)
