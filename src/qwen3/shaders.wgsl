@@ -167,4 +167,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
 var<workgroup> wred: array<f32, 128>;
 var<workgroup> att_scores: array<f32, 128>;
 
-@compute @workgroup_size(128)
+@compute @workgroup_size(128)
+fn k_attention(
