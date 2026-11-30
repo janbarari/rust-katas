@@ -157,4 +157,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
     if (P.d == 1u) {
         off = D.pos * P.a * hd;
     }
-    S1[off + base + i] = a * c - b * s;
+    S1[off + base + i] = a * c - b * s;
+    S1[off + base + i + hf] = b * c + a * s;
