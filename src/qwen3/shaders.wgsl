@@ -153,4 +153,5 @@ fn k_rope(@builtin(global_invocation_id) gid: vec3<u32>) {
     let base = h * hd;
     let a = S0[base + i];
     let b = S0[base + i + hf];
-    var off = 0u;
+    var off = 0u;
+    if (P.d == 1u) {
