@@ -178,4 +178,5 @@ fn k_attention(
     let t = lid.x;
     let hd = P.c;
     let kv_dim = P.b * hd;
-    let kvh = h / (P.a / P.b);
+    let kvh = h / (P.a / P.b);
+    let seq = D.pos + 1u;
