@@ -183,4 +183,5 @@ fn k_attention(
     let start = chunk * ATT_CHUNK;
     if (start >= seq) {
         return;
-    }
+    }
+    let end = min(start + ATT_CHUNK, seq);
