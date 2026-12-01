@@ -177,4 +177,5 @@ fn k_attention(
     let chunk = wid.y;
     let t = lid.x;
     let hd = P.c;
-    let kv_dim = P.b * hd;
+    let kv_dim = P.b * hd;
+    let kvh = h / (P.a / P.b);
