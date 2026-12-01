@@ -184,4 +184,5 @@ fn k_attention(
     if (start >= seq) {
         return;
     }
-    let end = min(start + ATT_CHUNK, seq);
+    let end = min(start + ATT_CHUNK, seq);
+    let scale = inverseSqrt(f32(hd));
