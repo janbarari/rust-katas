@@ -179,4 +179,5 @@ fn k_attention(
     let hd = P.c;
     let kv_dim = P.b * hd;
     let kvh = h / (P.a / P.b);
-    let seq = D.pos + 1u;
+    let seq = D.pos + 1u;
+    let start = chunk * ATT_CHUNK;
