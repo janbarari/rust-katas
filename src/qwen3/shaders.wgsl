@@ -174,4 +174,5 @@ fn k_attention(
     @builtin(local_invocation_id) lid: vec3<u32>,
 ) {
     let h = wid.x;
-    let chunk = wid.y;
+    let chunk = wid.y;
+    let t = lid.x;
