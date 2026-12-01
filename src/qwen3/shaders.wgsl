@@ -182,4 +182,5 @@ fn k_attention(
     let seq = D.pos + 1u;
     let start = chunk * ATT_CHUNK;
     if (start >= seq) {
-        return;
+        return;
+    }
