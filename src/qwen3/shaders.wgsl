@@ -181,4 +181,5 @@ fn k_attention(
     let kvh = h / (P.a / P.b);
     let seq = D.pos + 1u;
     let start = chunk * ATT_CHUNK;
-    if (start >= seq) {
+    if (start >= seq) {
+        return;
