@@ -175,4 +175,5 @@ fn k_attention(
 ) {
     let h = wid.x;
     let chunk = wid.y;
-    let t = lid.x;
+    let t = lid.x;
+    let hd = P.c;
