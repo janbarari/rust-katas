@@ -172,4 +172,5 @@ fn k_attention(
     @builtin(workgroup_id) wid: vec3<u32>,
     @builtin(num_workgroups) nwg: vec3<u32>,
     @builtin(local_invocation_id) lid: vec3<u32>,
-) {
+) {
+    let h = wid.x;
