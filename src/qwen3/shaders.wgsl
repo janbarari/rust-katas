@@ -186,4 +186,5 @@ fn k_attention(
     }
     let end = min(start + ATT_CHUNK, seq);
     let scale = inverseSqrt(f32(hd));
-    let qbase = h * hd;
+    let qbase = h * hd;
+
