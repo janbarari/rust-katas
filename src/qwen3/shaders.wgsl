@@ -168,4 +168,5 @@ var<workgroup> wred: array<f32, 128>;
 var<workgroup> att_scores: array<f32, 128>;
 
 @compute @workgroup_size(128)
-fn k_attention(
+fn k_attention(
+    @builtin(workgroup_id) wid: vec3<u32>,
