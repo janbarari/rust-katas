@@ -191,4 +191,5 @@ fn k_attention(
     // Score this chunk and find its local maximum.
     var lmax = -3.4e38;
     let s = start + t;
-    if (s < end) {
+    if (s < end) {
+        let kb = s * kv_dim + kvh * hd;
