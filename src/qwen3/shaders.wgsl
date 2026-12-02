@@ -188,4 +188,5 @@ fn k_attention(
     let scale = inverseSqrt(f32(hd));
     let qbase = h * hd;
 
-    // Score this chunk and find its local maximum.
+    // Score this chunk and find its local maximum.
+    var lmax = -3.4e38;
