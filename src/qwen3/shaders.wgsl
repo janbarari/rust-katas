@@ -192,4 +192,5 @@ fn k_attention(
     var lmax = -3.4e38;
     let s = start + t;
     if (s < end) {
-        let kb = s * kv_dim + kvh * hd;
+        let kb = s * kv_dim + kvh * hd;
+        // Keep four independent accumulation chains so the key score does
