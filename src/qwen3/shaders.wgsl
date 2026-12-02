@@ -198,4 +198,5 @@ fn k_attention(
         var dotp4 = vec4<f32>(0.0);
         var d = 0u;
         for (; d + 4u <= hd; d += 4u) {
-            dotp4.x += S0[qbase + d] * S1[kb + d];
+            dotp4.x += S0[qbase + d] * S1[kb + d];
+            dotp4.y += S0[qbase + d + 1u] * S1[kb + d + 1u];
