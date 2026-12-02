@@ -189,4 +189,5 @@ fn k_attention(
     let qbase = h * hd;
 
     // Score this chunk and find its local maximum.
-    var lmax = -3.4e38;
+    var lmax = -3.4e38;
+    let s = start + t;
