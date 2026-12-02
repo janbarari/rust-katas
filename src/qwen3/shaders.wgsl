@@ -197,4 +197,5 @@ fn k_attention(
         // not depend on one serial add for every head dimension.
         var dotp4 = vec4<f32>(0.0);
         var d = 0u;
-        for (; d + 4u <= hd; d += 4u) {
+        for (; d + 4u <= hd; d += 4u) {
+            dotp4.x += S0[qbase + d] * S1[kb + d];
