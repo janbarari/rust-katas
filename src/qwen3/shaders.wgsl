@@ -193,4 +193,5 @@ fn k_attention(
     let s = start + t;
     if (s < end) {
         let kb = s * kv_dim + kvh * hd;
-        // Keep four independent accumulation chains so the key score does
+        // Keep four independent accumulation chains so the key score does
+        // not depend on one serial add for every head dimension.
