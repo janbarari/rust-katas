@@ -195,4 +195,5 @@ fn k_attention(
         let kb = s * kv_dim + kvh * hd;
         // Keep four independent accumulation chains so the key score does
         // not depend on one serial add for every head dimension.
-        var dotp4 = vec4<f32>(0.0);
+        var dotp4 = vec4<f32>(0.0);
+        var d = 0u;
