@@ -200,4 +200,5 @@ fn k_attention(
         for (; d + 4u <= hd; d += 4u) {
             dotp4.x += S0[qbase + d] * S1[kb + d];
             dotp4.y += S0[qbase + d + 1u] * S1[kb + d + 1u];
-            dotp4.z += S0[qbase + d + 2u] * S1[kb + d + 2u];
+            dotp4.z += S0[qbase + d + 2u] * S1[kb + d + 2u];
+            dotp4.w += S0[qbase + d + 3u] * S1[kb + d + 3u];
