@@ -208,4 +208,5 @@ fn k_attention(
             dotp += S0[qbase + d] * S1[kb + d];
         }
         lmax = dotp * scale;
-        att_scores[t] = lmax;
+        att_scores[t] = lmax;
+    } else {
