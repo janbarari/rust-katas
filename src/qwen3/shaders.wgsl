@@ -204,4 +204,5 @@ fn k_attention(
             dotp4.w += S0[qbase + d + 3u] * S1[kb + d + 3u];
         }
         var dotp = dotp4.x + dotp4.y + dotp4.z + dotp4.w;
-        for (; d < hd; d += 1u) {
+        for (; d < hd; d += 1u) {
+            dotp += S0[qbase + d] * S1[kb + d];
