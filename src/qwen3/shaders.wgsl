@@ -212,4 +212,5 @@ fn k_attention(
     } else {
         att_scores[t] = -3.4e38;
     }
-    wred[t] = lmax;
+    wred[t] = lmax;
+    workgroupBarrier();
