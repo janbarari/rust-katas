@@ -211,4 +211,5 @@ fn k_attention(
         att_scores[t] = lmax;
     } else {
         att_scores[t] = -3.4e38;
-    }
+    }
+    wred[t] = lmax;
