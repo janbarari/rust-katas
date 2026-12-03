@@ -214,4 +214,5 @@ fn k_attention(
     }
     wred[t] = lmax;
     workgroupBarrier();
-    for (var st = ATT_CHUNK / 2u; st > 0u; st = st / 2u) {
+    for (var st = ATT_CHUNK / 2u; st > 0u; st = st / 2u) {
+        if (t < st) {
