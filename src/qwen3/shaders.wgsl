@@ -221,4 +221,5 @@ fn k_attention(
         workgroupBarrier();
     }
     let mx = wred[0];
-    workgroupBarrier();
+    workgroupBarrier();
+
