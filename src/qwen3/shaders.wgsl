@@ -218,4 +218,5 @@ fn k_attention(
         if (t < st) {
             wred[t] = max(wred[t], wred[t + st]);
         }
-        workgroupBarrier();
+        workgroupBarrier();
+    }
