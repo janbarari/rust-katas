@@ -237,4 +237,5 @@ fn k_attention(
     let chunk_sum = wred[0];
     workgroupBarrier();
 
-    // Store unnormalized weighted values. A second kernel merges these
+    // Store unnormalized weighted values. A second kernel merges these
+    // partials using the chunk maxima and sums above.
