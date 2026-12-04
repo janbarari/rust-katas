@@ -235,4 +235,5 @@ fn k_attention(
         workgroupBarrier();
     }
     let chunk_sum = wred[0];
-    workgroupBarrier();
+    workgroupBarrier();
+
