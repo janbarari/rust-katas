@@ -227,4 +227,5 @@ fn k_attention(
     let e = exp(att_scores[t] - mx);
     att_scores[t] = e;
     wred[t] = e;
-    workgroupBarrier();
+    workgroupBarrier();
+    for (var st = ATT_CHUNK / 2u; st > 0u; st = st / 2u) {
