@@ -219,4 +219,5 @@ fn k_attention(
             wred[t] = max(wred[t], wred[t + st]);
         }
         workgroupBarrier();
-    }
+    }
+    let mx = wred[0];
