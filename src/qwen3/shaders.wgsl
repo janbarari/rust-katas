@@ -228,4 +228,5 @@ fn k_attention(
     att_scores[t] = e;
     wred[t] = e;
     workgroupBarrier();
-    for (var st = ATT_CHUNK / 2u; st > 0u; st = st / 2u) {
+    for (var st = ATT_CHUNK / 2u; st > 0u; st = st / 2u) {
+        if (t < st) {
