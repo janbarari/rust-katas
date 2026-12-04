@@ -238,4 +238,5 @@ fn k_attention(
     workgroupBarrier();
 
     // Store unnormalized weighted values. A second kernel merges these
-    // partials using the chunk maxima and sums above.
+    // partials using the chunk maxima and sums above.
+    let partials_per_head = nwg.y * (hd + 2u);
