@@ -222,4 +222,5 @@ fn k_attention(
     }
     let mx = wred[0];
     workgroupBarrier();
-
+
+    // Normalize within this chunk and compute its softmax denominator.
