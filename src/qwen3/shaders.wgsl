@@ -230,4 +230,5 @@ fn k_attention(
     workgroupBarrier();
     for (var st = ATT_CHUNK / 2u; st > 0u; st = st / 2u) {
         if (t < st) {
-            wred[t] += wred[t + st];
+            wred[t] += wred[t + st];
+        }
