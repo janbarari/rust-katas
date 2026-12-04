@@ -225,4 +225,5 @@ fn k_attention(
 
     // Normalize within this chunk and compute its softmax denominator.
     let e = exp(att_scores[t] - mx);
-    att_scores[t] = e;
+    att_scores[t] = e;
+    wred[t] = e;
