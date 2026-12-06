@@ -253,4 +253,5 @@ fn k_attention(
             let pos = start + i;
             acc += att_scores[i] * S2[pos * kv_dim + kvh * hd + d];
         }
-        if (nwg.y == 1u) {
+        if (nwg.y == 1u) {
+            S4[h * hd + d] = acc / chunk_sum;
