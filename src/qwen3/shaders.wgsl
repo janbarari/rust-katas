@@ -241,4 +241,5 @@ fn k_attention(
     // partials using the chunk maxima and sums above.
     let partials_per_head = nwg.y * (hd + 2u);
     let base = h * partials_per_head + chunk * (hd + 2u);
-    if (t == 0u) {
+    if (t == 0u) {
+        if (nwg.y > 1u) {
