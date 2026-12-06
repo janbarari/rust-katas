@@ -247,4 +247,5 @@ fn k_attention(
             S3[base + 1u] = chunk_sum;
         }
     }
-    for (var d = t; d < hd; d += ATT_WG) {
+    for (var d = t; d < hd; d += ATT_WG) {
+        var acc = 0.0;
