@@ -256,4 +256,5 @@ fn k_attention(
         if (nwg.y == 1u) {
             S4[h * hd + d] = acc / chunk_sum;
         } else {
-            S3[base + 2u + d] = acc;
+            S3[base + 2u + d] = acc;
+        }
