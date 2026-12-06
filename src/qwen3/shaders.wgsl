@@ -244,4 +244,5 @@ fn k_attention(
     if (t == 0u) {
         if (nwg.y > 1u) {
             S3[base] = mx;
-            S3[base + 1u] = chunk_sum;
+            S3[base + 1u] = chunk_sum;
+        }
