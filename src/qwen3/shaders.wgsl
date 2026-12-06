@@ -248,4 +248,5 @@ fn k_attention(
         }
     }
     for (var d = t; d < hd; d += ATT_WG) {
-        var acc = 0.0;
+        var acc = 0.0;
+        for (var i = 0u; i < end - start; i++) {
