@@ -243,4 +243,5 @@ fn k_attention(
     let base = h * partials_per_head + chunk * (hd + 2u);
     if (t == 0u) {
         if (nwg.y > 1u) {
-            S3[base] = mx;
+            S3[base] = mx;
+            S3[base + 1u] = chunk_sum;
