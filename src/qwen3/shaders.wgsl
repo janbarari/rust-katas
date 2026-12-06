@@ -239,4 +239,5 @@ fn k_attention(
 
     // Store unnormalized weighted values. A second kernel merges these
     // partials using the chunk maxima and sums above.
-    let partials_per_head = nwg.y * (hd + 2u);
+    let partials_per_head = nwg.y * (hd + 2u);
+    let base = h * partials_per_head + chunk * (hd + 2u);
