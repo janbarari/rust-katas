@@ -252,4 +252,5 @@ fn k_attention(
         for (var i = 0u; i < end - start; i++) {
             let pos = start + i;
             acc += att_scores[i] * S2[pos * kv_dim + kvh * hd + d];
-        }
+        }
+        if (nwg.y == 1u) {
