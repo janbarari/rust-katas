@@ -260,4 +260,5 @@ fn k_attention(
         }
     }
 }
-
+
+// Merge chunk softmax statistics and weighted values for one query head.
