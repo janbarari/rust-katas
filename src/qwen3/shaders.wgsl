@@ -265,4 +265,5 @@ fn k_attention(
 // S3 = [max, sum, weighted V...] per chunk, S4 = output [nh, hd].
 @compute @workgroup_size(128)
 fn k_attention_reduce(
-    @builtin(workgroup_id) wid: vec3<u32>,
+    @builtin(workgroup_id) wid: vec3<u32>,
+    @builtin(local_invocation_id) lid: vec3<u32>,
