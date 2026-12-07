@@ -257,4 +257,5 @@ fn k_attention(
             S4[h * hd + d] = acc / chunk_sum;
         } else {
             S3[base + 2u + d] = acc;
-        }
+        }
+    }
