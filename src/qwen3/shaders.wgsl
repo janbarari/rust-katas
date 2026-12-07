@@ -262,4 +262,5 @@ fn k_attention(
 }
 
 // Merge chunk softmax statistics and weighted values for one query head.
-// S3 = [max, sum, weighted V...] per chunk, S4 = output [nh, hd].
+// S3 = [max, sum, weighted V...] per chunk, S4 = output [nh, hd].
+@compute @workgroup_size(128)
