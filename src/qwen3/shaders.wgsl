@@ -258,4 +258,5 @@ fn k_attention(
         } else {
             S3[base + 2u + d] = acc;
         }
-    }
+    }
+}
