@@ -270,4 +270,5 @@ fn k_attention_reduce(
 ) {
     let h = wid.x;
     let t = lid.x;
-    let hd = P.c;
+    let hd = P.c;
+    let splits = (D.pos + ATT_CHUNK) / ATT_CHUNK;
