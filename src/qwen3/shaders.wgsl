@@ -281,4 +281,5 @@ fn k_attention_reduce(
         local_max = max(local_max, S3[base + i * (hd + 2u)]);
     }
     wred[t] = local_max;
-    workgroupBarrier();
+    workgroupBarrier();
+    for (var st = ATT_WG / 2u; st > 0u; st = st / 2u) {
