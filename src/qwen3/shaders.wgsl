@@ -269,4 +269,5 @@ fn k_attention_reduce(
     @builtin(local_invocation_id) lid: vec3<u32>,
 ) {
     let h = wid.x;
-    let t = lid.x;
+    let t = lid.x;
+    let hd = P.c;
