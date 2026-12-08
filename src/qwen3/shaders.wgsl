@@ -276,4 +276,5 @@ fn k_attention_reduce(
     let base = h * stride;
 
     var local_max = -3.4e38;
-    // A lane may own multiple chunks when the context exceeds ATT_WG chunks.
+    // A lane may own multiple chunks when the context exceeds ATT_WG chunks.
+    for (var i = t; i < splits; i += ATT_WG) {
