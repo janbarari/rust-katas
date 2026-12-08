@@ -273,4 +273,5 @@ fn k_attention_reduce(
     let hd = P.c;
     let splits = (D.pos + ATT_CHUNK) / ATT_CHUNK;
     let stride = splits * (hd + 2u);
-    let base = h * stride;
+    let base = h * stride;
+
