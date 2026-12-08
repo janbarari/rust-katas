@@ -274,4 +274,5 @@ fn k_attention_reduce(
     let splits = (D.pos + ATT_CHUNK) / ATT_CHUNK;
     let stride = splits * (hd + 2u);
     let base = h * stride;
-
+
+    var local_max = -3.4e38;
