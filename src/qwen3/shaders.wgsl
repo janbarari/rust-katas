@@ -279,4 +279,5 @@ fn k_attention_reduce(
     // A lane may own multiple chunks when the context exceeds ATT_WG chunks.
     for (var i = t; i < splits; i += ATT_WG) {
         local_max = max(local_max, S3[base + i * (hd + 2u)]);
-    }
+    }
+    wred[t] = local_max;
