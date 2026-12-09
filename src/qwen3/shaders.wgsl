@@ -292,4 +292,5 @@ fn k_attention_reduce(
     workgroupBarrier();
 
     var denom_part = 0.0;
-    for (var i = t; i < splits; i += ATT_WG) {
+    for (var i = t; i < splits; i += ATT_WG) {
+        let chunk_base = base + i * (hd + 2u);
