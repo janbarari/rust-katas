@@ -294,4 +294,5 @@ fn k_attention_reduce(
     var denom_part = 0.0;
     for (var i = t; i < splits; i += ATT_WG) {
         let chunk_base = base + i * (hd + 2u);
-        denom_part += exp(S3[chunk_base] - mx) * S3[chunk_base + 1u];
+        denom_part += exp(S3[chunk_base] - mx) * S3[chunk_base + 1u];
+    }
