@@ -297,4 +297,5 @@ fn k_attention_reduce(
         denom_part += exp(S3[chunk_base] - mx) * S3[chunk_base + 1u];
     }
     wred[t] = denom_part;
-    workgroupBarrier();
+    workgroupBarrier();
+    for (var st = ATT_WG / 2u; st > 0u; st = st / 2u) {
