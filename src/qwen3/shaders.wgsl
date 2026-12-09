@@ -289,4 +289,5 @@ fn k_attention_reduce(
         workgroupBarrier();
     }
     let mx = wred[0];
-    workgroupBarrier();
+    workgroupBarrier();
+
