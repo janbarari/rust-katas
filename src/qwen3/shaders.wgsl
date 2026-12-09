@@ -299,4 +299,5 @@ fn k_attention_reduce(
     wred[t] = denom_part;
     workgroupBarrier();
     for (var st = ATT_WG / 2u; st > 0u; st = st / 2u) {
-        if (t < st) {
+        if (t < st) {
+            wred[t] += wred[t + st];
