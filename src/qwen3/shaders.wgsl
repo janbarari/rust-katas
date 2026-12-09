@@ -291,4 +291,5 @@ fn k_attention_reduce(
     let mx = wred[0];
     workgroupBarrier();
 
-    var denom_part = 0.0;
+    var denom_part = 0.0;
+    for (var i = t; i < splits; i += ATT_WG) {
