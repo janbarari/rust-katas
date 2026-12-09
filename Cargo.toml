@@ -2,8 +2,18 @@
 name = "rust-katas"
 version = "0.1.0"
 edition = "2024"
+default-run = "qwen3"
 
 [dependencies]
+anyhow = "1.0.105"
+bytemuck = { version = "1.25.2", features = ["derive"] }
+pollster = "1.0.3"
+rayon = "1.12.0"
+safetensors = "0.8.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokenizers = "0.23.2"
+wgpu = "31.0.1"
 
 [[bin]]
 name = "bubble_sort"
@@ -12,3 +22,10 @@ path = "src/bubble_sort.rs"
 [[bin]]
 name = "ownership"
 path = "src/ownership.rs"
+
+[[bin]]
+name = "qwen3"
+path = "src/qwen3/main.rs"
+
+[profile.dev]
+opt-level = 3
