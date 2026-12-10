@@ -303,4 +303,5 @@ fn k_attention_reduce(
             wred[t] += wred[t + st];
         }
         workgroupBarrier();
-    }
+    }
+    let denom = wred[0];
