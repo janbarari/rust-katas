@@ -306,4 +306,5 @@ fn k_attention_reduce(
     }
     let denom = wred[0];
     workgroupBarrier();
-
+
+    for (var d = t; d < hd; d += ATT_WG) {
