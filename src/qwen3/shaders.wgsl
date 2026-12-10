@@ -309,4 +309,5 @@ fn k_attention_reduce(
 
     for (var d = t; d < hd; d += ATT_WG) {
         var value = 0.0;
-        for (var i = 0u; i < splits; i++) {
+        for (var i = 0u; i < splits; i++) {
+            let chunk_base = base + i * (hd + 2u);
