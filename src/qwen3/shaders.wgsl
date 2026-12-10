@@ -308,4 +308,5 @@ fn k_attention_reduce(
     workgroupBarrier();
 
     for (var d = t; d < hd; d += ATT_WG) {
-        var value = 0.0;
+        var value = 0.0;
+        for (var i = 0u; i < splits; i++) {
