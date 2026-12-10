@@ -302,4 +302,5 @@ fn k_attention_reduce(
         if (t < st) {
             wred[t] += wred[t + st];
         }
-        workgroupBarrier();
+        workgroupBarrier();
+    }
