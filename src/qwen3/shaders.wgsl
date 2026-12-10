@@ -312,4 +312,5 @@ fn k_attention_reduce(
         for (var i = 0u; i < splits; i++) {
             let chunk_base = base + i * (hd + 2u);
             let scale = exp(S3[chunk_base] - mx);
-            value += scale * S3[chunk_base + 2u + d];
+            value += scale * S3[chunk_base + 2u + d];
+        }
