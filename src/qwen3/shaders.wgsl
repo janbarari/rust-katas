@@ -316,4 +316,5 @@ fn k_attention_reduce(
         }
         S4[h * hd + d] = value / denom;
     }
-}
+}
+
