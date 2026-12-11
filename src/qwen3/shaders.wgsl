@@ -321,4 +321,5 @@ fn k_attention_reduce(
 // First argmax stage: each workgroup reduces WG logits. S0 = logits [P.a],
 // S1 = partial maxima, S2 = corresponding indices encoded as u32.
 @compute @workgroup_size(256)
-fn k_argmax_local(
+fn k_argmax_local(
+    @builtin(workgroup_id) wid: vec3<u32>,
