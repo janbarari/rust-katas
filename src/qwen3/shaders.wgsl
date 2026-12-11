@@ -324,4 +324,5 @@ fn k_attention_reduce(
 fn k_argmax_local(
     @builtin(workgroup_id) wid: vec3<u32>,
     @builtin(local_invocation_id) lid: vec3<u32>,
-) {
+) {
+    let lane = lid.x;
