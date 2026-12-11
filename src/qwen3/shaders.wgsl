@@ -317,4 +317,5 @@ fn k_attention_reduce(
         S4[h * hd + d] = value / denom;
     }
 }
-
+
+// First argmax stage: each workgroup reduces WG logits. S0 = logits [P.a],
