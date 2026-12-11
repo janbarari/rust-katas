@@ -318,4 +318,5 @@ fn k_attention_reduce(
     }
 }
 
-// First argmax stage: each workgroup reduces WG logits. S0 = logits [P.a],
+// First argmax stage: each workgroup reduces WG logits. S0 = logits [P.a],
+// S1 = partial maxima, S2 = corresponding indices encoded as u32.
