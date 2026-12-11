@@ -315,4 +315,5 @@ fn k_attention_reduce(
             value += scale * S3[chunk_base + 2u + d];
         }
         S4[h * hd + d] = value / denom;
-    }
+    }
+}
