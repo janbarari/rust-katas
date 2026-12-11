@@ -314,4 +314,5 @@ fn k_attention_reduce(
             let scale = exp(S3[chunk_base] - mx);
             value += scale * S3[chunk_base + 2u + d];
         }
-        S4[h * hd + d] = value / denom;
+        S4[h * hd + d] = value / denom;
+    }
