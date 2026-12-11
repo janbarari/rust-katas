@@ -327,4 +327,5 @@ fn k_argmax_local(
 ) {
     let lane = lid.x;
     var best = -3.4e38;
-    var best_idx = 0u;
+    var best_idx = 0u;
+    let i = wid.x * WG + lane;
