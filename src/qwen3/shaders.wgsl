@@ -337,4 +337,5 @@ fn k_argmax_local(
         }
     }
     red[lane] = best;
-    red_idx[lane] = best_idx;
+    red_idx[lane] = best_idx;
+    workgroupBarrier();
