@@ -336,4 +336,5 @@ fn k_argmax_local(
             best_idx = i;
         }
     }
-    red[lane] = best;
+    red[lane] = best;
+    red_idx[lane] = best_idx;
