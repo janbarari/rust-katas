@@ -18,5 +18,9 @@ wgpu = "31.0.1"
 name = "qwen3"
 path = "src/qwen3/main.rs"
 
+[[bin]]
+name = "two_sum"
+path = "src/two_sum.rs"
+
 [profile.dev]
 opt-level = 3
