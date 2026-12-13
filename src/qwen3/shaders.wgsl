@@ -334,4 +334,5 @@ fn k_argmax_local(
         if (value > best || (value == best && i > best_idx)) {
             best = value;
             best_idx = i;
-        }
+        }
+    }
