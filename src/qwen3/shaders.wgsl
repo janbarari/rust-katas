@@ -333,4 +333,5 @@ fn k_argmax_local(
         let value = S0[i];
         if (value > best || (value == best && i > best_idx)) {
             best = value;
-            best_idx = i;
+            best_idx = i;
+        }
