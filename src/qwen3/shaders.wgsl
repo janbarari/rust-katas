@@ -341,4 +341,5 @@ fn k_argmax_local(
     workgroupBarrier();
     for (var stride = WG / 2u; stride > 0u; stride = stride / 2u) {
         if (lane < stride) {
-            let other = red[lane + stride];
+            let other = red[lane + stride];
+            let other_idx = red_idx[lane + stride];
