@@ -342,4 +342,5 @@ fn k_argmax_local(
     for (var stride = WG / 2u; stride > 0u; stride = stride / 2u) {
         if (lane < stride) {
             let other = red[lane + stride];
-            let other_idx = red_idx[lane + stride];
+            let other_idx = red_idx[lane + stride];
+            if (other > red[lane] || (other == red[lane] && other_idx > red_idx[lane])) {
