@@ -338,4 +338,5 @@ fn k_argmax_local(
     }
     red[lane] = best;
     red_idx[lane] = best_idx;
-    workgroupBarrier();
+    workgroupBarrier();
+    for (var stride = WG / 2u; stride > 0u; stride = stride / 2u) {
