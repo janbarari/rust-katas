@@ -331,4 +331,5 @@ fn k_argmax_local(
     let i = wid.x * WG + lane;
     if (i < P.a) {
         let value = S0[i];
-        if (value > best || (value == best && i > best_idx)) {
+        if (value > best || (value == best && i > best_idx)) {
+            best = value;
