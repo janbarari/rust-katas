@@ -347,4 +347,5 @@ fn k_argmax_local(
                 red[lane] = other;
                 red_idx[lane] = other_idx;
             }
-        }
+        }
+        workgroupBarrier();
