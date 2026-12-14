@@ -355,4 +355,5 @@ fn k_argmax_local(
         S2[wid.x] = bitcast<f32>(red_idx[0]);
     }
 }
-
+
+// Final argmax stage over the small set of partial winners. S0 = partial
