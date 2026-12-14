@@ -354,4 +354,5 @@ fn k_argmax_local(
         S1[wid.x] = red[0];
         S2[wid.x] = bitcast<f32>(red_idx[0]);
     }
-}
+}
+
