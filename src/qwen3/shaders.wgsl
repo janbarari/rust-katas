@@ -349,4 +349,5 @@ fn k_argmax_local(
             }
         }
         workgroupBarrier();
-    }
+    }
+    if (lane == 0u) {
