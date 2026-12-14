@@ -343,4 +343,5 @@ fn k_argmax_local(
         if (lane < stride) {
             let other = red[lane + stride];
             let other_idx = red_idx[lane + stride];
-            if (other > red[lane] || (other == red[lane] && other_idx > red_idx[lane])) {
+            if (other > red[lane] || (other == red[lane] && other_idx > red_idx[lane])) {
+                red[lane] = other;
