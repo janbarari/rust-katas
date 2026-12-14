@@ -346,4 +346,5 @@ fn k_argmax_local(
             if (other > red[lane] || (other == red[lane] && other_idx > red_idx[lane])) {
                 red[lane] = other;
                 red_idx[lane] = other_idx;
-            }
+            }
+        }
