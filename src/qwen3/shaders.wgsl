@@ -350,4 +350,5 @@ fn k_argmax_local(
         }
         workgroupBarrier();
     }
-    if (lane == 0u) {
+    if (lane == 0u) {
+        S1[wid.x] = red[0];
