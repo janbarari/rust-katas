@@ -352,4 +352,5 @@ fn k_argmax_local(
     }
     if (lane == 0u) {
         S1[wid.x] = red[0];
-        S2[wid.x] = bitcast<f32>(red_idx[0]);
+        S2[wid.x] = bitcast<f32>(red_idx[0]);
+    }
