@@ -1,7 +1,7 @@
 /target
+/.idea
 /src/qwen3/qwen3_0.6B/config.json
 /src/qwen3/qwen3_0.6B/generation_config.json
 /src/qwen3/qwen3_0.6B/model.safetensors
 /src/qwen3/qwen3_0.6B/tokenizer.json
 /src/qwen3/qwen3_0.6B/tokenizer_config.json
-
