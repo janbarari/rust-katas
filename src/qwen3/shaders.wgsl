@@ -358,4 +358,5 @@ fn k_argmax_local(
 
 // Final argmax stage over the small set of partial winners. S0 = partial
 // maxima, S1 = corresponding indices encoded as u32, S2[0] = token ID.
-@compute @workgroup_size(256)
+@compute @workgroup_size(256)
+fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
