@@ -370,4 +370,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
             best = value;
             best_idx = index;
         }
-    }
+    }
+    red[lane] = best;
