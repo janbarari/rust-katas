@@ -366,4 +366,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
     for (var i = lane; i < P.a; i += WG) {
         let value = S0[i];
         let index = bitcast<u32>(S1[i]);
-        if (value > best || (value == best && index > best_idx)) {
+        if (value > best || (value == best && index > best_idx)) {
+            best = value;
