@@ -360,4 +360,5 @@ fn k_argmax_local(
 // maxima, S1 = corresponding indices encoded as u32, S2[0] = token ID.
 @compute @workgroup_size(256)
 fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
-    let lane = lid.x;
+    let lane = lid.x;
+    var best = -3.4e38;
