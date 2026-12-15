@@ -361,4 +361,5 @@ fn k_argmax_local(
 @compute @workgroup_size(256)
 fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
     let lane = lid.x;
-    var best = -3.4e38;
+    var best = -3.4e38;
+    var best_idx = 0u;
