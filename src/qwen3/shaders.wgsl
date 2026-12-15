@@ -362,4 +362,5 @@ fn k_argmax_local(
 fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
     let lane = lid.x;
     var best = -3.4e38;
-    var best_idx = 0u;
+    var best_idx = 0u;
+    for (var i = lane; i < P.a; i += WG) {
