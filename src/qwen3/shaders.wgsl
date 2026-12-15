@@ -376,4 +376,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
     workgroupBarrier();
     for (var stride = WG / 2u; stride > 0u; stride = stride / 2u) {
         if (lane < stride) {
-            let other = red[lane + stride];
+            let other = red[lane + stride];
+            let other_idx = red_idx[lane + stride];
