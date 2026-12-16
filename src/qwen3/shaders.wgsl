@@ -394,4 +394,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
 // S1 = input [P.b], S2 = silu(gate) * up (one value per output row).
 // Each workgroup computes the gate and up dot products for one row.
 @compute @workgroup_size(256)
-fn k_mlp_gate_up(
+fn k_mlp_gate_up(
+    @builtin(workgroup_id) wid: vec3<u32>,
