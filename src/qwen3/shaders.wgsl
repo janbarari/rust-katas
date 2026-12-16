@@ -390,4 +390,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
     }
 }
 
-// Fused SwiGLU input projection. W contains [gate; up], each [P.a, P.b].
+// Fused SwiGLU input projection. W contains [gate; up], each [P.a, P.b].
+// S1 = input [P.b], S2 = silu(gate) * up (one value per output row).
