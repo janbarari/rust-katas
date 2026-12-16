@@ -384,4 +384,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
             }
         }
         workgroupBarrier();
-    }
+    }
+    if (lane == 0u) {
