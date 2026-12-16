@@ -382,4 +382,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
                 red[lane] = other;
                 red_idx[lane] = other_idx;
             }
-        }
+        }
+        workgroupBarrier();
