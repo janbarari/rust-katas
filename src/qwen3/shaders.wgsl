@@ -389,4 +389,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
         S2[0] = bitcast<f32>(red_idx[0]);
     }
 }
-
+
+// Fused SwiGLU input projection. W contains [gate; up], each [P.a, P.b].
