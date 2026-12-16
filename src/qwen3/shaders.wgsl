@@ -388,4 +388,5 @@ fn k_argmax_final(@builtin(local_invocation_id) lid: vec3<u32>) {
     if (lane == 0u) {
         S2[0] = bitcast<f32>(red_idx[0]);
     }
-}
+}
+
