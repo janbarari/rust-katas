@@ -399,4 +399,5 @@ fn k_mlp_gate_up(
     @builtin(num_workgroups) nwg: vec3<u32>,
     @builtin(local_invocation_id) lid: vec3<u32>,
 ) {
-    let row = wid.x + wid.y * nwg.x;
+    let row = wid.x + wid.y * nwg.x;
+    if (row >= P.a) {
