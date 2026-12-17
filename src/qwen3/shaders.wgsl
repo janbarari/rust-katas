@@ -401,4 +401,5 @@ fn k_mlp_gate_up(
 ) {
     let row = wid.x + wid.y * nwg.x;
     if (row >= P.a) {
-        return;
+        return;
+    }
