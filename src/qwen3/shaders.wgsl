@@ -412,4 +412,5 @@ fn k_mlp_gate_up(
         let gate_w = W[gate_base + c];
         let up_w = W[up_base + c];
         let x0 = S1[2u * c];
-        let x1 = S1[2u * c + 1u];
+        let x1 = S1[2u * c + 1u];
+        gate_acc += bf16_lo(gate_w) * x0 + bf16_hi(gate_w) * x1;
