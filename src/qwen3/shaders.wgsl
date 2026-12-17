@@ -403,4 +403,5 @@ fn k_mlp_gate_up(
     if (row >= P.a) {
         return;
     }
-    let pairs = P.b / 2u;
+    let pairs = P.b / 2u;
+    let gate_base = row * pairs;
