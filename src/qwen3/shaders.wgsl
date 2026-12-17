@@ -404,4 +404,5 @@ fn k_mlp_gate_up(
         return;
     }
     let pairs = P.b / 2u;
-    let gate_base = row * pairs;
+    let gate_base = row * pairs;
+    let up_base = (P.a + row) * pairs;
