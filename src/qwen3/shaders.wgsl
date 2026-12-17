@@ -408,4 +408,5 @@ fn k_mlp_gate_up(
     let up_base = (P.a + row) * pairs;
     var gate_acc = 0.0;
     var up_acc = 0.0;
-    for (var c = lid.x; c < pairs; c += WG) {
+    for (var c = lid.x; c < pairs; c += WG) {
+        let gate_w = W[gate_base + c];
