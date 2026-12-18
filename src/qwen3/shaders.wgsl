@@ -415,4 +415,5 @@ fn k_mlp_gate_up(
         let x1 = S1[2u * c + 1u];
         gate_acc += bf16_lo(gate_w) * x0 + bf16_hi(gate_w) * x1;
         up_acc += bf16_lo(up_w) * x0 + bf16_hi(up_w) * x1;
-    }
+    }
+    red[lid.x] = gate_acc;
