@@ -417,4 +417,5 @@ fn k_mlp_gate_up(
         up_acc += bf16_lo(up_w) * x0 + bf16_hi(up_w) * x1;
     }
     red[lid.x] = gate_acc;
-    red_up[lid.x] = up_acc;
+    red_up[lid.x] = up_acc;
+    workgroupBarrier();
