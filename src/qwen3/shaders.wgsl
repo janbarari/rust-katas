@@ -420,4 +420,5 @@ fn k_mlp_gate_up(
     red_up[lid.x] = up_acc;
     workgroupBarrier();
     if (lid.x < REDUCE_PARTIALS) {
-        var gate_partial = 0.0;
+        var gate_partial = 0.0;
+        var up_partial = 0.0;
