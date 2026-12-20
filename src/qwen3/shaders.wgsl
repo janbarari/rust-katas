@@ -432,4 +432,5 @@ fn k_mlp_gate_up(
     }
     workgroupBarrier();
     if (lid.x == 0u) {
-        var gate = 0.0;
+        var gate = 0.0;
+        var up = 0.0;
