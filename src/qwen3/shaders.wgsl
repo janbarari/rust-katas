@@ -426,4 +426,5 @@ fn k_mlp_gate_up(
             let idx = i * REDUCE_PARTIALS + lid.x;
             gate_partial += red[idx];
             up_partial += red_up[idx];
-        }
+        }
+        red_part[lid.x] = gate_partial;
