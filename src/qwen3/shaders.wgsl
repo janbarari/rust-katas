@@ -435,4 +435,5 @@ fn k_mlp_gate_up(
         var gate = 0.0;
         var up = 0.0;
         for (var i = 0u; i < REDUCE_PARTIALS; i += 1u) {
-            gate += red_part[i];
+            gate += red_part[i];
+            up += red_up_part[i];
