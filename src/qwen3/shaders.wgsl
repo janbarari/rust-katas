@@ -428,4 +428,5 @@ fn k_mlp_gate_up(
             up_partial += red_up[idx];
         }
         red_part[lid.x] = gate_partial;
-        red_up_part[lid.x] = up_partial;
+        red_up_part[lid.x] = up_partial;
+    }
