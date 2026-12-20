@@ -437,4 +437,5 @@ fn k_mlp_gate_up(
         for (var i = 0u; i < REDUCE_PARTIALS; i += 1u) {
             gate += red_part[i];
             up += red_up_part[i];
-        }
+        }
+        S2[row] = gate / (1.0 + exp(-gate)) * up;
