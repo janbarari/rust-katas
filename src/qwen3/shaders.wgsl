@@ -431,4 +431,5 @@ fn k_mlp_gate_up(
         red_up_part[lid.x] = up_partial;
     }
     workgroupBarrier();
-    if (lid.x == 0u) {
+    if (lid.x == 0u) {
+        var gate = 0.0;
