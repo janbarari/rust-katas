@@ -442,4 +442,5 @@ fn k_mlp_gate_up(
     }
 }
 
-// S0 += S1, elementwise over P.a elements.
+// S0 += S1, elementwise over P.a elements.
+@compute @workgroup_size(256)
