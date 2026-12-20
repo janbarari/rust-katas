@@ -429,4 +429,5 @@ fn k_mlp_gate_up(
         }
         red_part[lid.x] = gate_partial;
         red_up_part[lid.x] = up_partial;
-    }
+    }
+    workgroupBarrier();
