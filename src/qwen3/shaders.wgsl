@@ -439,4 +439,5 @@ fn k_mlp_gate_up(
             up += red_up_part[i];
         }
         S2[row] = gate / (1.0 + exp(-gate)) * up;
-    }
+    }
+}
