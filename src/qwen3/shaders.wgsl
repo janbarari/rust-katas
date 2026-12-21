@@ -445,4 +445,5 @@ fn k_mlp_gate_up(
 // S0 += S1, elementwise over P.a elements.
 @compute @workgroup_size(256)
 fn k_add(@builtin(global_invocation_id) gid: vec3<u32>) {
-    let i = gid.x;
+    let i = gid.x;
+    if (i < P.a) {
