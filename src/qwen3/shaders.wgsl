@@ -447,4 +447,5 @@ fn k_mlp_gate_up(
 fn k_add(@builtin(global_invocation_id) gid: vec3<u32>) {
     let i = gid.x;
     if (i < P.a) {
-        S0[i] += S1[i];
+        S0[i] += S1[i];
+    }
