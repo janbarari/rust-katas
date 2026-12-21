@@ -2,3 +2,4 @@
 //! GPU upload; normalization weights are widened to f32.
 
 use anyhow::{bail, Context, Result};
+use safetensors::{Dtype, SafeTensors};
