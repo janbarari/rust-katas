@@ -9,3 +9,4 @@ use std::path::Path;
 
 struct Tensor {
     shape: Vec<usize>,
+    dtype: Dtype,
