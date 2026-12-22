@@ -4,3 +4,4 @@
 use anyhow::{bail, Context, Result};
 use safetensors::{Dtype, SafeTensors};
 use std::collections::HashMap;
+use std::ops::Range;
