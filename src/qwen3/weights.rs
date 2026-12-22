@@ -8,3 +8,4 @@ use std::ops::Range;
 use std::path::Path;
 
 struct Tensor {
+    shape: Vec<usize>,
