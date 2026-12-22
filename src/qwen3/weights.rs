@@ -11,3 +11,4 @@ struct Tensor {
     shape: Vec<usize>,
     dtype: Dtype,
     // Byte offsets into `Weights::data`, so parsed tensors don't copy payloads.
+    bytes: Range<usize>,
