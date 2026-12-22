@@ -13,3 +13,5 @@ struct Tensor {
     // Byte offsets into `Weights::data`, so parsed tensors don't copy payloads.
     bytes: Range<usize>,
 }
+
+pub struct Weights {
