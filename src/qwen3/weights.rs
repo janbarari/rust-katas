@@ -15,3 +15,4 @@ struct Tensor {
 }
 
 pub struct Weights {
+    data: Vec<u8>,
