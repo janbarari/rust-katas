@@ -16,3 +16,4 @@ struct Tensor {
 
 pub struct Weights {
     data: Vec<u8>,
+    tensors: HashMap<String, Tensor>,
