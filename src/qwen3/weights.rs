@@ -6,3 +6,5 @@ use safetensors::{Dtype, SafeTensors};
 use std::collections::HashMap;
 use std::ops::Range;
 use std::path::Path;
+
+struct Tensor {
