@@ -34,3 +34,4 @@ impl Weights {
                     dtype: view.dtype(),
                     bytes: start..start + view.data().len(),
                 },
+            );
