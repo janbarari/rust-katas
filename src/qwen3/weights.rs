@@ -25,3 +25,4 @@ impl Weights {
         let st = SafeTensors::deserialize(&file)?;
         let file_start = file.as_ptr() as usize;
         let mut tensors = HashMap::new();
+        for (name, view) in st.tensors() {
