@@ -20,3 +20,4 @@ pub struct Weights {
 }
 
 impl Weights {
+    pub fn load(path: &Path) -> Result<Self> {
