@@ -26,3 +26,4 @@ impl Weights {
         let file_start = file.as_ptr() as usize;
         let mut tensors = HashMap::new();
         for (name, view) in st.tensors() {
+            let start = view.data().as_ptr() as usize - file_start;
