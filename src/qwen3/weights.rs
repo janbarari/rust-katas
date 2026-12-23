@@ -35,3 +35,4 @@ impl Weights {
                     bytes: start..start + view.data().len(),
                 },
             );
+        }
