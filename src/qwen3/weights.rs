@@ -28,3 +28,4 @@ impl Weights {
         for (name, view) in st.tensors() {
             let start = view.data().as_ptr() as usize - file_start;
             tensors.insert(
+                name,
