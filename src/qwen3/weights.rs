@@ -32,3 +32,4 @@ impl Weights {
                 Tensor {
                     shape: view.shape().to_vec(),
                     dtype: view.dtype(),
+                    bytes: start..start + view.data().len(),
