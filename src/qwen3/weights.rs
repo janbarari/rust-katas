@@ -31,3 +31,4 @@ impl Weights {
                 name,
                 Tensor {
                     shape: view.shape().to_vec(),
+                    dtype: view.dtype(),
