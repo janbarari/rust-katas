@@ -37,3 +37,4 @@ impl Weights {
             );
         }
         drop(st);
+        Ok(Self {
