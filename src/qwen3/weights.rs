@@ -36,3 +36,4 @@ impl Weights {
                 },
             );
         }
+        drop(st);
