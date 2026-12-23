@@ -23,3 +23,4 @@ impl Weights {
     pub fn load(path: &Path) -> Result<Self> {
         let file = std::fs::read(path).with_context(|| format!("reading {}", path.display()))?;
         let st = SafeTensors::deserialize(&file)?;
+        let file_start = file.as_ptr() as usize;
