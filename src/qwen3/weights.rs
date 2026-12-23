@@ -38,3 +38,4 @@ impl Weights {
         }
         drop(st);
         Ok(Self {
+            data: file,
