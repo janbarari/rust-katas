@@ -24,3 +24,4 @@ impl Weights {
         let file = std::fs::read(path).with_context(|| format!("reading {}", path.display()))?;
         let st = SafeTensors::deserialize(&file)?;
         let file_start = file.as_ptr() as usize;
+        let mut tensors = HashMap::new();
