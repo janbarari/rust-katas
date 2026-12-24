@@ -44,3 +44,4 @@ impl Weights {
     }
 
     pub fn contains(&self, name: &str) -> bool {
+        self.tensors.contains_key(name)
