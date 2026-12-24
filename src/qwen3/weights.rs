@@ -41,3 +41,4 @@ impl Weights {
             data: file,
             tensors,
         })
+    }
