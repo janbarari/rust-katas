@@ -42,3 +42,5 @@ impl Weights {
             tensors,
         })
     }
+
+    pub fn contains(&self, name: &str) -> bool {
