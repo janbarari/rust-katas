@@ -46,3 +46,5 @@ impl Weights {
     pub fn contains(&self, name: &str) -> bool {
         self.tensors.contains_key(name)
     }
+
+    /// Removes a tensor (no copy) and checks its shape.
