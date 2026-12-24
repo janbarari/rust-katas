@@ -48,3 +48,4 @@ impl Weights {
     }
 
     /// Removes a tensor (no copy) and checks its shape.
+    fn remove(&mut self, name: &str, shape: &[usize]) -> Result<Tensor> {
