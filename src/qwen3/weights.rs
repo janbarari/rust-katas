@@ -51,3 +51,4 @@ impl Weights {
     fn remove(&mut self, name: &str, shape: &[usize]) -> Result<Tensor> {
         let t = self
             .tensors
+            .remove(name)
