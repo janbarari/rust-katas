@@ -58,3 +58,5 @@ impl Weights {
         }
         Ok(t)
     }
+
+    /// Removes a tensor and returns it as f32.
