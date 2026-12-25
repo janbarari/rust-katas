@@ -64,3 +64,4 @@ impl Weights {
         let t = self.remove(name, shape)?;
         match t.dtype {
             Dtype::BF16 => Ok(bf16_to_f32(&self.data[t.bytes])),
+            Dtype::F32 => Ok(self.data[t.bytes]
