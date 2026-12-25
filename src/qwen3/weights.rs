@@ -52,3 +52,4 @@ impl Weights {
         let t = self
             .tensors
             .remove(name)
+            .with_context(|| format!("missing tensor {name}"))?;
