@@ -55,3 +55,4 @@ impl Weights {
             .with_context(|| format!("missing tensor {name}"))?;
         if t.shape != shape {
             bail!("tensor {name}: expected shape {shape:?}, found {:?}", t.shape);
+        }
