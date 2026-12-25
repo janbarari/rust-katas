@@ -67,3 +67,4 @@ impl Weights {
             Dtype::F32 => Ok(self.data[t.bytes]
                 .chunks_exact(4)
                 .map(|c| f32::from_le_bytes([c[0], c[1], c[2], c[3]]))
+                .collect()),
