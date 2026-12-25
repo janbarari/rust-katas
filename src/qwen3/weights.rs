@@ -57,3 +57,4 @@ impl Weights {
             bail!("tensor {name}: expected shape {shape:?}, found {:?}", t.shape);
         }
         Ok(t)
+    }
