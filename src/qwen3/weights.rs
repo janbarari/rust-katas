@@ -66,3 +66,4 @@ impl Weights {
             Dtype::BF16 => Ok(bf16_to_f32(&self.data[t.bytes])),
             Dtype::F32 => Ok(self.data[t.bytes]
                 .chunks_exact(4)
+                .map(|c| f32::from_le_bytes([c[0], c[1], c[2], c[3]]))
