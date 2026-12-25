@@ -65,3 +65,4 @@ impl Weights {
         match t.dtype {
             Dtype::BF16 => Ok(bf16_to_f32(&self.data[t.bytes])),
             Dtype::F32 => Ok(self.data[t.bytes]
+                .chunks_exact(4)
