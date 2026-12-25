@@ -61,3 +61,4 @@ impl Weights {
 
     /// Removes a tensor and returns it as f32.
     pub fn take(&mut self, name: &str, shape: &[usize]) -> Result<Vec<f32>> {
+        let t = self.remove(name, shape)?;
