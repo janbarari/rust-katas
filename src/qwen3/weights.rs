@@ -70,3 +70,4 @@ impl Weights {
                 .collect()),
             other => bail!("tensor {name} has unsupported dtype {other:?}"),
         }
+    }
