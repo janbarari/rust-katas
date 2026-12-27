@@ -79,3 +79,4 @@ impl Weights {
             bail!("tensor {name} is {:?}, expected BF16", t.dtype);
         }
         Ok(&self.data[t.bytes])
+    }
