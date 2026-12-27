@@ -71,3 +71,5 @@ impl Weights {
             other => bail!("tensor {name} has unsupported dtype {other:?}"),
         }
     }
+
+    /// Removes a BF16 tensor and borrows its raw little-endian bytes for GPU upload.
