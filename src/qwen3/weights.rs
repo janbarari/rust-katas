@@ -81,3 +81,5 @@ impl Weights {
         Ok(&self.data[t.bytes])
     }
 }
+
+/// bf16 is the top 16 bits of an f32, so widening is a shift.
