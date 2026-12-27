@@ -80,3 +80,4 @@ impl Weights {
         }
         Ok(&self.data[t.bytes])
     }
+}
