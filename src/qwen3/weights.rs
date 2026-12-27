@@ -77,3 +77,4 @@ impl Weights {
         let t = self.remove(name, shape)?;
         if !matches!(t.dtype, Dtype::BF16) {
             bail!("tensor {name} is {:?}, expected BF16", t.dtype);
+        }
