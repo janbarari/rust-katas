@@ -74,3 +74,4 @@ impl Weights {
 
     /// Removes a BF16 tensor and borrows its raw little-endian bytes for GPU upload.
     pub fn take_bf16_bytes(&mut self, name: &str, shape: &[usize]) -> Result<&[u8]> {
+        let t = self.remove(name, shape)?;
