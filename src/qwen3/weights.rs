@@ -84,3 +84,4 @@ impl Weights {
 
 /// bf16 is the top 16 bits of an f32, so widening is a shift.
 pub fn bf16_to_f32(bytes: &[u8]) -> Vec<f32> {
+    bytes
