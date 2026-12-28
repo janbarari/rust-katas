@@ -95,3 +95,4 @@ mod tests {
     use super::*;
 
     #[test]
+    fn bf16_widening_is_exact() {
