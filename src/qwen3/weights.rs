@@ -91,3 +91,4 @@ pub fn bf16_to_f32(bytes: &[u8]) -> Vec<f32> {
 }
 
 #[cfg(test)]
+mod tests {
