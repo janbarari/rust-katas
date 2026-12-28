@@ -99,3 +99,4 @@ mod tests {
         // 1.0 = 0x3F80, -2.0 = 0xC000 in bf16
         let bytes = [0x80, 0x3F, 0x00, 0xC0];
         assert_eq!(bf16_to_f32(&bytes), vec![1.0, -2.0]);
+    }
