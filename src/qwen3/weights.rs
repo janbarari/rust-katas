@@ -96,3 +96,4 @@ mod tests {
 
     #[test]
     fn bf16_widening_is_exact() {
+        // 1.0 = 0x3F80, -2.0 = 0xC000 in bf16
