@@ -6,4 +6,5 @@ use std::collections::HashMap;
 /// input would have exactly one solution, and you may not use the same element
 /// twice. You can return the answer in any order.
 pub fn main() {
-    println!("nums = [2,7,11,15], target = 9");
+    println!("nums = [2,7,11,15], target = 9");
+    println!("\tindices = {:?}", two_sum(Vec::from([2, 7, 11, 15]), 9));
