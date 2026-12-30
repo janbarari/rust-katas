@@ -16,4 +16,5 @@ pub fn main() {
 /// # Solution
 /// During each iteration, the current value is used to calculate its
 /// complement [target - current value].
-///
+///
+/// A [HashMap] stores previously visited values as keys and their indices
