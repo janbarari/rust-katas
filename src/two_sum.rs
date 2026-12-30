@@ -10,4 +10,5 @@ pub fn main() {
     println!("\tindices = {:?}", two_sum(Vec::from([2, 7, 11, 15]), 9));
 
     println!("nums = [3,2,4], target = 6");
-    println!("\tindices = {:?}", two_sum(Vec::from([3, 2, 4]), 6));
+    println!("\tindices = {:?}", two_sum(Vec::from([3, 2, 4]), 6));
+}
