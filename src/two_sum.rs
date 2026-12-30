@@ -8,4 +8,5 @@ use std::collections::HashMap;
 pub fn main() {
     println!("nums = [2,7,11,15], target = 9");
     println!("\tindices = {:?}", two_sum(Vec::from([2, 7, 11, 15]), 9));
-
+
+    println!("nums = [3,2,4], target = 6");
