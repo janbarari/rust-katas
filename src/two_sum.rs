@@ -17,4 +17,5 @@ pub fn main() {
 /// During each iteration, the current value is used to calculate its
 /// complement [target - current value].
 ///
-/// A [HashMap] stores previously visited values as keys and their indices
+/// A [HashMap] stores previously visited values as keys and their indices
+/// as values, Before caching the current value, we check weather its
