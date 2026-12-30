@@ -13,4 +13,5 @@ pub fn main() {
     println!("\tindices = {:?}", two_sum(Vec::from([3, 2, 4]), 6));
 }
 
-/// # Solution
+/// # Solution
+/// During each iteration, the current value is used to calculate its
