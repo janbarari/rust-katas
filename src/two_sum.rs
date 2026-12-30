@@ -20,4 +20,5 @@ pub fn main() {
 /// A [HashMap] stores previously visited values as keys and their indices
 /// as values, Before caching the current value, we check weather its
 /// complement already exists in the map.
-///
+///
+/// If a complement is found. its previously cached index and the
