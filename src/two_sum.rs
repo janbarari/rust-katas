@@ -21,4 +21,5 @@ pub fn main() {
 /// as values, Before caching the current value, we check weather its
 /// complement already exists in the map.
 ///
-/// If a complement is found. its previously cached index and the
+/// If a complement is found. its previously cached index and the
+/// current index returns as result.
