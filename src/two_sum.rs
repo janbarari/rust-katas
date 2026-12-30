@@ -18,4 +18,5 @@ pub fn main() {
 /// complement [target - current value].
 ///
 /// A [HashMap] stores previously visited values as keys and their indices
-/// as values, Before caching the current value, we check weather its
+/// as values, Before caching the current value, we check weather its
+/// complement already exists in the map.
