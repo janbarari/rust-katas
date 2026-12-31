@@ -23,4 +23,5 @@ pub fn main() {
 ///
 /// If a complement is found. its previously cached index and the
 /// current index returns as result.
-///
+///
+/// Checking before caching ensures the same element is not used twice.
