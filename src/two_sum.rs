@@ -38,4 +38,5 @@ fn two_sum(nums: Vec<i32>, target: i32) -> Vec<i32> {
 
         cache.insert(nums[i], i as i32);
     }
-
+
+    vec![]
