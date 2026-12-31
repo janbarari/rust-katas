@@ -28,4 +28,5 @@ pub fn main() {
 fn two_sum(nums: Vec<i32>, target: i32) -> Vec<i32> {
     let mut cache: HashMap<i32, i32> = HashMap::new();
 
-    for i in 0..nums.len() {
+    for i in 0..nums.len() {
+        let complement = target - nums[i];
