@@ -33,4 +33,5 @@ fn two_sum(nums: Vec<i32>, target: i32) -> Vec<i32> {
         let previous_index = cache.get(&complement);
 
         if previous_index.is_some() {
-            return vec![*previous_index.expect("previous_index can not be empty"), i as i32]
+            return vec![*previous_index.expect("previous_index can not be empty"), i as i32]
+        }
