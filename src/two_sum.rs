@@ -31,4 +31,5 @@ fn two_sum(nums: Vec<i32>, target: i32) -> Vec<i32> {
     for i in 0..nums.len() {
         let complement = target - nums[i];
         let previous_index = cache.get(&complement);
-
+
+        if previous_index.is_some() {
